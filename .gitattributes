@@ -1,0 +1,16 @@
+biogrid/source/BIOGRID-IDENTIFIERS-*.zip filter=lfs diff=lfs merge=lfs -text
+cog/output/cog_organised.csv filter=lfs diff=lfs merge=lfs -text
+eggnog/source/NOGv4.5/eggnog4.protein_id_conversion.tsv.gz filter=lfs diff=lfs merge=lfs -text
+eggnog/source/NOGv4/NOG.members.txt.gz filter=lfs diff=lfs merge=lfs -text
+eggnog/source/NOG.members.tsv.gz filter=lfs diff=lfs merge=lfs -text
+eggnog/source/euNOG.members.tsv filter=lfs diff=lfs merge=lfs -text
+eggnog/output/eggNOG_merged.csv filter=lfs diff=lfs merge=lfs -text
+eggnog/mappings/sources/pmid_fbgn_uniprot_fb_2015_05.tsv filter=lfs diff=lfs merge=lfs -text
+flybase/source/pmid_fbgn_uniprot_fb_*.tsv filter=lfs diff=lfs merge=lfs -text
+gene_ontology/local-query-2014/output/goterm_uniprot.tsv filter=lfs diff=lfs merge=lfs -text
+gene_ontology/local-query-mappings-2016/output/2015/GO_merged_*.tsv filter=lfs diff=lfs merge=lfs -text
+intact/source/intact*.zip filter=lfs diff=lfs merge=lfs -text
+orthomcl/source/compressed_files.zip filter=lfs diff=lfs merge=lfs -text
+orthomcl/originals/aa_deflines_OrthoMCL-5.txt filter=lfs diff=lfs merge=lfs -text
+signalink/signalink.sql.gz filter=lfs diff=lfs merge=lfs -text
+string/source/*.txt filter=lfs diff=lfs merge=lfs -text
