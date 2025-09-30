@@ -1,0 +1,1076 @@
+name;sysid;uniprot;label1;label2;label3;is_geneontology
+CG10185;FBgn0038397;Q9VEZ2;Bjšrklund et al. (2006);n/a;n/a;FALSE
+Tbce;FBgn0033055;A1Z6J5;Bjšrklund et al. (2006);n/a;n/a;FALSE
+Tbce;FBgn0033055;Q8MT85;Bjšrklund et al. (2006);n/a;n/a;FALSE
+Sap130;FBgn0262714;M9PCC4;Bjšrklund et al. (2006);viable;n/a;FALSE
+Sap130;FBgn0262714;M9PI47;Bjšrklund et al. (2006);viable;n/a;FALSE
+Sap130;FBgn0262714;Q8IQH9;Bjšrklund et al. (2006);viable;n/a;FALSE
+Sap130;FBgn0262714;Q8IQI0;Bjšrklund et al. (2006);viable;n/a;FALSE
+Sap130;FBgn0262714;Q9XZ09;Bjšrklund et al. (2006);viable;n/a;FALSE
+RpL34b;FBgn0037686;Q9VHE5;Bjšrklund et al. (2006);n/a;n/a;FALSE
+nudE;FBgn0036059;A8JNQ0;Bjšrklund et al. (2006);n/a;n/a;FALSE
+nudE;FBgn0036059;A8JNQ1;Bjšrklund et al. (2006);n/a;n/a;FALSE
+nudE;FBgn0036059;B7Z0G0;Bjšrklund et al. (2006);n/a;n/a;FALSE
+nudE;FBgn0036059;Q9VT70;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG8184;FBgn0030674;Q8T3L0;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG8184;FBgn0030674;Q9VXR3;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG8184;FBgn0030674;X2JC16;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG8184;FBgn0030674;X2JDY2;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG8184;FBgn0030674;X2JF73;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG8184;FBgn0030674;X2JF83;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG8184;FBgn0030674;X2JFK0;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG8184;FBgn0030674;X2JKH9;Bjšrklund et al. (2006);n/a;n/a;FALSE
+EndoGI;FBgn0028515;Q9V3V9;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG45002;FBgn0266354;B7Z0Z7;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG45002;FBgn0266354;M9PHX1;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG45002;FBgn0266354;Q8IR04;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG45002;FBgn0266354;Q9VX90;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG45002;FBgn0266354;X2JFI2;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG45002;FBgn0266354;X2JKT7;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG31775;FBgn0028537;Q7KT85;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG13679;FBgn0035856;Q8SZ49;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG15100;FBgn0034401;A1ZBE9;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG15100;FBgn0034401;Q8MRS4;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG9769;FBgn0037270;Q9VN50;Bjšrklund et al. (2006);n/a;n/a;FALSE
+betaTry;FBgn0010357;P35004;Bjšrklund et al. (2006);n/a;n/a;FALSE
+RpS16;FBgn0034743;Q9W237;Bjšrklund et al. (2006);n/a;n/a;FALSE
+RpL17;FBgn0029897;Q9W3W8;Bjšrklund et al. (2006);viable;n/a;FALSE
+RpL17;FBgn0029897;X2JIQ5;Bjšrklund et al. (2006);viable;n/a;FALSE
+CG7372;FBgn0036522;Q95T25;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG7372;FBgn0036522;Q9VUS0;Bjšrklund et al. (2006);n/a;n/a;FALSE
+RpS15Aa;FBgn0010198;E1JJM9;Bjšrklund et al. (2006);n/a;n/a;FALSE
+RpS15Aa;FBgn0010198;P48149;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG2147;FBgn0030025;Q9W3H5;Bjšrklund et al. (2006);n/a;n/a;FALSE
+eIF-1A;FBgn0026250;Q9NJB4;Bjšrklund et al. (2006);viable;n/a;FALSE
+eIF-1A;FBgn0026250;Q9VEA1;Bjšrklund et al. (2006);viable;n/a;FALSE
+CG6805;FBgn0034179;Q7K161;Bjšrklund et al. (2006);viable;n/a;FALSE
+Letm1;FBgn0019886;P91927;Bjšrklund et al. (2006);n/a;n/a;FALSE
+RpL31;FBgn0025286;Q9V597;Bjšrklund et al. (2006);n/a;n/a;FALSE
+RpL34a;FBgn0039406;Q8SYG0;Bjšrklund et al. (2006);n/a;n/a;FALSE
+RpL34a;FBgn0039406;Q9VBH8;Bjšrklund et al. (2006);n/a;n/a;FALSE
+Rbcn-3B;FBgn0023510;O46092;Bjšrklund et al. (2006);n/a;n/a;FALSE
+Rbcn-3B;FBgn0023510;Q2XXU2;Bjšrklund et al. (2006);n/a;n/a;FALSE
+Rbcn-3B;FBgn0023510;Q960M9;Bjšrklund et al. (2006);n/a;n/a;FALSE
+Rbcn-3B;FBgn0023510;Q9W543;Bjšrklund et al. (2006);n/a;n/a;FALSE
+eIF3-S10;FBgn0037249;Q9VN25;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG31142;FBgn0047114;Q8SYR5;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG4045;FBgn0025629;O77263;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG3632;FBgn0030735;A0A023GPV6;Bjšrklund et al. (2006);viable;n/a;FALSE
+CG3632;FBgn0030735;A8JV04;Bjšrklund et al. (2006);viable;n/a;FALSE
+CG3632;FBgn0030735;Q7YU03;Bjšrklund et al. (2006);viable;n/a;FALSE
+stv;FBgn0086708;A8JNS4;Bjšrklund et al. (2006);n/a;n/a;FALSE
+stv;FBgn0086708;M9PCD9;Bjšrklund et al. (2006);n/a;n/a;FALSE
+stv;FBgn0086708;Q8MS77;Bjšrklund et al. (2006);n/a;n/a;FALSE
+stv;FBgn0086708;Q9VU81;Bjšrklund et al. (2006);n/a;n/a;FALSE
+stv;FBgn0086708;Q9VU82;Bjšrklund et al. (2006);n/a;n/a;FALSE
+stv;FBgn0086708;Q9VU83;Bjšrklund et al. (2006);n/a;n/a;FALSE
+MAPk-Ak2;FBgn0013987;A4V402;Bjšrklund et al. (2006), GO size mutant;n/a;n/a;FALSE
+MAPk-Ak2;FBgn0013987;P49071;Bjšrklund et al. (2006), GO size mutant;n/a;n/a;FALSE
+MAPk-Ak2;FBgn0013987;Q8T9D6;Bjšrklund et al. (2006), GO size mutant;n/a;n/a;FALSE
+Flo1;FBgn0024754;O61491;Bjšrklund et al. (2006);n/a;n/a;FALSE
+Fip1;FBgn0037255;Q9VN31;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG6912;FBgn0038290;Q9VFD1;Bjšrklund et al. (2006);n/a;n/a;FALSE
+GNBP3;FBgn0040321;Q9NHA8;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG14327;FBgn0038526;Q9VEH9;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG7739;FBgn0036509;Q9VUQ7;Bjšrklund et al. (2006);viable;n/a;FALSE
+Roc1a;FBgn0025638;B7Z114;Bjšrklund et al. (2006);n/a;n/a;FALSE
+Roc1a;FBgn0025638;Q9W5E1;Bjšrklund et al. (2006);n/a;n/a;FALSE
+Roc1a;FBgn0025638;X2JA05;Bjšrklund et al. (2006);n/a;n/a;FALSE
+RpS9;FBgn0010408;C6SUW3;Bjšrklund et al. (2006);viable;n/a;FALSE
+RpS9;FBgn0010408;P55935;Bjšrklund et al. (2006);viable;n/a;FALSE
+RpS9;FBgn0010408;Q95RG1;Bjšrklund et al. (2006);viable;n/a;FALSE
+CG17122;FBgn0036962;Q8T4A0;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG17122;FBgn0036962;Q9VWA6;Bjšrklund et al. (2006);n/a;n/a;FALSE
+pinta;FBgn0038966;Q9VD09;Bjšrklund et al. (2006);n/a;n/a;FALSE
+qkr58E-1;FBgn0022986;O44435;Bjšrklund et al. (2006);n/a;n/a;FALSE
+qkr58E-1;FBgn0022986;Q9W255;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG9194;FBgn0035192;Q6NR05;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG9194;FBgn0035192;Q9W0J0;Bjšrklund et al. (2006);n/a;n/a;FALSE
+pAbp;FBgn0265297;P21187;Bjšrklund et al. (2006);meiotic;n/a;FALSE
+RpL35A;FBgn0037328;Q9VNB9;Bjšrklund et al. (2006);n/a;n/a;FALSE
+RpS15;FBgn0034138;A1ZAH8;Bjšrklund et al. (2006);n/a;n/a;FALSE
+RpS15;FBgn0034138;Q7JZW2;Bjšrklund et al. (2006);n/a;n/a;FALSE
+MtnA;FBgn0002868;P04357;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG10979;FBgn0037379;Q8MS43;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG10979;FBgn0037379;Q9VNI5;Bjšrklund et al. (2006);n/a;n/a;FALSE
+FER;FBgn0000723;P18106;Bjšrklund et al. (2006);n/a;n/a;FALSE
+FER;FBgn0000723;Q8WRX4;Bjšrklund et al. (2006);n/a;n/a;FALSE
+Obp99b;FBgn0039685;Q9VAI6;Bjšrklund et al. (2006);mating defect;n/a;FALSE
+CG11674;FBgn0030551;Q9VY49;Bjšrklund et al. (2006);viable;n/a;FALSE
+Dhx15;FBgn0033160;Q7K3M5;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG5953;FBgn0032587;E1JHJ2;Bjšrklund et al. (2006);viable;n/a;FALSE
+CG5953;FBgn0032587;Q9VJK4;Bjšrklund et al. (2006);viable;n/a;FALSE
+TER94;FBgn0261014;Q7KN62;Bjšrklund et al. (2006);n/a;n/a;FALSE
+TER94;FBgn0261014;Q8IGZ2;Bjšrklund et al. (2006);n/a;n/a;FALSE
+Ino80;FBgn0086613;Q9VDY1;Bjšrklund et al. (2006);viable;n/a;FALSE
+AGO2;FBgn0087035;M9PFK7;Bjšrklund et al. (2006);viable;n/a;FALSE
+AGO2;FBgn0087035;Q9VUQ5;Bjšrklund et al. (2006);viable;n/a;FALSE
+CG31642;FBgn0051642;Q8IPJ9;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG31642;FBgn0051642;Q95TG2;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG10932;FBgn0029969;Q9W3N9;Bjšrklund et al. (2006);viable;n/a;FALSE
+vtd;FBgn0260987;A0A021WW32;Bjšrklund et al. (2006);n/a (mitotic in vitro RNAi);n/a;FALSE
+vtd;FBgn0260987;O96689;Bjšrklund et al. (2006);n/a (mitotic in vitro RNAi);n/a;FALSE
+vtd;FBgn0260987;Q9U6D9;Bjšrklund et al. (2006);n/a (mitotic in vitro RNAi);n/a;FALSE
+vtd;FBgn0260987;Q9UB09;Bjšrklund et al. (2006);n/a (mitotic in vitro RNAi);n/a;FALSE
+r-l;FBgn0003257;Q01637;Bjšrklund et al. (2006);viable;n/a;FALSE
+Not1;FBgn0085436;A8DY80;Bjšrklund et al. (2006);n/a;n/a;FALSE
+Not1;FBgn0085436;A8DY81;Bjšrklund et al. (2006);n/a;n/a;FALSE
+Not1;FBgn0085436;A8DY82;Bjšrklund et al. (2006);n/a;n/a;FALSE
+Not1;FBgn0085436;E2QCN4;Bjšrklund et al. (2006);n/a;n/a;FALSE
+Not1;FBgn0085436;Q8IH39;Bjšrklund et al. (2006);n/a;n/a;FALSE
+Not1;FBgn0085436;Q95TG6;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG3815;FBgn0029861;Q9W410;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG44774;FBgn0266000;A8JUX7;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG44774;FBgn0266000;Q8T0A8;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG44774;FBgn0266000;Q9W4F6;Bjšrklund et al. (2006);n/a;n/a;FALSE
+Jon65Aiii;FBgn0035665;Q9VRS7;Bjšrklund et al. (2006);n/a;n/a;FALSE
+san;FBgn0024188;Q9NHD5;Bjšrklund et al. (2006);mitotic;n/a;FALSE
+RpS30;FBgn0038834;Q7JYY0;Bjšrklund et al. (2006);n/a;n/a;FALSE
+RpS30;FBgn0038834;Q9VDH8;Bjšrklund et al. (2006);n/a;n/a;FALSE
+gem;FBgn0050011;A1Z851;Bjšrklund et al. (2006);viable;n/a;FALSE
+gem;FBgn0050011;Q8SY59;Bjšrklund et al. (2006);viable;n/a;FALSE
+gem;FBgn0050011;Q95RY5;Bjšrklund et al. (2006);viable;n/a;FALSE
+r2d2;FBgn0031951;Q2Q0K7;Bjšrklund et al. (2006);n/a;n/a;FALSE
+r2d2;FBgn0031951;Q2Q0K8;Bjšrklund et al. (2006);n/a;n/a;FALSE
+r2d2;FBgn0031951;Q2Q0K9;Bjšrklund et al. (2006);n/a;n/a;FALSE
+r2d2;FBgn0031951;Q2Q0L0;Bjšrklund et al. (2006);n/a;n/a;FALSE
+r2d2;FBgn0031951;Q2Q0L3;Bjšrklund et al. (2006);n/a;n/a;FALSE
+r2d2;FBgn0031951;Q2Q0L4;Bjšrklund et al. (2006);n/a;n/a;FALSE
+r2d2;FBgn0031951;Q9VLW8;Bjšrklund et al. (2006);n/a;n/a;FALSE
+aurB;FBgn0024227;Q9VKN7;Bjšrklund et al. (2006), FlyBase size mutant;n/a;n/a;FALSE
+CG12309;FBgn0033542;Q8MS78;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG14408;FBgn0030581;B7Z0Y5;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG14408;FBgn0030581;Q8IR46;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG14408;FBgn0030581;Q961T1;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG14408;FBgn0030581;Q9VY16;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG14408;FBgn0030581;X2JF03;Bjšrklund et al. (2006);n/a;n/a;FALSE
+RpLP2;FBgn0003274;P05389;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CSN6;FBgn0028837;Q9VCY3;Bjšrklund et al. (2006);n/a;n/a;FALSE
+armi;FBgn0041164;M9NDG7;Bjšrklund et al. (2006);male sterile;n/a;FALSE
+armi;FBgn0041164;Q6J5K9;Bjšrklund et al. (2006);male sterile;n/a;FALSE
+Taf5;FBgn0010356;P49846;Bjšrklund et al. (2006);n/a;n/a;FALSE
+Max;FBgn0017578;M9NDC9;Bjšrklund et al. (2006);n/a;n/a;FALSE
+Max;FBgn0017578;P91664;Bjšrklund et al. (2006);n/a;n/a;FALSE
+raptor;FBgn0029840;Q9W437;Bjšrklund et al. (2006), FlyBase size mutant;n/a;n/a;FALSE
+RpL39;FBgn0023170;O16130;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG11786;FBgn0039264;Q9VBZ2;Bjšrklund et al. (2006);n/a;n/a;FALSE
+eIF-3p66;FBgn0040227;Q8MRJ8;Bjšrklund et al. (2006);long lived;n/a;FALSE
+eIF-3p66;FBgn0040227;Q9VCK0;Bjšrklund et al. (2006);long lived;n/a;FALSE
+MED25;FBgn0038760;Q9VDR1;Bjšrklund et al. (2006);n/a;n/a;FALSE
+rudhira;FBgn0266019;M9NED8;Bjšrklund et al. (2006);viable;n/a;FALSE
+rudhira;FBgn0266019;Q8SY41;Bjšrklund et al. (2006);viable;n/a;FALSE
+rudhira;FBgn0266019;Q960P3;Bjšrklund et al. (2006);viable;n/a;FALSE
+rudhira;FBgn0266019;Q9VYU0;Bjšrklund et al. (2006);viable;n/a;FALSE
+Mms19;FBgn0037301;Q95U54;Bjšrklund et al. (2006);n/a;n/a;FALSE
+Mms19;FBgn0037301;Q968K4;Bjšrklund et al. (2006);n/a;n/a;FALSE
+RpL18A;FBgn0010409;P41093;Bjšrklund et al. (2006);n/a;n/a;FALSE
+SP1029;FBgn0263236;Q0KI00;Bjšrklund et al. (2006);n/a;n/a;FALSE
+SP1029;FBgn0263236;Q960U1;Bjšrklund et al. (2006);n/a;n/a;FALSE
+SP1029;FBgn0263236;Q9NH67;Bjšrklund et al. (2006);n/a;n/a;FALSE
+Cdk8;FBgn0015618;Q9VT57;Bjšrklund et al. (2006);n/a;n/a;FALSE
+DMAP1;FBgn0034537;Q7K3D8;Bjšrklund et al. (2006);n/a;n/a;FALSE
+hppy;FBgn0263395;A1ZBH7;Bjšrklund et al. (2006), FlyBase size mutant, GO size mutant;n/a;n/a;FALSE
+hppy;FBgn0263395;A1ZBH8;Bjšrklund et al. (2006), FlyBase size mutant, GO size mutant;n/a;n/a;FALSE
+hppy;FBgn0263395;Q8SYA1;Bjšrklund et al. (2006), FlyBase size mutant, GO size mutant;n/a;n/a;FALSE
+flfl;FBgn0024555;Q8MSW1;Bjšrklund et al. (2006);viable;n/a;FALSE
+flfl;FBgn0024555;Q9VFS5;Bjšrklund et al. (2006);viable;n/a;FALSE
+CG5902;FBgn0039136;E1JIV0;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG5902;FBgn0039136;Q9VCF0;Bjšrklund et al. (2006);n/a;n/a;FALSE
+RpL18;FBgn0035753;M9PHM6;Bjšrklund et al. (2006);n/a;n/a;FALSE
+RpL18;FBgn0035753;Q9VS34;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG14232;FBgn0031061;Q9VWD5;Bjšrklund et al. (2006);n/a;n/a;FALSE
+Nckx30C;FBgn0028704;M9MRG0;Bjšrklund et al. (2006);viable;n/a;FALSE
+Nckx30C;FBgn0028704;M9PCP1;Bjšrklund et al. (2006);viable;n/a;FALSE
+Nckx30C;FBgn0028704;Q9U6A0;Bjšrklund et al. (2006);viable;n/a;FALSE
+RpL35;FBgn0029785;Q8MT59;Bjšrklund et al. (2006);n/a;n/a;FALSE
+RpL35;FBgn0029785;Q9W499;Bjšrklund et al. (2006);n/a;n/a;FALSE
+trus;FBgn0038055;Q9VG62;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG45186;FBgn0266696;E1JIB9;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG45186;FBgn0266696;E1JIC0;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG45186;FBgn0266696;M9MRN1;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG45186;FBgn0266696;M9MRN5;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG45186;FBgn0266696;M9MRP8;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG45186;FBgn0266696;M9MRQ1;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG45186;FBgn0266696;M9MRU6;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG45186;FBgn0266696;M9MRZ4;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG45186;FBgn0266696;M9NEY0;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG45186;FBgn0266696;M9NFH6;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG45186;FBgn0266696;M9PDU5;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG45186;FBgn0266696;M9PEC5;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG45186;FBgn0266696;Q0E8J1;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG45186;FBgn0266696;Q7KV92;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG45186;FBgn0266696;Q7KV98;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG45186;FBgn0266696;Q8IRF0;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG45186;FBgn0266696;Q95TG5;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG45186;FBgn0266696;Q960Y7;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG45186;FBgn0266696;Q9W013;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG45186;FBgn0266696;Q9W016;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG45186;FBgn0266696;Q9W018;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG45186;FBgn0266696;X2J8M7;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG45186;FBgn0266696;X2JAL9;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG45186;FBgn0266696;X2JAM4;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG45186;FBgn0266696;X2JC02;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG45186;FBgn0266696;X2JCG0;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG45186;FBgn0266696;X2JG79;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG34422;FBgn0085451;Q95TS6;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG34422;FBgn0085451;Q9VWP5;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG34422;FBgn0085451;R9PY26;Bjšrklund et al. (2006);n/a;n/a;FALSE
+RpS8;FBgn0039713;Q8MLY8;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG32280;FBgn0052280;Q8IRE5;Bjšrklund et al. (2006);viable;n/a;FALSE
+CG32280;FBgn0052280;Q95S57;Bjšrklund et al. (2006);viable;n/a;FALSE
+SNRPG;FBgn0261791;Q9VXE0;Bjšrklund et al. (2006);n/a;n/a;FALSE
+RpL13;FBgn0011272;M9PFF0;Bjšrklund et al. (2006);n/a;n/a;FALSE
+RpL13;FBgn0011272;P41126;Bjšrklund et al. (2006);n/a;n/a;FALSE
+Vmat;FBgn0260964;Q86NW1;Bjšrklund et al. (2006);n/a;n/a;FALSE
+Vmat;FBgn0260964;Q8IGS0;Bjšrklund et al. (2006);n/a;n/a;FALSE
+Vmat;FBgn0260964;Q8IH57;Bjšrklund et al. (2006);n/a;n/a;FALSE
+Vmat;FBgn0260964;Q8MT20;Bjšrklund et al. (2006);n/a;n/a;FALSE
+Desat1;FBgn0086687;Q7K4Y0;Bjšrklund et al. (2006);viable;n/a;FALSE
+Desat1;FBgn0086687;Q8SZK8;Bjšrklund et al. (2006);viable;n/a;FALSE
+Desat1;FBgn0086687;Q94541;Bjšrklund et al. (2006);viable;n/a;FALSE
+Desat1;FBgn0086687;Q9U972;Bjšrklund et al. (2006);viable;n/a;FALSE
+ImpL2;FBgn0001257;M9PEL7;Bjšrklund et al. (2006), FlyBase size mutant;n/a;n/a;FALSE
+ImpL2;FBgn0001257;Q09024;Bjšrklund et al. (2006), FlyBase size mutant;n/a;n/a;FALSE
+ImpL2;FBgn0001257;Q24364;Bjšrklund et al. (2006), FlyBase size mutant;n/a;n/a;FALSE
+ImpL2;FBgn0001257;Q24365;Bjšrklund et al. (2006), FlyBase size mutant;n/a;n/a;FALSE
+ImpL2;FBgn0001257;Q24366;Bjšrklund et al. (2006), FlyBase size mutant;n/a;n/a;FALSE
+ImpL2;FBgn0001257;Q3YMW0;Bjšrklund et al. (2006), FlyBase size mutant;n/a;n/a;FALSE
+CG5604;FBgn0032208;Q6NR00;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG5604;FBgn0032208;Q9VL06;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG12159;FBgn0033232;A1Z765;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG12159;FBgn0033232;Q8MSH0;Bjšrklund et al. (2006);n/a;n/a;FALSE
+RpS10b;FBgn0261593;M9NEQ9;Bjšrklund et al. (2006);n/a;n/a;FALSE
+RpS10b;FBgn0261593;Q9VWG3;Bjšrklund et al. (2006);n/a;n/a;FALSE
+RpL27A;FBgn0261606;M9MRC9;Bjšrklund et al. (2006);n/a;n/a;FALSE
+RpL27A;FBgn0261606;P41092;Bjšrklund et al. (2006);n/a;n/a;FALSE
+Mio;FBgn0032940;Q8INT6;Bjšrklund et al. (2006);viable;n/a;FALSE
+Mio;FBgn0032940;Q9BKE4;Bjšrklund et al. (2006);viable;n/a;FALSE
+Mio;FBgn0032940;Q9BKE5;Bjšrklund et al. (2006);viable;n/a;FALSE
+Mio;FBgn0032940;Q9VID4;Bjšrklund et al. (2006);viable;n/a;FALSE
+CSN1b;FBgn0027057;Q9VVU5;Bjšrklund et al. (2006);viable;n/a;FALSE
+CG7685;FBgn0038619;Q9VE71;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG10543;FBgn0034570;Q86BG2;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG10543;FBgn0034570;Q8MSN5;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG10543;FBgn0034570;Q9W2N8;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG3436;FBgn0031229;Q9VPL0;Bjšrklund et al. (2006);n/a;n/a;FALSE
+Rpn7;FBgn0028688;Q9V3G7;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG17163;FBgn0039942;N1NVF4;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG17163;FBgn0039942;Q9W5Q2;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG30025;FBgn0050025;A1Z8J8;Bjšrklund et al. (2006);n/a;n/a;FALSE
+Act57B;FBgn0000044;E1JGP0;Bjšrklund et al. (2006);n/a;n/a;FALSE
+Act57B;FBgn0000044;P53501;Bjšrklund et al. (2006);n/a;n/a;FALSE
+RpS19a;FBgn0010412;E2QD65;Bjšrklund et al. (2006);n/a;n/a;FALSE
+RpS19a;FBgn0010412;P39018;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG32638;FBgn0052638;Q8IR72;Bjšrklund et al. (2006);n/a;n/a;FALSE
+bora;FBgn0259791;Q9VVR2;Bjšrklund et al. (2006);n/a;n/a;FALSE
+RpL26;FBgn0036825;Q9VVU2;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG33966;FBgn0053966;Q2MGL8;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG33965;FBgn0053965;Q2MGL9;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG9302;FBgn0032514;Q960C0;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG9302;FBgn0032514;Q9VJZ1;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG12118;FBgn0030101;Q9W375;Bjšrklund et al. (2006);n/a;n/a;FALSE
+yata;FBgn0260990;Q9VAH7;Bjšrklund et al. (2006);n/a;n/a;FALSE
+Wnk;FBgn0037098;M9PD81;Bjšrklund et al. (2006);n/a;n/a;FALSE
+Wnk;FBgn0037098;M9PG54;Bjšrklund et al. (2006);n/a;n/a;FALSE
+Wnk;FBgn0037098;M9PGC5;Bjšrklund et al. (2006);n/a;n/a;FALSE
+Wnk;FBgn0037098;Q8MTA4;Bjšrklund et al. (2006);n/a;n/a;FALSE
+Wnk;FBgn0037098;Q9VP17;Bjšrklund et al. (2006);n/a;n/a;FALSE
+Mekk1;FBgn0024329;Q8MSQ4;Bjšrklund et al. (2006), GO size mutant;viable;n/a;FALSE
+Mekk1;FBgn0024329;Q95YH6;Bjšrklund et al. (2006), GO size mutant;viable;n/a;FALSE
+Mekk1;FBgn0024329;Q95YH7;Bjšrklund et al. (2006), GO size mutant;viable;n/a;FALSE
+Mekk1;FBgn0024329;Q9VE37;Bjšrklund et al. (2006), GO size mutant;viable;n/a;FALSE
+CG1024;FBgn0027514;Q9VI18;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG1024;FBgn0027514;Q9XZ30;Bjšrklund et al. (2006);n/a;n/a;FALSE
+O-fut2;FBgn0027791;Q9W589;Bjšrklund et al. (2006);viable;n/a;FALSE
+MKP-4;FBgn0031044;Q95TD9;Bjšrklund et al. (2006);n/a;n/a;FALSE
+MKP-4;FBgn0031044;Q9VWF4;Bjšrklund et al. (2006);n/a;n/a;FALSE
+SRPK;FBgn0026370;A1ZA05;Bjšrklund et al. (2006);n/a;n/a;FALSE
+SRPK;FBgn0026370;Q0E965;Bjšrklund et al. (2006);n/a;n/a;FALSE
+SRPK;FBgn0026370;Q95SW3;Bjšrklund et al. (2006);n/a;n/a;FALSE
+SRPK;FBgn0026370;Q9GSP5;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG9170;FBgn0030716;Q9VXK9;Bjšrklund et al. (2006);n/a;n/a;FALSE
+Nlg4;FBgn0083975;B6IDZ4;Bjšrklund et al. (2006);n/a;n/a;FALSE
+Nlg4;FBgn0083975;Q8T468;Bjšrklund et al. (2006);n/a;n/a;FALSE
+Nlg4;FBgn0083975;Q9VDP5;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG14017;FBgn0031721;Q8MZA0;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG14017;FBgn0031721;Q9VMP5;Bjšrklund et al. (2006);n/a;n/a;FALSE
+SNF4Agamma;FBgn0264357;A1A703;Bjšrklund et al. (2006);viable;n/a;FALSE
+SNF4Agamma;FBgn0264357;O96613;Bjšrklund et al. (2006);viable;n/a;FALSE
+SNF4Agamma;FBgn0264357;Q0KI34;Bjšrklund et al. (2006);viable;n/a;FALSE
+SNF4Agamma;FBgn0264357;Q7JQX9;Bjšrklund et al. (2006);viable;n/a;FALSE
+SNF4Agamma;FBgn0264357;Q7KNS9;Bjšrklund et al. (2006);viable;n/a;FALSE
+SNF4Agamma;FBgn0264357;Q8I0A1;Bjšrklund et al. (2006);viable;n/a;FALSE
+SNF4Agamma;FBgn0264357;Q8I0B2;Bjšrklund et al. (2006);viable;n/a;FALSE
+SNF4Agamma;FBgn0264357;Q8I0K6;Bjšrklund et al. (2006);viable;n/a;FALSE
+SNF4Agamma;FBgn0264357;Q8IGX0;Bjšrklund et al. (2006);viable;n/a;FALSE
+SNF4Agamma;FBgn0264357;Q8SXT8;Bjšrklund et al. (2006);viable;n/a;FALSE
+SNF4Agamma;FBgn0264357;Q9VDD2;Bjšrklund et al. (2006);viable;n/a;FALSE
+RpL23A;FBgn0026372;O97118;Bjšrklund et al. (2006);viable;n/a;FALSE
+RpL23A;FBgn0026372;Q0ZHI2;Bjšrklund et al. (2006);viable;n/a;FALSE
+RpL23A;FBgn0026372;Q5BHZ4;Bjšrklund et al. (2006);viable;n/a;FALSE
+RpL23A;FBgn0026372;Q8SX05;Bjšrklund et al. (2006);viable;n/a;FALSE
+RpL23A;FBgn0026372;Q9W0A8;Bjšrklund et al. (2006);viable;n/a;FALSE
+CG11505;FBgn0035424;Q9I7T7;Bjšrklund et al. (2006);viable;n/a;FALSE
+mip40;FBgn0034430;Q7K159;Bjšrklund et al. (2006);n/a;n/a;FALSE
+RpS29;FBgn0261599;Q8IH91;Bjšrklund et al. (2006);n/a;n/a;FALSE
+RpS29;FBgn0261599;Q8IHD2;Bjšrklund et al. (2006);n/a;n/a;FALSE
+RpS29;FBgn0261599;Q9VH69;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG32803;FBgn0052803;M9PDI7;Bjšrklund et al. (2006);viable;n/a;FALSE
+CG32803;FBgn0052803;M9PIQ9;Bjšrklund et al. (2006);viable;n/a;FALSE
+CG32803;FBgn0052803;Q8IRW6;Bjšrklund et al. (2006);viable;n/a;FALSE
+CG32803;FBgn0052803;Q95SA4;Bjšrklund et al. (2006);viable;n/a;FALSE
+CG13784;FBgn0031897;M9PCE7;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG13784;FBgn0031897;M9PCT0;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG13784;FBgn0031897;M9PEZ6;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG13784;FBgn0031897;Q0E8S5;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG13784;FBgn0031897;Q8T9A4;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG13784;FBgn0031897;Q95SN2;Bjšrklund et al. (2006);n/a;n/a;FALSE
+RpL21;FBgn0032987;Q9V9M7;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG14452;FBgn0037180;Q9VNS4;Bjšrklund et al. (2006);n/a;n/a;FALSE
+Rab3-GAP;FBgn0027505;Q9VKB9;Bjšrklund et al. (2006);n/a;n/a;FALSE
+DCP2;FBgn0036534;Q5U127;Bjšrklund et al. (2006);n/a;n/a;FALSE
+DCP2;FBgn0036534;Q86NM7;Bjšrklund et al. (2006);n/a;n/a;FALSE
+DCP2;FBgn0036534;Q8T3N6;Bjšrklund et al. (2006);n/a;n/a;FALSE
+DCP2;FBgn0036534;Q9VUU4;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG3880;FBgn0035057;Q95TE0;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG3880;FBgn0035057;Q9W115;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG4495;FBgn0031893;A2VEI2;Bjšrklund et al. (2006);n/a;n/a;FALSE
+RpL10;FBgn0024733;M9PIM0;Bjšrklund et al. (2006);n/a;n/a;FALSE
+RpL10;FBgn0024733;O61231;Bjšrklund et al. (2006);n/a;n/a;FALSE
+ik2;FBgn0086657;Q7KJQ4;Bjšrklund et al. (2006);n/a;n/a;FALSE
+ik2;FBgn0086657;Q86PE7;Bjšrklund et al. (2006);n/a;n/a;FALSE
+ik2;FBgn0086657;Q9V3Y8;Bjšrklund et al. (2006);n/a;n/a;FALSE
+Jon66Cii;FBgn0035887;Q5U142;Bjšrklund et al. (2006);n/a;n/a;FALSE
+Jon66Cii;FBgn0035887;Q9VSJ2;Bjšrklund et al. (2006);n/a;n/a;FALSE
+Skp2;FBgn0037236;Q7YZ95;Bjšrklund et al. (2006);n/a;n/a;FALSE
+Skp2;FBgn0037236;Q95S27;Bjšrklund et al. (2006);n/a;n/a;FALSE
+Skp2;FBgn0037236;Q9VN08;Bjšrklund et al. (2006);n/a;n/a;FALSE
+RpL7A;FBgn0014026;P46223;Bjšrklund et al. (2006);viable;n/a;FALSE
+RpL7A;FBgn0014026;X2JCS6;Bjšrklund et al. (2006);viable;n/a;FALSE
+CG13405;FBgn0035097;Q9W0V5;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG4449;FBgn0039065;E1JIU3;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG4449;FBgn0039065;Q9VCP1;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG4554;FBgn0034734;Q8T3N8;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG4554;FBgn0034734;Q9W246;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG6770;FBgn0032400;Q9VKC5;Bjšrklund et al. (2006);n/a;n/a;FALSE
+Reep1;FBgn0261564;A8DYN0;Bjšrklund et al. (2006);n/a;n/a;FALSE
+Reep1;FBgn0261564;Q7JRH2;Bjšrklund et al. (2006);n/a;n/a;FALSE
+Reep1;FBgn0261564;Q8SX60;Bjšrklund et al. (2006);n/a;n/a;FALSE
+Reep1;FBgn0261564;Q8T0K4;Bjšrklund et al. (2006);n/a;n/a;FALSE
+Reep1;FBgn0261564;Q9W1X3;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG31694;FBgn0051694;Q9VQI5;Bjšrklund et al. (2006);viable;n/a;FALSE
+hiw;FBgn0030600;Q9NB71;Bjšrklund et al. (2006);neuroanatomy defective;n/a;FALSE
+hiw;FBgn0030600;X2JF19;Bjšrklund et al. (2006);neuroanatomy defective;n/a;FALSE
+CG6218;FBgn0038321;Q9VF86;Bjšrklund et al. (2006);viable;n/a;FALSE
+Not11;FBgn0034963;Q8MLP8;Bjšrklund et al. (2006);n/a;n/a;FALSE
+Not11;FBgn0034963;Q9W1C6;Bjšrklund et al. (2006);n/a;n/a;FALSE
+Pabp2;FBgn0005648;E2QC83;Bjšrklund et al. (2006);viable;n/a;FALSE
+Pabp2;FBgn0005648;Q7KNF2;Bjšrklund et al. (2006);viable;n/a;FALSE
+Rack1;FBgn0020618;M9PB67;Bjšrklund et al. (2006);n/a;n/a;FALSE
+Rack1;FBgn0020618;M9PCC1;Bjšrklund et al. (2006);n/a;n/a;FALSE
+Rack1;FBgn0020618;O18640;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG17994;FBgn0033072;A1Z6K9;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG17994;FBgn0033072;Q8SXL7;Bjšrklund et al. (2006);n/a;n/a;FALSE
+Spx;FBgn0015818;Q24534;Bjšrklund et al. (2006);n/a;n/a;FALSE
+Spx;FBgn0015818;Q9W424;Bjšrklund et al. (2006);n/a;n/a;FALSE
+EloB;FBgn0023212;O44226;Bjšrklund et al. (2006);n/a;n/a;FALSE
+EloB;FBgn0023212;Q8MYX5;Bjšrklund et al. (2006);n/a;n/a;FALSE
+Prosalpha6;FBgn0250843;I0DHK3;Bjšrklund et al. (2006);n/a;n/a;FALSE
+Prosalpha6;FBgn0250843;P12881;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG17180;FBgn0035140;Q8T8V3;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG17180;FBgn0035140;Q9W0Q3;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG12050;FBgn0032915;Q95RG7;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG12050;FBgn0032915;Q9VIG1;Bjšrklund et al. (2006);n/a;n/a;FALSE
+Rpn10;FBgn0015283;M9PIG8;Bjšrklund et al. (2006);n/a;n/a;FALSE
+Rpn10;FBgn0015283;P55035;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG32409;FBgn0052409;Q5U108;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG32409;FBgn0052409;Q8I937;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG32409;FBgn0052409;Q8MR24;Bjšrklund et al. (2006);n/a;n/a;FALSE
+RpL3;FBgn0020910;O16797;Bjšrklund et al. (2006);n/a;n/a;FALSE
+Rpn11;FBgn0028694;Q9V3H2;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG3847;FBgn0029867;Q95S50;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG3847;FBgn0029867;Q9W403;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CSN3;FBgn0027055;Q8SYG2;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG9981;FBgn0030746;Q9VXG7;Bjšrklund et al. (2006);n/a;n/a;FALSE
+Prosbeta7;FBgn0250746;Q9VNA5;Bjšrklund et al. (2006);n/a;n/a;FALSE
+Sod3;FBgn0033631;Q0E9C3;Bjšrklund et al. (2006);n/a;n/a;FALSE
+Sod3;FBgn0033631;Q5U195;Bjšrklund et al. (2006);n/a;n/a;FALSE
+Sod3;FBgn0033631;Q7JR71;Bjšrklund et al. (2006);n/a;n/a;FALSE
+Sod3;FBgn0033631;Q95T42;Bjšrklund et al. (2006);n/a;n/a;FALSE
+RpS18;FBgn0010411;P41094;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG18012;FBgn0038552;Q9VEE9;Bjšrklund et al. (2006);n/a;n/a;FALSE
+RpL10Ab;FBgn0036213;Q8IGE1;Bjšrklund et al. (2006);n/a;n/a;FALSE
+RpL10Ab;FBgn0036213;Q8IGJ3;Bjšrklund et al. (2006);n/a;n/a;FALSE
+RpL10Ab;FBgn0036213;Q9VTP4;Bjšrklund et al. (2006);n/a;n/a;FALSE
+Spn27A;FBgn0028990;Q9V3N1;Bjšrklund et al. (2006);female sterile;n/a;FALSE
+CG9667;FBgn0037550;Q9VHV6;Bjšrklund et al. (2006);n/a;n/a;FALSE
+RpL7;FBgn0005593;P32100;Bjšrklund et al. (2006);n/a;n/a;FALSE
+RpL7;FBgn0005593;X2J5G6;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG4619;FBgn0032166;Q7KTG0;Bjšrklund et al. (2006);n/a;n/a;FALSE
+RpL4;FBgn0003279;P09180;Bjšrklund et al. (2006);n/a;n/a;FALSE
+Nak;FBgn0015772;Q7KT38;Bjšrklund et al. (2006);viable;n/a;FALSE
+Nak;FBgn0015772;Q8MSQ7;Bjšrklund et al. (2006);viable;n/a;FALSE
+Nak;FBgn0015772;Q95TP2;Bjšrklund et al. (2006);viable;n/a;FALSE
+Nak;FBgn0015772;Q9U485;Bjšrklund et al. (2006);viable;n/a;FALSE
+Nak;FBgn0015772;Q9VJ30;Bjšrklund et al. (2006);viable;n/a;FALSE
+Nak;FBgn0015772;X2J946;Bjšrklund et al. (2006);viable;n/a;FALSE
+alphaTub85E;FBgn0003886;P06604;Bjšrklund et al. (2006);n/a;n/a;FALSE
+mwh;FBgn0264272;M9PDL4;Bjšrklund et al. (2006);n/a;n/a;FALSE
+mwh;FBgn0264272;M9PE53;Bjšrklund et al. (2006);n/a;n/a;FALSE
+mwh;FBgn0264272;Q9W0J2;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG7033;FBgn0030086;Q9W392;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG4266;FBgn0034598;A8DYK5;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG4266;FBgn0034598;Q95TR3;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG4266;FBgn0034598;Q9W2K4;Bjšrklund et al. (2006);n/a;n/a;FALSE
+crq;FBgn0015924;A4UZX7;Bjšrklund et al. (2006);viable;n/a;FALSE
+crq;FBgn0015924;Q27367;Bjšrklund et al. (2006);viable;n/a;FALSE
+crq;FBgn0015924;Q8SZG1;Bjšrklund et al. (2006);viable;n/a;FALSE
+Klp67A;FBgn0004379;M9PF35;Bjšrklund et al. (2006);n/a;n/a;FALSE
+Klp67A;FBgn0004379;P91945;Bjšrklund et al. (2006);n/a;n/a;FALSE
+Klp67A;FBgn0004379;Q00084;Bjšrklund et al. (2006);n/a;n/a;FALSE
+Klp67A;FBgn0004379;Q9VSW5;Bjšrklund et al. (2006);n/a;n/a;FALSE
+Prosalpha5;FBgn0016697;Q95083;Bjšrklund et al. (2006);n/a;n/a;FALSE
+ITP;FBgn0035023;E1JGW3;Bjšrklund et al. (2006);n/a;n/a;FALSE
+ITP;FBgn0035023;Q0E8W5;Bjšrklund et al. (2006);n/a;n/a;FALSE
+ITP;FBgn0035023;Q9W151;Bjšrklund et al. (2006);n/a;n/a;FALSE
+alphaCOP;FBgn0025725;O77285;Bjšrklund et al. (2006);viable;n/a;FALSE
+alphaCOP;FBgn0025725;Q9W0B8;Bjšrklund et al. (2006);viable;n/a;FALSE
+CG1315;FBgn0026565;O97069;Bjšrklund et al. (2006);viable;n/a;FALSE
+CG3760;FBgn0022343;Q8MMC4;Bjšrklund et al. (2006);viable;n/a;FALSE
+CG10737;FBgn0034420;A1ZBH5;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG10737;FBgn0034420;B7YZL1;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG10737;FBgn0034420;B7YZL2;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG10737;FBgn0034420;B7YZL3;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG10737;FBgn0034420;B7YZL5;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG10737;FBgn0034420;B7YZL6;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG10737;FBgn0034420;B7YZL7;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG10737;FBgn0034420;B7YZL8;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG10737;FBgn0034420;Q0E919;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG10737;FBgn0034420;Q1RKY1;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG10737;FBgn0034420;Q7YTZ4;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG10737;FBgn0034420;Q95TV9;Bjšrklund et al. (2006);n/a;n/a;FALSE
+Fbp1;FBgn0000639;M9PFK6;Bjšrklund et al. (2006);n/a;n/a;FALSE
+Fbp1;FBgn0000639;Q04691;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG10590;FBgn0035622;Q9VRN1;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG14977;FBgn0035469;M9PBM4;Bjšrklund et al. (2006), GO size mutant;n/a;n/a;FALSE
+CG14977;FBgn0035469;Q9VZL6;Bjšrklund et al. (2006), GO size mutant;n/a;n/a;FALSE
+CG17906;FBgn0032086;Q9VLF7;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CkIalpha;FBgn0015024;E1JJI5;Bjšrklund et al. (2006);female sterile;n/a;FALSE
+CkIalpha;FBgn0015024;P54367;Bjšrklund et al. (2006);female sterile;n/a;FALSE
+cN-IIIB;FBgn0034988;Q9W197;Bjšrklund et al. (2006);viable;n/a;FALSE
+CG3939;FBgn0040396;Q9U1K7;Bjšrklund et al. (2006);n/a;n/a;FALSE
+su(r);FBgn0086450;Q4TWT4;Bjšrklund et al. (2006);viable;n/a;FALSE
+su(r);FBgn0086450;Q94914;Bjšrklund et al. (2006);viable;n/a;FALSE
+su(r);FBgn0086450;Q95U76;Bjšrklund et al. (2006);viable;n/a;FALSE
+su(r);FBgn0086450;Q9W374;Bjšrklund et al. (2006);viable;n/a;FALSE
+CG9928;FBgn0032472;Q8SY60;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG9928;FBgn0032472;Q9VK39;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG18131;FBgn0031343;Q0E8U8;Bjšrklund et al. (2006);viable;n/a;FALSE
+CG18131;FBgn0031343;Q8IPW9;Bjšrklund et al. (2006);viable;n/a;FALSE
+CG18131;FBgn0031343;Q8T909;Bjšrklund et al. (2006);viable;n/a;FALSE
+CG7546;FBgn0035793;B7Z0D3;Bjšrklund et al. (2006);viable;n/a;FALSE
+CG7546;FBgn0035793;B7Z0D4;Bjšrklund et al. (2006);viable;n/a;FALSE
+CG7546;FBgn0035793;M9ND57;Bjšrklund et al. (2006);viable;n/a;FALSE
+CG7546;FBgn0035793;M9PBU3;Bjšrklund et al. (2006);viable;n/a;FALSE
+CG7546;FBgn0035793;M9PEE7;Bjšrklund et al. (2006);viable;n/a;FALSE
+CG7546;FBgn0035793;M9PHN9;Bjšrklund et al. (2006);viable;n/a;FALSE
+CG7546;FBgn0035793;Q7K3F6;Bjšrklund et al. (2006);viable;n/a;FALSE
+CG7546;FBgn0035793;Q8MQJ3;Bjšrklund et al. (2006);viable;n/a;FALSE
+CG7546;FBgn0035793;Q9VS82;Bjšrklund et al. (2006);viable;n/a;FALSE
+CG7546;FBgn0035793;Q9VS83;Bjšrklund et al. (2006);viable;n/a;FALSE
+Sp7;FBgn0037515;Q95SU8;Bjšrklund et al. (2006);n/a;n/a;FALSE
+Sp7;FBgn0037515;Q9V3Z2;Bjšrklund et al. (2006);n/a;n/a;FALSE
+slgA;FBgn0003423;A4V4U5;Bjšrklund et al. (2006);hypoactive;n/a;FALSE
+slgA;FBgn0003423;M9NFJ2;Bjšrklund et al. (2006);hypoactive;n/a;FALSE
+slgA;FBgn0003423;M9NHG9;Bjšrklund et al. (2006);hypoactive;n/a;FALSE
+slgA;FBgn0003423;Q04499;Bjšrklund et al. (2006);hypoactive;n/a;FALSE
+Ppm1;FBgn0035143;Q9W0Q0;Bjšrklund et al. (2006);n/a;n/a;FALSE
+Pex10;FBgn0035233;Q9W0D7;Bjšrklund et al. (2006);n/a;n/a;FALSE
+Wdr82;FBgn0032030;Q9VLN1;Bjšrklund et al. (2006);viable;n/a;FALSE
+shep;FBgn0052423;Q8MSV2;Bjšrklund et al. (2006);viable;n/a;FALSE
+EF2;FBgn0000559;P13060;Bjšrklund et al. (2006);n/a;n/a;FALSE
+Dyrk2;FBgn0016930;I0B8L2;Bjšrklund et al. (2006);olfaction defective;n/a;FALSE
+Dyrk2;FBgn0016930;M9PDF9;Bjšrklund et al. (2006);olfaction defective;n/a;FALSE
+Dyrk2;FBgn0016930;Q9V3D5;Bjšrklund et al. (2006);olfaction defective;n/a;FALSE
+Ect4;FBgn0262579;A8JNN1;Bjšrklund et al. (2006);n/a;n/a;FALSE
+Ect4;FBgn0262579;A8JNN2;Bjšrklund et al. (2006);n/a;n/a;FALSE
+Ect4;FBgn0262579;A8JNN3;Bjšrklund et al. (2006);n/a;n/a;FALSE
+Ect4;FBgn0262579;M9NE45;Bjšrklund et al. (2006);n/a;n/a;FALSE
+Ect4;FBgn0262579;M9NFP2;Bjšrklund et al. (2006);n/a;n/a;FALSE
+Ect4;FBgn0262579;M9PHR5;Bjšrklund et al. (2006);n/a;n/a;FALSE
+Ect4;FBgn0262579;Q6IDD9;Bjšrklund et al. (2006);n/a;n/a;FALSE
+RpS20;FBgn0019936;P55828;Bjšrklund et al. (2006);n/a;n/a;FALSE
+RpS4;FBgn0011284;P41042;Bjšrklund et al. (2006);n/a;n/a;FALSE
+RpS4;FBgn0011284;X2JGM9;Bjšrklund et al. (2006);n/a;n/a;FALSE
+Rpt2;FBgn0015282;P48601;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG14715;FBgn0037930;Q9VGK3;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CoRest;FBgn0261573;C7LAG1;Bjšrklund et al. (2006);viable;n/a;FALSE
+CoRest;FBgn0261573;M9NHB6;Bjšrklund et al. (2006);viable;n/a;FALSE
+CoRest;FBgn0261573;M9PJR2;Bjšrklund et al. (2006);viable;n/a;FALSE
+CoRest;FBgn0261573;Q59E36;Bjšrklund et al. (2006);viable;n/a;FALSE
+RpL24;FBgn0032518;Q8SY98;Bjšrklund et al. (2006);n/a;n/a;FALSE
+RpL24;FBgn0032518;Q9VJY6;Bjšrklund et al. (2006);n/a;n/a;FALSE
+RpL24;FBgn0032518;X2JE06;Bjšrklund et al. (2006);n/a;n/a;FALSE
+eIF4G;FBgn0023213;A8DZ29;Bjšrklund et al. (2006);n/a;n/a;FALSE
+eIF4G;FBgn0023213;O61380;Bjšrklund et al. (2006);n/a;n/a;FALSE
+eIF4G;FBgn0023213;Q7YU50;Bjšrklund et al. (2006);n/a;n/a;FALSE
+vap;FBgn0003969;Q8IR23;Bjšrklund et al. (2006);short lived;n/a;FALSE
+vap;FBgn0003969;Q8T9B1;Bjšrklund et al. (2006);short lived;n/a;FALSE
+CDC45L;FBgn0026143;O96989;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG31856;FBgn0051856;Q8MRV3;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG9666;FBgn0036856;Q8MSW4;Bjšrklund et al. (2006);viable;n/a;FALSE
+fne;FBgn0086675;E1NZB4;Bjšrklund et al. (2006);n/a;n/a;FALSE
+fne;FBgn0086675;Q9VYI0;Bjšrklund et al. (2006);n/a;n/a;FALSE
+HIP-R;FBgn0029676;E2QD63;Bjšrklund et al. (2006);n/a;n/a;FALSE
+HIP-R;FBgn0029676;Q86DS1;Bjšrklund et al. (2006);n/a;n/a;FALSE
+stj;FBgn0261041;Q7K0H4;Bjšrklund et al. (2006);n/a;n/a;FALSE
+stj;FBgn0261041;Q95R75;Bjšrklund et al. (2006);n/a;n/a;FALSE
+RpL37A;FBgn0261608;M9MRF2;Bjšrklund et al. (2006);n/a;n/a;FALSE
+RpL37A;FBgn0261608;Q9VMU4;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG13993;FBgn0031776;Q9VMH8;Bjšrklund et al. (2006);n/a;n/a;FALSE
+betaTub85D;FBgn0003889;P61857;Bjšrklund et al. (2006);male sterile;n/a;FALSE
+CG2556;FBgn0030396;Q9VYM2;Bjšrklund et al. (2006);viable;n/a;FALSE
+Incenp;FBgn0260991;Q7JRJ9;Bjšrklund et al. (2006);n/a;n/a;FALSE
+Incenp;FBgn0260991;Q8IGP7;Bjšrklund et al. (2006);n/a;n/a;FALSE
+Incenp;FBgn0260991;Q95R61;Bjšrklund et al. (2006);n/a;n/a;FALSE
+RpL32;FBgn0002626;P04359;Bjšrklund et al. (2006);wildn/atype;n/a;FALSE
+endos;FBgn0061515;Q9VUB8;Bjšrklund et al. (2006);female sterile;n/a;FALSE
+Fer3;FBgn0037937;Q9VGJ5;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG12592;FBgn0037811;Q9VGZ8;Bjšrklund et al. (2006);n/a;n/a;FALSE
+Cenp-C;FBgn0266916;Q86NY1;Bjšrklund et al. (2006);n/a;n/a;FALSE
+Cenp-C;FBgn0266916;Q9VHP9;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG7101;FBgn0030963;Q95RC3;Bjšrklund et al. (2006);viable;n/a;FALSE
+CG7101;FBgn0030963;Q9VWP7;Bjšrklund et al. (2006);viable;n/a;FALSE
+gammaCOP;FBgn0028968;Q2VA12;Bjšrklund et al. (2006);n/a;n/a;FALSE
+gammaCOP;FBgn0028968;Q8I0G5;Bjšrklund et al. (2006);n/a;n/a;FALSE
+Nek2;FBgn0029970;Q9W3N8;Bjšrklund et al. (2006);n/a (mitotic in vitro RNAi);n/a;FALSE
+nito;FBgn0027548;Q7KMJ6;Bjšrklund et al. (2006);n/a;n/a;FALSE
+nito;FBgn0027548;Q8T0B2;Bjšrklund et al. (2006);n/a;n/a;FALSE
+nito;FBgn0027548;Q95SU9;Bjšrklund et al. (2006);n/a;n/a;FALSE
+Kal1;FBgn0039155;Q95SS0;Bjšrklund et al. (2006);viable;n/a;FALSE
+Kal1;FBgn0039155;Q9VCC7;Bjšrklund et al. (2006);viable;n/a;FALSE
+RpL40;FBgn0003941;P18101;Bjšrklund et al. (2006);n/a;n/a;FALSE
+RpL40;FBgn0003941;Q7JYK1;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG6329;FBgn0033872;Q7K188;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG15099;FBgn0034400;A1ZBE8;Bjšrklund et al. (2006);n/a;n/a;FALSE
+Ubi-p63E;FBgn0003943;A4V1F9;Bjšrklund et al. (2006);viable;n/a;FALSE
+Ubi-p63E;FBgn0003943;P0CG69;Bjšrklund et al. (2006);viable;n/a;FALSE
+Ubi-p63E;FBgn0003943;Q24575;Bjšrklund et al. (2006);viable;n/a;FALSE
+Ubi-p63E;FBgn0003943;Q24576;Bjšrklund et al. (2006);viable;n/a;FALSE
+Ubi-p63E;FBgn0003943;Q24577;Bjšrklund et al. (2006);viable;n/a;FALSE
+Ubi-p63E;FBgn0003943;Q27927;Bjšrklund et al. (2006);viable;n/a;FALSE
+Ubi-p63E;FBgn0003943;Q7JPZ2;Bjšrklund et al. (2006);viable;n/a;FALSE
+Ubi-p63E;FBgn0003943;Q7JPZ3;Bjšrklund et al. (2006);viable;n/a;FALSE
+Ubi-p63E;FBgn0003943;Q8MSM5;Bjšrklund et al. (2006);viable;n/a;FALSE
+Ubi-p63E;FBgn0003943;Q99347;Bjšrklund et al. (2006);viable;n/a;FALSE
+Ubi-p63E;FBgn0003943;Q99348;Bjšrklund et al. (2006);viable;n/a;FALSE
+Ubi-p63E;FBgn0003943;Q99349;Bjšrklund et al. (2006);viable;n/a;FALSE
+Ubi-p63E;FBgn0003943;Q99350;Bjšrklund et al. (2006);viable;n/a;FALSE
+Ubi-p63E;FBgn0003943;Q99351;Bjšrklund et al. (2006);viable;n/a;FALSE
+Myt1;FBgn0040298;Q9NI63;Bjšrklund et al. (2006), GO size mutant;visible;n/a;FALSE
+CSN8;FBgn0261437;Q7KTH8;Bjšrklund et al. (2006);n/a;n/a;FALSE
+mRpL27;FBgn0053002;Q86BM8;Bjšrklund et al. (2006);n/a;n/a;FALSE
+Pak3;FBgn0044826;Q8IGZ0;Bjšrklund et al. (2006);n/a;n/a;FALSE
+Pak3;FBgn0044826;Q95SL7;Bjšrklund et al. (2006);n/a;n/a;FALSE
+Pak3;FBgn0044826;Q9VEV1;Bjšrklund et al. (2006);n/a;n/a;FALSE
+beta'COP;FBgn0025724;O62621;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG42321;FBgn0259221;A1Z9C8;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG42321;FBgn0259221;B7YZF5;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG42321;FBgn0259221;B7YZF6;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG42321;FBgn0259221;B7YZF7;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG42321;FBgn0259221;B7YZF8;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG42321;FBgn0259221;B7YZF9;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG42321;FBgn0259221;B7YZG0;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG42321;FBgn0259221;Q0E990;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG42321;FBgn0259221;Q6AWM7;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG42321;FBgn0259221;Q8T0I4;Bjšrklund et al. (2006);n/a;n/a;FALSE
+dpr10;FBgn0052057;M9PF17;Bjšrklund et al. (2006);n/a;n/a;FALSE
+dpr10;FBgn0052057;Q8MS24;Bjšrklund et al. (2006);n/a;n/a;FALSE
+dpr10;FBgn0052057;Q9VT83;Bjšrklund et al. (2006);n/a;n/a;FALSE
+Hmt4-20;FBgn0025639;M9NE25;Bjšrklund et al. (2006);viable;n/a;FALSE
+Hmt4-20;FBgn0025639;Q9W5E0;Bjšrklund et al. (2006);viable;n/a;FALSE
+alien;FBgn0013746;M9PFB5;Bjšrklund et al. (2006);viable;n/a;FALSE
+alien;FBgn0013746;Q94899;Bjšrklund et al. (2006);viable;n/a;FALSE
+Wee1;FBgn0011737;M9PB57;Bjšrklund et al. (2006);female sterile;n/a;FALSE
+Wee1;FBgn0011737;P54350;Bjšrklund et al. (2006);female sterile;n/a;FALSE
+RpA-70;FBgn0010173;Q24492;Bjšrklund et al. (2006);viable;n/a;FALSE
+bip2;FBgn0026262;Q8MSB9;Bjšrklund et al. (2006);n/a;n/a;FALSE
+bip2;FBgn0026262;Q8T9I5;Bjšrklund et al. (2006);n/a;n/a;FALSE
+bip2;FBgn0026262;Q95RM4;Bjšrklund et al. (2006);n/a;n/a;FALSE
+bip2;FBgn0026262;Q9U1I0;Bjšrklund et al. (2006);n/a;n/a;FALSE
+bip2;FBgn0026262;Q9V4D4;Bjšrklund et al. (2006);n/a;n/a;FALSE
+bip2;FBgn0026262;Q9XZU7;Bjšrklund et al. (2006);n/a;n/a;FALSE
+Cdk9;FBgn0019949;O17432;Bjšrklund et al. (2006);n/a;n/a;FALSE
+Prosbeta5;FBgn0029134;Q7K148;Bjšrklund et al. (2006);n/a;n/a;FALSE
+Prosbeta5;FBgn0029134;Q9NHX7;Bjšrklund et al. (2006);n/a;n/a;FALSE
+alphaTub84D;FBgn0003885;P06605;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG15544;FBgn0039804;Q9VA34;Bjšrklund et al. (2006);n/a;n/a;FALSE
+Cp1;FBgn0013770;Q95029;Bjšrklund et al. (2006);femalen/asterile;n/a;FALSE
+CNT1;FBgn0033371;A1Z7N3;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG6613;FBgn0034694;Q9W293;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG8675;FBgn0030834;Q9VX62;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG31908;FBgn0051908;Q3YNA2;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG31908;FBgn0051908;Q8T9H8;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG3107;FBgn0033005;Q9V9E3;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG1602;FBgn0033186;Q8MSB3;Bjšrklund et al. (2006);viable;n/a;FALSE
+RpL5;FBgn0064225;Q9NIU2;Bjšrklund et al. (2006), FlyBase size mutant;n/a;n/a;FALSE
+RpL5;FBgn0064225;Q9W5R8;Bjšrklund et al. (2006), FlyBase size mutant;n/a;n/a;FALSE
+RpL5;FBgn0064225;R9Q794;Bjšrklund et al. (2006), FlyBase size mutant;n/a;n/a;FALSE
+CG5189;FBgn0034350;Q9V8I2;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG12057;FBgn0030098;Q9W377;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG3335;FBgn0036018;Q8MYR4;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG3335;FBgn0036018;Q9VT19;Bjšrklund et al. (2006);n/a;n/a;FALSE
+MED11;FBgn0036811;Q9VVS4;Bjšrklund et al. (2006);n/a;n/a;FALSE
+Caps;FBgn0053653;Q9NHE5;Bjšrklund et al. (2006);touch sensitivity defective;n/a;FALSE
+CG42788;FBgn0261859;Q9VFD3;Bjšrklund et al. (2006);n/a;n/a;FALSE
+alpha-Man-IIa;FBgn0011740;Q24451;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG7943;FBgn0039741;Q7K483;Bjšrklund et al. (2006);n/a;n/a;FALSE
+Tk;FBgn0037976;Q9VGE8;Bjšrklund et al. (2006);n/a;n/a;FALSE
+Taf2;FBgn0011836;E8NHB1;Bjšrklund et al. (2006);n/a;n/a;FALSE
+Taf2;FBgn0011836;Q24325;Bjšrklund et al. (2006);n/a;n/a;FALSE
+godzilla;FBgn0037442;Q8T089;Bjšrklund et al. (2006);n/a;n/a;FALSE
+godzilla;FBgn0037442;Q9VI20;Bjšrklund et al. (2006);n/a;n/a;FALSE
+Vps36;FBgn0086785;Q9VU87;Bjšrklund et al. (2006);n/a;n/a;FALSE
+gw;FBgn0051992;Q8SY33;Bjšrklund et al. (2006);n/a;n/a;FALSE
+Eip71CD;FBgn0000565;M9PCL6;Bjšrklund et al. (2006);viable;n/a;FALSE
+Eip71CD;FBgn0000565;M9PI66;Bjšrklund et al. (2006);viable;n/a;FALSE
+Eip71CD;FBgn0000565;P08761;Bjšrklund et al. (2006);viable;n/a;FALSE
+Eip71CD;FBgn0000565;Q6AWF7;Bjšrklund et al. (2006);viable;n/a;FALSE
+Eip71CD;FBgn0000565;Q7KUM8;Bjšrklund et al. (2006);viable;n/a;FALSE
+Eip71CD;FBgn0000565;Q7KUN2;Bjšrklund et al. (2006);viable;n/a;FALSE
+CG4650;FBgn0032549;Q8MS70;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG4650;FBgn0032549;Q9VJR8;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG4650;FBgn0032549;X2JAH5;Bjšrklund et al. (2006);n/a;n/a;FALSE
+mld;FBgn0263490;Q8IMW5;Bjšrklund et al. (2006);viable;n/a;FALSE
+mld;FBgn0263490;Q8MSR6;Bjšrklund et al. (2006);viable;n/a;FALSE
+RpL6;FBgn0039857;Q9V9W2;Bjšrklund et al. (2006);n/a;n/a;FALSE
+RpL6;FBgn0039857;Q9V9W3;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG1907;FBgn0039674;Q9VAJ9;Bjšrklund et al. (2006);n/a;n/a;FALSE
+RpS15Ab;FBgn0033555;Q7KR04;Bjšrklund et al. (2006);n/a;n/a;FALSE
+Pdk1;FBgn0020386;A4V164;Bjšrklund et al. (2006), FlyBase size mutant, GO size mutant;small body;n/a;FALSE
+Pdk1;FBgn0020386;A4V166;Bjšrklund et al. (2006), FlyBase size mutant, GO size mutant;small body;n/a;FALSE
+Pdk1;FBgn0020386;H5V8B9;Bjšrklund et al. (2006), FlyBase size mutant, GO size mutant;small body;n/a;FALSE
+Pdk1;FBgn0020386;Q9W0V1;Bjšrklund et al. (2006), FlyBase size mutant, GO size mutant;small body;n/a;FALSE
+CG17209;FBgn0030687;A8JUY3;Bjšrklund et al. (2006);n/a;n/a;FALSE
+Cul4;FBgn0033260;Q5BI50;Bjšrklund et al. (2006);n/a;n/a;FALSE
+Cul4;FBgn0033260;Q961E0;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG8891;FBgn0031663;Q9VMW7;Bjšrklund et al. (2006);viable;n/a;FALSE
+Hsp26;FBgn0001225;P02517;Bjšrklund et al. (2006);viable;n/a;FALSE
+Hsp26;FBgn0001225;X2JGG6;Bjšrklund et al. (2006);viable;n/a;FALSE
+Ndc80;FBgn0030500;Q9VYB1;Bjšrklund et al. (2006);n/a;n/a;FALSE
+vig2;FBgn0046214;Q960D3;Bjšrklund et al. (2006);viable;n/a;FALSE
+vig2;FBgn0046214;Q9VBX3;Bjšrklund et al. (2006);viable;n/a;FALSE
+tral;FBgn0041775;M9PCB7;Bjšrklund et al. (2006);n/a;n/a;FALSE
+tral;FBgn0041775;M9PF14;Bjšrklund et al. (2006);n/a;n/a;FALSE
+tral;FBgn0041775;M9PF20;Bjšrklund et al. (2006);n/a;n/a;FALSE
+tral;FBgn0041775;M9PFB2;Bjšrklund et al. (2006);n/a;n/a;FALSE
+tral;FBgn0041775;M9PFF9;Bjšrklund et al. (2006);n/a;n/a;FALSE
+tral;FBgn0041775;M9PFG3;Bjšrklund et al. (2006);n/a;n/a;FALSE
+tral;FBgn0041775;M9PI44;Bjšrklund et al. (2006);n/a;n/a;FALSE
+tral;FBgn0041775;Q9VTZ0;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG18081;FBgn0036537;Q9VUU7;Bjšrklund et al. (2006);n/a;n/a;FALSE
+Cdk12;FBgn0037093;M9PG50;Bjšrklund et al. (2006);n/a;n/a;FALSE
+Cdk12;FBgn0037093;Q9VP22;Bjšrklund et al. (2006);n/a;n/a;FALSE
+Tor;FBgn0021796;M9PFS0;Bjšrklund et al. (2006), FlyBase size mutant, GO size mutant;developmental rate defective, small body, small cell size;n/a;FALSE
+Tor;FBgn0021796;Q8T9I6;Bjšrklund et al. (2006), FlyBase size mutant, GO size mutant;developmental rate defective, small body, small cell size;n/a;FALSE
+Tor;FBgn0021796;Q960H0;Bjšrklund et al. (2006), FlyBase size mutant, GO size mutant;developmental rate defective, small body, small cell size;n/a;FALSE
+Tor;FBgn0021796;Q9VK45;Bjšrklund et al. (2006), FlyBase size mutant, GO size mutant;developmental rate defective, small body, small cell size;n/a;FALSE
+Prp38;FBgn0050342;Q7JVL3;Bjšrklund et al. (2006);n/a;n/a;FALSE
+Prosbeta3;FBgn0026380;Q9XYN7;Bjšrklund et al. (2006);n/a;n/a;FALSE
+Pop2;FBgn0036239;E1JHY7;Bjšrklund et al. (2006);n/a;n/a;FALSE
+Pop2;FBgn0036239;Q8I0I5;Bjšrklund et al. (2006);n/a;n/a;FALSE
+Pop2;FBgn0036239;Q8IGD6;Bjšrklund et al. (2006);n/a;n/a;FALSE
+Pop2;FBgn0036239;Q8MR41;Bjšrklund et al. (2006);n/a;n/a;FALSE
+Pop2;FBgn0036239;Q9VTS4;Bjšrklund et al. (2006);n/a;n/a;FALSE
+Pop2;FBgn0036239;X2JCC3;Bjšrklund et al. (2006);n/a;n/a;FALSE
+Smg5;FBgn0019890;Q8T080;Bjšrklund et al. (2006);neuroanatomy;n/a;FALSE
+Smg5;FBgn0019890;Q95TL1;Bjšrklund et al. (2006);neuroanatomy;n/a;FALSE
+Smg5;FBgn0019890;Q9V414;Bjšrklund et al. (2006);neuroanatomy;n/a;FALSE
+rux;FBgn0003302;M9NDP7;Bjšrklund et al. (2006);male sterile;n/a;FALSE
+rux;FBgn0003302;P50445;Bjšrklund et al. (2006);male sterile;n/a;FALSE
+Pxt;FBgn0261987;Q9VEG6;Bjšrklund et al. (2006);n/a;n/a;FALSE
+Pp1alpha-96A;FBgn0003134;P48461;Bjšrklund et al. (2006);viable;n/a;FALSE
+Sdr;FBgn0038279;Q8T001;Bjšrklund et al. (2006), FlyBase size mutant;n/a;n/a;FALSE
+Sdr;FBgn0038279;Q9VFE2;Bjšrklund et al. (2006), FlyBase size mutant;n/a;n/a;FALSE
+CkIIbeta;FBgn0000259;A4V4C1;Bjšrklund et al. (2006);circadian rhythm defective;n/a;FALSE
+CkIIbeta;FBgn0000259;M9NDU6;Bjšrklund et al. (2006);circadian rhythm defective;n/a;FALSE
+CkIIbeta;FBgn0000259;M9NGA3;Bjšrklund et al. (2006);circadian rhythm defective;n/a;FALSE
+CkIIbeta;FBgn0000259;M9PHA6;Bjšrklund et al. (2006);circadian rhythm defective;n/a;FALSE
+CkIIbeta;FBgn0000259;P08182;Bjšrklund et al. (2006);circadian rhythm defective;n/a;FALSE
+CkIIbeta;FBgn0000259;Q9NGY7;Bjšrklund et al. (2006);circadian rhythm defective;n/a;FALSE
+CkIIbeta;FBgn0000259;Q9NGY8;Bjšrklund et al. (2006);circadian rhythm defective;n/a;FALSE
+CkIIbeta;FBgn0000259;Q9NGY9;Bjšrklund et al. (2006);circadian rhythm defective;n/a;FALSE
+eIF3-S9;FBgn0034237;E2QCG7;Bjšrklund et al. (2006);n/a;n/a;FALSE
+eIF3-S9;FBgn0034237;Q0E940;Bjšrklund et al. (2006);n/a;n/a;FALSE
+AMPKalpha;FBgn0023169;O18645;Bjšrklund et al. (2006), FlyBase size mutant, GO size mutant;n/a;n/a;FALSE
+AMPKalpha;FBgn0023169;Q5U118;Bjšrklund et al. (2006), FlyBase size mutant, GO size mutant;n/a;n/a;FALSE
+AMPKalpha;FBgn0023169;Q7KK41;Bjšrklund et al. (2006), FlyBase size mutant, GO size mutant;n/a;n/a;FALSE
+CG15067;FBgn0034331;A1ZB61;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG15067;FBgn0034331;Q8SYA7;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG42699;FBgn0261610;Q9W474;Bjšrklund et al. (2006);n/a;n/a;FALSE
+betaTub97EF;FBgn0003890;Q8MST5;Bjšrklund et al. (2006);viable;n/a;FALSE
+betaTub97EF;FBgn0003890;Q9VAX7;Bjšrklund et al. (2006);viable;n/a;FALSE
+Eig71Ec;FBgn0004590;Q24073;Bjšrklund et al. (2006);n/a;n/a;FALSE
+Eig71Ec;FBgn0004590;Q7K0J6;Bjšrklund et al. (2006);n/a;n/a;FALSE
+Eig71Ec;FBgn0004590;Q9VUS6;Bjšrklund et al. (2006);n/a;n/a;FALSE
+Mfap1;FBgn0035294;Q9W062;Bjšrklund et al. (2006);n/a;n/a;FALSE
+RpL28;FBgn0035422;D1Z3A1;Bjšrklund et al. (2006);n/a;n/a;FALSE
+RpL28;FBgn0035422;Q9VZS5;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG32000;FBgn0052000;A8DZ26;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG32000;FBgn0052000;L0MLL1;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG32000;FBgn0052000;Q7KQN3;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG32000;FBgn0052000;Q8IG91;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG32000;FBgn0052000;Q8IMA3;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG32000;FBgn0052000;Q8IMA5;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG32000;FBgn0052000;Q8IMA6;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG32000;FBgn0052000;Q8IMA7;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG32000;FBgn0052000;Q8SXV3;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG32000;FBgn0052000;Q8T0G2;Bjšrklund et al. (2006);n/a;n/a;FALSE
+RpS14a;FBgn0004403;P14130;Bjšrklund et al. (2006);n/a;n/a;FALSE
+yuri;FBgn0045842;A0A023GPQ3;Bjšrklund et al. (2006);viable;n/a;FALSE
+yuri;FBgn0045842;Q2PDT6;Bjšrklund et al. (2006);viable;n/a;FALSE
+yuri;FBgn0045842;Q7K540;Bjšrklund et al. (2006);viable;n/a;FALSE
+yuri;FBgn0045842;Q8IHC0;Bjšrklund et al. (2006);viable;n/a;FALSE
+yuri;FBgn0045842;Q8IP47;Bjšrklund et al. (2006);viable;n/a;FALSE
+yuri;FBgn0045842;Q95R28;Bjšrklund et al. (2006);viable;n/a;FALSE
+yuri;FBgn0045842;Q9V435;Bjšrklund et al. (2006);viable;n/a;FALSE
+yuri;FBgn0045842;Q9VJP8;Bjšrklund et al. (2006);viable;n/a;FALSE
+CG3163;FBgn0034961;Q9W1C8;Bjšrklund et al. (2006);n/a;n/a;FALSE
+pix;FBgn0086706;Q9VSS1;Bjšrklund et al. (2006), FlyBase size mutant;n/a;n/a;FALSE
+Pcd;FBgn0024841;O76454;Bjšrklund et al. (2006);viable;n/a;FALSE
+SH3PX1;FBgn0040475;Q9NCC3;Bjšrklund et al. (2006);viable;n/a;FALSE
+Doc3;FBgn0035954;Q8T6Q0;Bjšrklund et al. (2006);n/a;n/a;FALSE
+Doc3;FBgn0035954;Q9VST0;Bjšrklund et al. (2006);n/a;n/a;FALSE
+Socs36E;FBgn0041184;Q86P82;Bjšrklund et al. (2006);viable;n/a;FALSE
+Socs36E;FBgn0041184;Q8INY1;Bjšrklund et al. (2006);viable;n/a;FALSE
+Socs36E;FBgn0041184;Q8WTC2;Bjšrklund et al. (2006);viable;n/a;FALSE
+Socs36E;FBgn0041184;Q9VJA1;Bjšrklund et al. (2006);viable;n/a;FALSE
+sle;FBgn0037810;Q8INM3;Bjšrklund et al. (2006);n/a;n/a;FALSE
+RpL8;FBgn0261602;Q9V3G1;Bjšrklund et al. (2006), FlyBase size mutant, GO size mutant;n/a;n/a;FALSE
+CG11327;FBgn0031849;Q8T3Q8;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG11327;FBgn0031849;Q8WSG8;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG11327;FBgn0031849;Q9VM98;Bjšrklund et al. (2006);n/a;n/a;FALSE
+CG3570;FBgn0035035;Q9W138;FlyBase size mutant;n/a;n/a;FALSE
+chico;FBgn0024248;M9PCQ8;FlyBase size mutant, GO size mutant;n/a;n/a;FALSE
+chico;FBgn0024248;Q9XTN2;FlyBase size mutant, GO size mutant;n/a;n/a;FALSE
+Ca-P60A;FBgn0263006;P22700;FlyBase size mutant;n/a;n/a;FALSE
+Ca-P60A;FBgn0263006;Q95SB1;FlyBase size mutant;n/a;n/a;FALSE
+conu;FBgn0039994;Q8T0G4;FlyBase size mutant;n/a;n/a;FALSE
+Seipin;FBgn0040336;Q9V3X4;FlyBase size mutant;n/a;n/a;FALSE
+Nf1;FBgn0015269;O01397;FlyBase size mutant;n/a;n/a;FALSE
+Nf1;FBgn0015269;O01398;FlyBase size mutant;n/a;n/a;FALSE
+Nf1;FBgn0015269;O01399;FlyBase size mutant;n/a;n/a;FALSE
+Nf1;FBgn0015269;Q59DT9;FlyBase size mutant;n/a;n/a;FALSE
+Nf1;FBgn0015269;Q8IMS2;FlyBase size mutant;n/a;n/a;FALSE
+Nf1;FBgn0015269;Q95U43;FlyBase size mutant;n/a;n/a;FALSE
+Nf1;FBgn0015269;Q9VBJ2;FlyBase size mutant;n/a;n/a;FALSE
+Prpk;FBgn0035590;Q9VRJ6;FlyBase size mutant;n/a;n/a;FALSE
+Hcf;FBgn0039904;Q9V4C8;FlyBase size mutant;n/a;n/a;FALSE
+Rheb;FBgn0041191;Q9VND8;FlyBase size mutant, GO size mutant;n/a;n/a;FALSE
+Aven;FBgn0030410;Q9VYK8;FlyBase size mutant;n/a;n/a;FALSE
+srl;FBgn0037248;Q5U183;FlyBase size mutant;n/a;n/a;FALSE
+srl;FBgn0037248;Q8IH74;FlyBase size mutant;n/a;n/a;FALSE
+srl;FBgn0037248;Q8IPM0;FlyBase size mutant;n/a;n/a;FALSE
+srl;FBgn0037248;Q8IPM1;FlyBase size mutant;n/a;n/a;FALSE
+Pis;FBgn0030670;Q8IR29;FlyBase size mutant;n/a;n/a;FALSE
+Pis;FBgn0030670;Q8SX37;FlyBase size mutant;n/a;n/a;FALSE
+Pi3K21B;FBgn0020622;M9PAY7;FlyBase size mutant, GO size mutant;n/a;n/a;FALSE
+Pi3K21B;FBgn0020622;O18683;FlyBase size mutant, GO size mutant;n/a;n/a;FALSE
+Pi3K21B;FBgn0020622;Q7KTZ2;FlyBase size mutant, GO size mutant;n/a;n/a;FALSE
+park;FBgn0041100;Q7KTX7;FlyBase size mutant;n/a;n/a;FALSE
+park;FBgn0041100;Q86CZ3;FlyBase size mutant;n/a;n/a;FALSE
+park;FBgn0041100;Q86LE7;FlyBase size mutant;n/a;n/a;FALSE
+park;FBgn0041100;Q95TI4;FlyBase size mutant;n/a;n/a;FALSE
+RagA-B;FBgn0037647;Q9VHJ4;FlyBase size mutant;n/a;n/a;FALSE
+Tsc1;FBgn0026317;Q9U9A9;FlyBase size mutant, GO size mutant;n/a;n/a;FALSE
+Tsc1;FBgn0026317;Q9VCC9;FlyBase size mutant, GO size mutant;n/a;n/a;FALSE
+Trf2;FBgn0261793;M9PHD8;FlyBase size mutant;n/a;n/a;FALSE
+Trf2;FBgn0261793;Q07DP5;FlyBase size mutant;n/a;n/a;FALSE
+Trf2;FBgn0261793;Q7KA83;FlyBase size mutant;n/a;n/a;FALSE
+Trf2;FBgn0261793;Q8T052;FlyBase size mutant;n/a;n/a;FALSE
+Trf2;FBgn0261793;Q9XZD9;FlyBase size mutant;n/a;n/a;FALSE
+BthD;FBgn0030501;Q9VYB0;FlyBase size mutant;n/a;n/a;FALSE
+gbb;FBgn0024234;P27091;FlyBase size mutant;n/a;n/a;FALSE
+Hr96;FBgn0015240;Q24143;FlyBase size mutant;n/a;n/a;FALSE
+mi;FBgn0261786;Q9W1N8;FlyBase size mutant;n/a;n/a;FALSE
+tum;FBgn0086356;A1Z9I5;FlyBase size mutant;n/a;n/a;FALSE
+tum;FBgn0086356;Q8MRH0;FlyBase size mutant;n/a;n/a;FALSE
+tum;FBgn0086356;Q9N9Z9;FlyBase size mutant;n/a;n/a;FALSE
+borr;FBgn0032105;Q9VLD6;FlyBase size mutant;n/a;n/a;FALSE
+Ptp61F;FBgn0267487;Q8IRH4;FlyBase size mutant;n/a;n/a;FALSE
+Ptp61F;FBgn0267487;Q9W0G1;FlyBase size mutant;n/a;n/a;FALSE
+foxo;FBgn0038197;Q95V55;FlyBase size mutant, GO size mutant;n/a;n/a;FALSE
+trbl;FBgn0028978;Q9V3Z1;FlyBase size mutant;n/a;n/a;FALSE
+Lk6;FBgn0017581;Q94548;FlyBase size mutant;n/a;n/a;FALSE
+Lk6;FBgn0017581;Q9VGI4;FlyBase size mutant;n/a;n/a;FALSE
+Lk6;FBgn0017581;Q9VGI5;FlyBase size mutant;n/a;n/a;FALSE
+nmo;FBgn0011817;Q23993;FlyBase size mutant;n/a;n/a;FALSE
+nmo;FBgn0011817;Q23994;FlyBase size mutant;n/a;n/a;FALSE
+nmo;FBgn0011817;Q8IQ91;FlyBase size mutant;n/a;n/a;FALSE
+nmo;FBgn0011817;Q8T030;FlyBase size mutant;n/a;n/a;FALSE
+Z600;FBgn0004052;P22469;FlyBase size mutant;n/a;n/a;FALSE
+Aats-leu;FBgn0027085;Q9VZ82;FlyBase size mutant;n/a;n/a;FALSE
+DNApol-epsilon255;FBgn0264326;Q95R46;FlyBase size mutant;n/a;n/a;FALSE
+DNApol-epsilon255;FBgn0264326;Q9GV40;FlyBase size mutant;n/a;n/a;FALSE
+DNApol-epsilon255;FBgn0264326;Q9VCN1;FlyBase size mutant;n/a;n/a;FALSE
+CycG;FBgn0039858;Q95TJ9;FlyBase size mutant;n/a;n/a;FALSE
+Nop60B;FBgn0259937;E1JGV6;FlyBase size mutant;n/a;n/a;FALSE
+Nop60B;FBgn0259937;O44081;FlyBase size mutant;n/a;n/a;FALSE
+Aats-met;FBgn0027083;Q9VFL5;FlyBase size mutant;n/a;n/a;FALSE
+ago;FBgn0041171;Q9VZF4;FlyBase size mutant;n/a;n/a;FALSE
+CdsA;FBgn0010350;P56079;FlyBase size mutant;n/a;n/a;FALSE
+CdsA;FBgn0010350;X2JC55;FlyBase size mutant;n/a;n/a;FALSE
+Trpm;FBgn0265194;A8DYE2;FlyBase size mutant;n/a;n/a;FALSE
+Trpm;FBgn0265194;B2N016;FlyBase size mutant;n/a;n/a;FALSE
+Trpm;FBgn0265194;B7YZH3;FlyBase size mutant;n/a;n/a;FALSE
+Trpm;FBgn0265194;B7YZH4;FlyBase size mutant;n/a;n/a;FALSE
+scyl;FBgn0041094;Q9VTH4;FlyBase size mutant;n/a;n/a;FALSE
+sl;FBgn0003416;Q24284;FlyBase size mutant;n/a;n/a;FALSE
+sl;FBgn0003416;Q8MQR1;FlyBase size mutant;n/a;n/a;FALSE
+sl;FBgn0003416;Q9VXH3;FlyBase size mutant;n/a;n/a;FALSE
+ham;FBgn0045852;M9PBD2;FlyBase size mutant;n/a;n/a;FALSE
+ham;FBgn0045852;M9PD45;FlyBase size mutant;n/a;n/a;FALSE
+ham;FBgn0045852;M9PDM9;FlyBase size mutant;n/a;n/a;FALSE
+ham;FBgn0045852;Q8I7Z8;FlyBase size mutant;n/a;n/a;FALSE
+Rpn2;FBgn0028692;Q9V3P6;FlyBase size mutant;n/a;n/a;FALSE
+Tctp;FBgn0037874;Q9VGS2;FlyBase size mutant, GO size mutant;n/a;n/a;FALSE
+n/a;FBgn0035300;Q9W056;FlyBase size mutant;n/a;n/a;FALSE
+pico;FBgn0261811;M9MSQ5;FlyBase size mutant, GO size mutant;n/a;n/a;FALSE
+pico;FBgn0261811;Q8IQW0;FlyBase size mutant, GO size mutant;n/a;n/a;FALSE
+pico;FBgn0261811;Q8SZH0;FlyBase size mutant, GO size mutant;n/a;n/a;FALSE
+pico;FBgn0261811;Q9VWB7;FlyBase size mutant, GO size mutant;n/a;n/a;FALSE
+Lnk;FBgn0028717;Q7K137;FlyBase size mutant;n/a;n/a;FALSE
+Lnk;FBgn0028717;Q9U8B9;FlyBase size mutant;n/a;n/a;FALSE
+Rala;FBgn0015286;P48555;FlyBase size mutant;n/a;n/a;FALSE
+Rala;FBgn0015286;Q962I2;FlyBase size mutant;n/a;n/a;FALSE
+sud1;FBgn0265189;Q9I7H9;FlyBase size mutant;n/a;n/a;FALSE
+Pi3K92E;FBgn0015279;P91634;FlyBase size mutant, GO size mutant;n/a;n/a;FALSE
+Pink1;FBgn0029891;Q0KHV6;FlyBase size mutant;n/a;n/a;FALSE
+Pink1;FBgn0029891;Q961J3;FlyBase size mutant;n/a;n/a;FALSE
+Pten;FBgn0026379;Q7KJN5;FlyBase size mutant, GO size mutant;n/a;n/a;FALSE
+Pten;FBgn0026379;Q7KJN6;FlyBase size mutant, GO size mutant;n/a;n/a;FALSE
+Pten;FBgn0026379;Q7KMQ6;FlyBase size mutant, GO size mutant;n/a;n/a;FALSE
+Pten;FBgn0026379;Q9U470;FlyBase size mutant, GO size mutant;n/a;n/a;FALSE
+Pten;FBgn0026379;Q9V3L4;FlyBase size mutant, GO size mutant;n/a;n/a;FALSE
+Pten;FBgn0026379;Q9Y0B5;FlyBase size mutant, GO size mutant;n/a;n/a;FALSE
+Pten;FBgn0026379;Q9Y0B6;FlyBase size mutant, GO size mutant;n/a;n/a;FALSE
+Aats-tyr;FBgn0027080;Q9VV60;FlyBase size mutant;n/a;n/a;FALSE
+Paip2;FBgn0038100;Q9VG13;FlyBase size mutant;n/a;n/a;FALSE
+SREBP;FBgn0261283;Q24146;FlyBase size mutant;n/a;n/a;FALSE
+SREBP;FBgn0261283;Q9VW37;FlyBase size mutant;n/a;n/a;FALSE
+Hrs;FBgn0031450;Q960X8;FlyBase size mutant;n/a;n/a;FALSE
+Orct2;FBgn0086365;Q95R48;FlyBase size mutant;n/a;n/a;FALSE
+Rbf;FBgn0015799;Q24472;FlyBase size mutant, GO size mutant;n/a;n/a;FALSE
+Akt1;FBgn0010379;Q8INB9;FlyBase size mutant, GO size mutant;n/a;n/a;FALSE
+sNPF;FBgn0032840;Q9VIQ0;FlyBase size mutant, GO size mutant;n/a;n/a;FALSE
+Ide;FBgn0001247;P22817;FlyBase size mutant;n/a;n/a;FALSE
+GPHR;FBgn0033995;Q3ZAN1;FlyBase size mutant;n/a;n/a;FALSE
+Alk;FBgn0040505;Q7KJ08;FlyBase size mutant, GO size mutant;n/a;n/a;FALSE
+Alk;FBgn0040505;Q8SWV4;FlyBase size mutant, GO size mutant;n/a;n/a;FALSE
+RanBPM;FBgn0262114;Q4Z8K6;FlyBase size mutant;n/a;n/a;FALSE
+mod;FBgn0002780;P13469;FlyBase size mutant;n/a;n/a;FALSE
+mod;FBgn0002780;Q8IGX8;FlyBase size mutant;n/a;n/a;FALSE
+lic;FBgn0261524;O62602;FlyBase size mutant, GO size mutant;n/a;n/a;FALSE
+lic;FBgn0261524;Q9U983;FlyBase size mutant, GO size mutant;n/a;n/a;FALSE
+JhI-1;FBgn0028426;Q8MKW7;FlyBase size mutant;n/a;n/a;FALSE
+Mer;FBgn0086384;Q24564;FlyBase size mutant;n/a;n/a;FALSE
+Mer;FBgn0086384;X2JFU0;FlyBase size mutant;n/a;n/a;FALSE
+Pvr;FBgn0032006;B6IDV6;FlyBase size mutant;n/a;n/a;FALSE
+Pvr;FBgn0032006;E1JHB6;FlyBase size mutant;n/a;n/a;FALSE
+Pvr;FBgn0032006;E1JHB7;FlyBase size mutant;n/a;n/a;FALSE
+Pvr;FBgn0032006;E1JHB8;FlyBase size mutant;n/a;n/a;FALSE
+Pvr;FBgn0032006;M9MRE1;FlyBase size mutant;n/a;n/a;FALSE
+Pvr;FBgn0032006;M9PCJ1;FlyBase size mutant;n/a;n/a;FALSE
+Pvr;FBgn0032006;M9PCX2;FlyBase size mutant;n/a;n/a;FALSE
+Pvr;FBgn0032006;Q7KTI7;FlyBase size mutant;n/a;n/a;FALSE
+Pvr;FBgn0032006;Q7KTI8;FlyBase size mutant;n/a;n/a;FALSE
+Pvr;FBgn0032006;Q8IPG1;FlyBase size mutant;n/a;n/a;FALSE
+Pvr;FBgn0032006;Q8T4L8;FlyBase size mutant;n/a;n/a;FALSE
+Pvr;FBgn0032006;Q8T4L9;FlyBase size mutant;n/a;n/a;FALSE
+Pvr;FBgn0032006;Q8T4M0;FlyBase size mutant;n/a;n/a;FALSE
+Pvr;FBgn0032006;Q8T9F6;FlyBase size mutant;n/a;n/a;FALSE
+Pvr;FBgn0032006;Q95P10;FlyBase size mutant;n/a;n/a;FALSE
+Pvr;FBgn0032006;Q9VLQ8;FlyBase size mutant;n/a;n/a;FALSE
+Girdin;FBgn0035411;M9PDY5;FlyBase size mutant, GO size mutant;n/a;n/a;FALSE
+Girdin;FBgn0035411;M9PE55;FlyBase size mutant, GO size mutant;n/a;n/a;FALSE
+Girdin;FBgn0035411;M9PEG0;FlyBase size mutant, GO size mutant;n/a;n/a;FALSE
+Girdin;FBgn0035411;Q8SX64;FlyBase size mutant, GO size mutant;n/a;n/a;FALSE
+Girdin;FBgn0035411;Q9VZT7;FlyBase size mutant, GO size mutant;n/a;n/a;FALSE
+Smox;FBgn0025800;O96660;FlyBase size mutant;n/a;n/a;FALSE
+Smox;FBgn0025800;Q86NL2;FlyBase size mutant;n/a;n/a;FALSE
+Smox;FBgn0025800;Q9TZQ2;FlyBase size mutant;n/a;n/a;FALSE
+yki;FBgn0034970;Q45VV3;FlyBase size mutant;n/a;n/a;FALSE
+slif;FBgn0037203;Q9VNP7;FlyBase size mutant;n/a;n/a;FALSE
+Rme-8;FBgn0015477;A1Z7S0;FlyBase size mutant;n/a;n/a;FALSE
+Cdc42;FBgn0010341;M9NFF8;FlyBase size mutant;n/a;n/a;FALSE
+Cdc42;FBgn0010341;P40793;FlyBase size mutant;n/a;n/a;FALSE
+ttm50;FBgn0250874;Q9W4V8;FlyBase size mutant;n/a;n/a;FALSE
+path;FBgn0036007;Q9VT03;FlyBase size mutant;n/a;n/a;FALSE
+path;FBgn0036007;Q9VT04;FlyBase size mutant;n/a;n/a;FALSE
+Ilp2;FBgn0036046;Q9VT51;FlyBase size mutant, GO size mutant;n/a;n/a;FALSE
+rpr;FBgn0011706;Q24475;FlyBase size mutant;n/a;n/a;FALSE
+hd;FBgn0086695;Q9VNA8;FlyBase size mutant;n/a;n/a;FALSE
+puf;FBgn0039214;Q7KS15;FlyBase size mutant;n/a;n/a;FALSE
+puf;FBgn0039214;Q8IH89;FlyBase size mutant;n/a;n/a;FALSE
+puf;FBgn0039214;Q8IMW2;FlyBase size mutant;n/a;n/a;FALSE
+puf;FBgn0039214;Q8T8T3;FlyBase size mutant;n/a;n/a;FALSE
+puf;FBgn0039214;Q9VC56;FlyBase size mutant;n/a;n/a;FALSE
+dup;FBgn0000996;Q7JVY2;FlyBase size mutant;n/a;n/a;FALSE
+EcR;FBgn0000546;A4UZ51;FlyBase size mutant;n/a;n/a;FALSE
+EcR;FBgn0000546;E1JGY2;FlyBase size mutant;n/a;n/a;FALSE
+EcR;FBgn0000546;P34021;FlyBase size mutant;n/a;n/a;FALSE
+Aats-pro;FBgn0027082;M9PBJ9;FlyBase size mutant;n/a;n/a;FALSE
+Aats-pro;FBgn0027082;Q6NQW5;FlyBase size mutant;n/a;n/a;FALSE
+Aats-pro;FBgn0027082;Q86P96;FlyBase size mutant;n/a;n/a;FALSE
+Aats-pro;FBgn0027082;Q9VZY9;FlyBase size mutant;n/a;n/a;FALSE
+Axud1;FBgn0261647;Q9U4G5;FlyBase size mutant;n/a;n/a;FALSE
+upd2;FBgn0030904;Q9VWX2;FlyBase size mutant;n/a;n/a;FALSE
+L;FBgn0267824;Q7JXA2;FlyBase size mutant;n/a;n/a;FALSE
+CycD;FBgn0010315;Q24158;FlyBase size mutant;n/a;n/a;FALSE
+CycD;FBgn0010315;Q7KUZ5;FlyBase size mutant;n/a;n/a;FALSE
+CycD;FBgn0010315;Q9GTQ8;FlyBase size mutant;n/a;n/a;FALSE
+CycD;FBgn0010315;Q9VXM1;FlyBase size mutant;n/a;n/a;FALSE
+chrb;FBgn0036165;Q95T00;FlyBase size mutant;n/a;n/a;FALSE
+chrb;FBgn0036165;Q95T99;FlyBase size mutant;n/a;n/a;FALSE
+chrb;FBgn0036165;Q9VTI8;FlyBase size mutant;n/a;n/a;FALSE
+chrb;FBgn0036165;X2JAZ6;FlyBase size mutant;n/a;n/a;FALSE
+RpI135;FBgn0003278;P20028;FlyBase size mutant;n/a;n/a;FALSE
+PIP4K;FBgn0039924;Q8SXX1;FlyBase size mutant;n/a;n/a;FALSE
+GAL4;FBgn0014445;Q76MW9;FlyBase size mutant;n/a;n/a;FALSE
+SMC3;FBgn0015615;Q24098;FlyBase size mutant;n/a;n/a;FALSE
+SMC3;FBgn0015615;Q9VXE9;FlyBase size mutant;n/a;n/a;FALSE
+Lst8;FBgn0264691;Q9W328;FlyBase size mutant, GO size mutant;n/a;n/a;FALSE
+Nos;FBgn0011676;Q27571;FlyBase size mutant;n/a;n/a;FALSE
+Mnt;FBgn0023215;E1JJD1;FlyBase size mutant;n/a;n/a;FALSE
+Mnt;FBgn0023215;E1JJE8;FlyBase size mutant;n/a;n/a;FALSE
+Mnt;FBgn0023215;M9NDN0;FlyBase size mutant;n/a;n/a;FALSE
+Mnt;FBgn0023215;M9NGP0;FlyBase size mutant;n/a;n/a;FALSE
+Mnt;FBgn0023215;O46042;FlyBase size mutant;n/a;n/a;FALSE
+Mnt;FBgn0023215;Q8SY46;FlyBase size mutant;n/a;n/a;FALSE
+Mnt;FBgn0023215;Q9W4Q7;FlyBase size mutant;n/a;n/a;FALSE
+Mnt;FBgn0023215;X2JDM5;FlyBase size mutant;n/a;n/a;FALSE
+B4;FBgn0023407;O16865;FlyBase size mutant;n/a;n/a;FALSE
+B4;FBgn0023407;Q9VJX3;FlyBase size mutant;n/a;n/a;FALSE
+RecQ4;FBgn0040290;Q9NH11;FlyBase size mutant;n/a;n/a;FALSE
+RecQ4;FBgn0040290;Q9VSE6;FlyBase size mutant;n/a;n/a;FALSE
+p38b;FBgn0024846;O61443;FlyBase size mutant, GO size mutant;n/a;n/a;FALSE
+vito;FBgn0052418;Q8SWS7;FlyBase size mutant;n/a;n/a;FALSE
+p53;FBgn0039044;Q2XVY6;FlyBase size mutant;n/a;n/a;FALSE
+p53;FBgn0039044;Q2XVY7;FlyBase size mutant;n/a;n/a;FALSE
+p53;FBgn0039044;Q8IH92;FlyBase size mutant;n/a;n/a;FALSE
+p53;FBgn0039044;Q8IMZ4;FlyBase size mutant;n/a;n/a;FALSE
+p53;FBgn0039044;Q9N6D8;FlyBase size mutant;n/a;n/a;FALSE
+Lar;FBgn0000464;A8DZ18;GO size mutant;n/a;n/a;TRUE
+Lar;FBgn0000464;M9NCY3;GO size mutant;n/a;n/a;TRUE
+Lar;FBgn0000464;M9PD76;GO size mutant;n/a;n/a;TRUE
+Lar;FBgn0000464;M9PDF7;GO size mutant;n/a;n/a;TRUE
+Lar;FBgn0000464;M9PDR3;GO size mutant;n/a;n/a;TRUE
+Lar;FBgn0000464;M9PG93;GO size mutant;n/a;n/a;TRUE
+Lar;FBgn0000464;P16621;GO size mutant;n/a;n/a;TRUE
+Erk7;FBgn0052703;M9MSN4;GO size mutant;n/a;n/a;TRUE
+Erk7;FBgn0052703;Q9W354;GO size mutant;n/a;n/a;TRUE
+Nprl2;FBgn0030800;Q9VXA0;GO size mutant;n/a;n/a;TRUE
+rictor;FBgn0031006;Q7YU91;GO size mutant;n/a;n/a;TRUE
+rictor;FBgn0031006;Q9VWJ6;GO size mutant;n/a;n/a;TRUE
+rictor;FBgn0031006;X2JFR5;GO size mutant;n/a;n/a;TRUE
+rictor;FBgn0031006;X2JL73;GO size mutant;n/a;n/a;TRUE
+Liprin-alpha;FBgn0046704;M9PC73;GO size mutant;n/a;n/a;TRUE
+Liprin-alpha;FBgn0046704;M9PCD4;GO size mutant;n/a;n/a;TRUE
+Liprin-alpha;FBgn0046704;M9PCR7;GO size mutant;n/a;n/a;TRUE
+Liprin-alpha;FBgn0046704;Q9VM93;GO size mutant;n/a;n/a;TRUE
+Gcn2;FBgn0019990;O01712;GO size mutant;n/a;n/a;TRUE
+Gcn2;FBgn0019990;O61651;GO size mutant;n/a;n/a;TRUE
+Gcn2;FBgn0019990;Q7YU14;GO size mutant;n/a;n/a;TRUE
+Gcn2;FBgn0019990;Q9V9X8;GO size mutant;n/a;n/a;TRUE
+bif;FBgn0014133;M9PGW8;GO size mutant;n/a;n/a;TRUE
+bif;FBgn0014133;M9PHA0;GO size mutant;n/a;n/a;TRUE
+bif;FBgn0014133;M9PHL6;GO size mutant;n/a;n/a;TRUE
+bif;FBgn0014133;O16125;GO size mutant;n/a;n/a;TRUE
+bif;FBgn0014133;Q8IR86;GO size mutant;n/a;n/a;TRUE
+bif;FBgn0014133;Q962F2;GO size mutant;n/a;n/a;TRUE
+bif;FBgn0014133;Q9VYV8;GO size mutant;n/a;n/a;TRUE
+CHORD;FBgn0029503;Q9VCC0;GO size mutant;n/a;n/a;TRUE
+;FBgn0039083;Q8MZC6;GO size mutant;n/a;n/a;TRUE
+;FBgn0039083;Q9VCL7;GO size mutant;n/a;n/a;TRUE
+Nprl3;FBgn0036397;B6IDY8;GO size mutant;n/a;n/a;TRUE
+;FBgn0036397;Q9VUB4;GO size mutant;n/a;n/a;TRUE
+CG10738-RA;FBgn0036368;C7LAF5;GO size mutant;n/a;n/a;TRUE
+;FBgn0036368;M9NFA6;GO size mutant;n/a;n/a;TRUE
+;FBgn0036368;Q8IQK2;GO size mutant;n/a;n/a;TRUE
+;FBgn0036368;Q9VU79;GO size mutant;n/a;n/a;TRUE
+Hr51;FBgn0034012;A1ZA01;GO size mutant;n/a;n/a;TRUE
+;FBgn0037491;Q9VI84;GO size mutant;n/a;n/a;TRUE
+RhoGAPp190;FBgn0026375;M9PHG0;GO size mutant;n/a;n/a;TRUE
+RhoGAPp190;FBgn0026375;M9PHV3;GO size mutant;n/a;n/a;TRUE
+RhoGAPp190;FBgn0026375;M9PHY4;GO size mutant;n/a;n/a;TRUE
+RhoGAPp190;FBgn0026375;M9PJQ3;GO size mutant;n/a;n/a;TRUE
+RhoGAPp190;FBgn0026375;Q8SX62;GO size mutant;n/a;n/a;TRUE
+RhoGAPp190;FBgn0026375;Q8T3N5;GO size mutant;n/a;n/a;TRUE
+RhoGAPp190;FBgn0026375;Q95T65;GO size mutant;n/a;n/a;TRUE
+RhoGAPp190;FBgn0026375;Q9VX32;GO size mutant;n/a;n/a;TRUE
+Madm;FBgn0027497;Q9Y0Y6;GO size mutant;n/a;n/a;TRUE
+dop;FBgn0267390;Q8MSY6;GO size mutant;n/a;n/a;TRUE
+dop;FBgn0267390;Q9VUQ9;GO size mutant;n/a;n/a;TRUE
+CG34318-RA;FBgn0263980;A1ZA11;GO size mutant;n/a;n/a;TRUE
+;FBgn0263980;A8DYE4;GO size mutant;n/a;n/a;TRUE
+;FBgn0263980;A8DYE7;GO size mutant;n/a;n/a;TRUE
+;FBgn0263980;A8DYE8;GO size mutant;n/a;n/a;TRUE
+;FBgn0263980;A8DYE9;GO size mutant;n/a;n/a;TRUE
+CG12958;FBgn0263980;Q1EC92;GO size mutant;n/a;n/a;TRUE
+Cad96Ca;FBgn0022800;Q9VBW3;GO size mutant;n/a;n/a;TRUE
+shot;FBgn0013733;A1Z9I8;GO size mutant;n/a;n/a;TRUE
+shot;FBgn0013733;A1Z9I9;GO size mutant;n/a;n/a;TRUE
+shot;FBgn0013733;A1Z9J0;GO size mutant;n/a;n/a;TRUE
+shot;FBgn0013733;A1Z9J1;GO size mutant;n/a;n/a;TRUE
+shot;FBgn0013733;A1Z9J2;GO size mutant;n/a;n/a;TRUE
+shot;FBgn0013733;A1Z9J3;GO size mutant;n/a;n/a;TRUE
+shot;FBgn0013733;B7YZG2;GO size mutant;n/a;n/a;TRUE
+shot;FBgn0013733;B7YZG3;GO size mutant;n/a;n/a;TRUE
+shot;FBgn0013733;B7YZG4;GO size mutant;n/a;n/a;TRUE
+shot;FBgn0013733;B7YZG5;GO size mutant;n/a;n/a;TRUE
+shot;FBgn0013733;B7YZG6;GO size mutant;n/a;n/a;TRUE
+shot;FBgn0013733;E1JH62;GO size mutant;n/a;n/a;TRUE
+shot;FBgn0013733;E1JH63;GO size mutant;n/a;n/a;TRUE
+shot;FBgn0013733;E1JH64;GO size mutant;n/a;n/a;TRUE
+shot;FBgn0013733;E1JH65;GO size mutant;n/a;n/a;TRUE
+shot;FBgn0013733;O77291;GO size mutant;n/a;n/a;TRUE
+shot;FBgn0013733;O96936;GO size mutant;n/a;n/a;TRUE
+shot;FBgn0013733;Q7KAJ2;GO size mutant;n/a;n/a;TRUE
+shot;FBgn0013733;Q7KJN8;GO size mutant;n/a;n/a;TRUE
+shot;FBgn0013733;Q7KJN9;GO size mutant;n/a;n/a;TRUE
+shot;FBgn0013733;Q8MR19;GO size mutant;n/a;n/a;TRUE
+shot;FBgn0013733;Q9U479;GO size mutant;n/a;n/a;TRUE
+mbt;FBgn0025743;Q9VXE5;GO size mutant;n/a;n/a;TRUE
+Syx5;FBgn0011708;A4V0S1;GO size mutant;n/a;n/a;TRUE
+Syx5;FBgn0011708;Q24509;GO size mutant;n/a;n/a;TRUE
+SMSr;FBgn0052380;Q9VS60;GO size mutant;n/a;n/a;TRUE
+p38a;FBgn0015765;E1JIV6;GO size mutant;n/a;n/a;TRUE
+Mpk2;FBgn0015765;O62618;GO size mutant;n/a;n/a;TRUE
+RhoGAP1A;FBgn0025836;C1C560;GO size mutant;n/a;n/a;TRUE
+RhoGAP1A;FBgn0025836;O96833;GO size mutant;n/a;n/a;TRUE
+RhoGAP1A;FBgn0025836;Q29QE1;GO size mutant;n/a;n/a;TRUE
+RhoGAP1A;FBgn0025836;Q6W434;GO size mutant;n/a;n/a;TRUE
+RhoGAP1A;FBgn0025836;Q6W435;GO size mutant;n/a;n/a;TRUE
+RhoGAP1A;FBgn0025836;Q6W436;GO size mutant;n/a;n/a;TRUE
+RhoGAP1A;FBgn0025836;Q6W437;GO size mutant;n/a;n/a;TRUE
+RhoGAP1A;FBgn0025836;Q6W453;GO size mutant;n/a;n/a;TRUE
+RhoGAP1A;FBgn0025836;Q6W456;GO size mutant;n/a;n/a;TRUE
+RhoGAP1A;FBgn0025836;Q8MSA6;GO size mutant;n/a;n/a;TRUE
+RhoGAP1A;FBgn0025836;Q95TE3;GO size mutant;n/a;n/a;TRUE
+RhoGAP1A;FBgn0025836;Q9XZS6;GO size mutant;n/a;n/a;TRUE
+RhoGAP1A;FBgn0025836;X2J9V9;GO size mutant;n/a;n/a;TRUE
+RhoGAP1A;FBgn0025836;X2JC00;GO size mutant;n/a;n/a;TRUE
+Sema-1a;FBgn0011259;M9MRI2;GO size mutant;n/a;n/a;TRUE
+Sema-1a;FBgn0011259;M9PB77;GO size mutant;n/a;n/a;TRUE
+Sema-1a;FBgn0011259;M9PCL7;GO size mutant;n/a;n/a;TRUE
+Sema-1a;FBgn0011259;M9PFA5;GO size mutant;n/a;n/a;TRUE
+Sema-1a;FBgn0011259;Q0E8S4;GO size mutant;n/a;n/a;TRUE
+Sema-1a;FBgn0011259;Q24322;GO size mutant;n/a;n/a;TRUE
+Sema-1a;FBgn0011259;Q8MYZ9;GO size mutant;n/a;n/a;TRUE
+SCAR;FBgn0041781;F2FB81;GO size mutant;n/a;n/a;TRUE
+SCAR;FBgn0041781;H5V8D0;GO size mutant;n/a;n/a;TRUE
+SCAR;FBgn0041781;M9NCT2;GO size mutant;n/a;n/a;TRUE
+SCAR;FBgn0041781;M9PCP4;GO size mutant;n/a;n/a;TRUE
+SCAR;FBgn0041781;Q95SC7;GO size mutant;n/a;n/a;TRUE
+SCAR;FBgn0041781;Q9VKM2;GO size mutant;n/a;n/a;TRUE
+SCAR;FBgn0041781;X2J5L4;GO size mutant;n/a;n/a;TRUE

@@ -1,0 +1,17 @@
+
+NAME: BIOGRID DATABASE
+TYPE: Intercation Database
+VERSION: 3.2.115
+SOURCE: http://thebiogrid.org/download.php
+UPDATED: 11/08/2014
+
+DOWNLOADED: 
+BIOGRID-ALL-3.2.115.tab2.zip - Minden organizmus összes kapcsolata ami a BioGRID-ben benne van
+BIOGRID-IDENTIFIERS-3.2.115.tab.zip - Az összes organizmus azonosítói, többek között UniProt IDk
+
+FILES
+cog.php - primary file create simple pairing without mapping to output folder & create a list of selected species for mapping
+cog2.php - using the mapping files it makes the mapping & pairing to UniProt KB id. & makes a file called kog_clusters
+
+5-set DB was made version: BIOGRID-ALL-3.2.115.tab2 & BIOGRID-IDENTIFIERS-3.2.115.tab
+7-set DB was made version: BIOGRID-ALL-3.4.125.tab2 & BIOGRID-IDENTIFIERS-3.4.125.tab

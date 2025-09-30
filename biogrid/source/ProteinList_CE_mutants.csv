@@ -1,0 +1,65 @@
+name;sysid;uniprot;label1;label2;label3;is_geneontology
+swan-1;Q93758;Q93758;Gene Ontology;GO:0030516 regulation of axon extension;n/a;TRUE
+unc-53;G5EBX1;G5EBX1;Gene Ontology;GO:0045773 positive regulation of axon extension;n/a;TRUE
+ceh-17;G5EC89;G5EC89;Gene Ontology;GO:0030516 regulation of axon extension;n/a;TRUE
+zag-1;G5EBU4;G5EBU4;Gene Ontology;GO:0045773 positive regulation of axon extension;n/a;TRUE
+sma-1;G5EC35;G5EC35;Gene Ontology;GO:0045793 positive regulation of cell size;n/a;TRUE
+sma-1;G5EBH3;G5EBH3;Gene Ontology;GO:0045793 positive regulation of cell size;n/a;TRUE
+unc-119;C0P283;C0P283;Gene Ontology;GO:0030517 negative regulation of axon extension;n/a;TRUE
+ced-4;P30429;P30429;Gene Ontology;GO:0008361 regulation of cell size;n/a;TRUE
+unc-73;C4ALD5;C4ALD5;Gene Ontology;GO:0045773 positive regulation of axon extension;n/a;TRUE
+unc-5;Q26261;Q26261;Gene Ontology;GO:0045773 positive regulation of axon extension;n/a;TRUE
+unc-119;G5EGP9;G5EGP9;Gene Ontology;GO:0030517 negative regulation of axon extension;n/a;TRUE
+sma-1;G5EG97;G5EG97;Gene Ontology;GO:0045793 positive regulation of cell size;n/a;TRUE
+slt-1;G5EFX6;G5EFX6;Gene Ontology;GO:0048843 negative regulation of axon extension involved in axon guidance;n/a;TRUE
+sma-1;G5EFW3;G5EFW3;Gene Ontology;GO:0045793 positive regulation of cell size;n/a;TRUE
+unc-53;G5EEU6;G5EEU6;Gene Ontology;GO:0045773 positive regulation of axon extension;n/a;TRUE
+unc-69;A7LPF8;A7LPF8;Gene Ontology;GO:0030516 regulation of axon extension;n/a;TRUE
+dbl-1;G5EEL5;G5EEL5;Gene Ontology;GO:0045793 positive regulation of cell size;n/a;TRUE
+tax-2;G5EEE2;G5EEE2;Gene Ontology;GO:0030516 regulation of axon extension;n/a;TRUE
+unc-69;G5EDQ5;G5EDQ5;Gene Ontology;GO:0030516 regulation of axon extension;n/a;TRUE
+unc-51;Q23023;Q23023;Gene Ontology;GO:0008361 regulation of cell size;n/a;TRUE
+unc-51;Q23023;Q23023;Gene Ontology;GO:0030516 regulation of axon extension;n/a;TRUE
+unc-69;Q9U377;Q9U377;Gene Ontology;GO:0030516 regulation of axon extension;n/a;TRUE
+cul-1;Q17389;Q17389;Gene Ontology;GO:0008361 regulation of cell size;n/a;TRUE
+tfg-1;Q9U1W1;Q9U1W1;Gene Ontology;GO:0008361 regulation of cell size;n/a;TRUE
+unc-73;H2KYM4;H2KYM4;Gene Ontology;GO:0045773 positive regulation of axon extension;n/a;TRUE
+unc-73;H2KYM3;H2KYM3;Gene Ontology;GO:0045773 positive regulation of axon extension;n/a;TRUE
+unc-73;H2KYM2;H2KYM2;Gene Ontology;GO:0045773 positive regulation of axon extension;n/a;TRUE
+unc-73;Q7KPP4;Q7KPP4;Gene Ontology;GO:0045773 positive regulation of axon extension;n/a;TRUE
+spe-10;Q5FC64;Q5FC64;Gene Ontology;GO:0045793 positive regulation of cell size;n/a;TRUE
+adt-2;Q7Z291;Q7Z291;Gene Ontology;GO:0008361 regulation of cell size;n/a;TRUE
+adt-2;Q7Z292;Q7Z292;Gene Ontology;GO:0008361 regulation of cell size;n/a;TRUE
+unc-119;Q10658;Q10658;Gene Ontology;GO:0030517 negative regulation of axon extension;n/a;TRUE
+let-756;Q11184;Q11184;Gene Ontology;GO:0048841 regulation of axon extension involved in axon guidance;n/a;TRUE
+crml-1;Q21301;Q21301;Gene Ontology;GO:0048841 regulation of axon extension involved in axon guidance;n/a;TRUE
+unc-73;Q7JNG6;Q7JNG6;Gene Ontology;GO:0045773 positive regulation of axon extension;n/a;TRUE
+unc-73;Q7JNG4;Q7JNG4;Gene Ontology;GO:0045773 positive regulation of axon extension;n/a;TRUE
+sma-4;P45897;P45897;Gene Ontology;GO:0045793 positive regulation of cell size;n/a;TRUE
+sma-3;P45896;P45896;Gene Ontology;GO:0045793 positive regulation of cell size;n/a;TRUE
+unc-104;P23678;P23678;Gene Ontology;GO:0030516 regulation of axon extension;n/a;TRUE
+unc-76;E0AHC6;E0AHC6;Gene Ontology;GO:0030516 regulation of axon extension;n/a;TRUE
+unc-76;E0AHC6;E0AHC6;Gene Ontology;GO:0030516 regulation of axon extension;n/a;TRUE
+unc-73;O61528;O61528;Gene Ontology;GO:0045773 positive regulation of axon extension;n/a;TRUE
+mig-32;Q19336;Q19336;Gene Ontology;GO:0048841 regulation of axon extension involved in axon guidance;n/a;TRUE
+unc-76;E0AHC5;E0AHC5;Gene Ontology;GO:0030516 regulation of axon extension;n/a;TRUE
+unc-76;E0AHC5;E0AHC5;Gene Ontology;GO:0030516 regulation of axon extension;n/a;TRUE
+daf-11;Q8I4N4;Q8I4N4;Gene Ontology;GO:0030516 regulation of axon extension;n/a;TRUE
+adt-2;Q19204;Q19204;Gene Ontology;GO:0008361 regulation of cell size;n/a;TRUE
+hlh-3;Q22717;Q22717;Gene Ontology;GO:0048841 regulation of axon extension involved in axon guidance;n/a;TRUE
+tax-4;Q03611;Q03611;Gene Ontology;GO:0030516 regulation of axon extension;n/a;TRUE
+unc-53;C8JQR2;C8JQR2;Gene Ontology;GO:0045773 positive regulation of axon extension;n/a;TRUE
+unc-73;Q95Q51;Q95Q51;Gene Ontology;GO:0045773 positive regulation of axon extension;n/a;TRUE
+unc-53;Q7YSI9;Q7YSI9;Gene Ontology;GO:0045773 positive regulation of axon extension;n/a;TRUE
+let-607;O44743;O44743;Gene Ontology;GO:0008361 regulation of cell size;n/a;TRUE
+unc-76;Q7JL62;Q7JL62;Gene Ontology;GO:0030516 regulation of axon extension;n/a;TRUE
+unc-76;Q7JL62;Q7JL62;Gene Ontology;GO:0030516 regulation of axon extension;n/a;TRUE
+unc-76;Q7JL61;Q7JL61;Gene Ontology;GO:0030516 regulation of axon extension;n/a;TRUE
+unc-76;Q7JL61;Q7JL61;Gene Ontology;GO:0030516 regulation of axon extension;n/a;TRUE
+unc-76;E0AHC4;E0AHC4;Gene Ontology;GO:0030516 regulation of axon extension;n/a;TRUE
+unc-76;E0AHC4;E0AHC4;Gene Ontology;GO:0030516 regulation of axon extension;n/a;TRUE
+unc-76;E0AHC3;E0AHC3;Gene Ontology;GO:0030516 regulation of axon extension;n/a;TRUE
+unc-76;E0AHC3;E0AHC3;Gene Ontology;GO:0030516 regulation of axon extension;n/a;TRUE
+sma-4;Q2L6Y5;Q2L6Y5;Gene Ontology;GO:0045793 positive regulation of cell size;n/a;TRUE
+sad-1;Q19469;Q19469;Gene Ontology;GO:0030516 regulation of axon extension;n/a;TRUE
+mig-32;D3YT24;D3YT24;Gene Ontology;GO:0048841 regulation of axon extension involved in axon guidance;n/a;TRUE

@@ -1,0 +1,71 @@
+name;sysid;uniprot;label1;label2;label3;is_geneontology
+PID;AT2G34650;O64682;Gene Ontology;GO:0008361: regulation of cell size;n/a;TRUE
+CTL1;AT1G05850;Q9MA41;Gene Ontology;GO:0008361: regulation of cell size;n/a;TRUE
+M3KE1;AT3G13530;Q9LJD8;Gene Ontology;GO:0061387: regulation of extent of cell growth;n/a;TRUE
+FZR1;AT4G11920;Q8VZS9;Gene Ontology;GO:0008361: regulation of cell size;n/a;TRUE
+TRN2;AT5G46700;Q9FIQ5;Gene Ontology;GO:0008361: regulation of cell size;n/a;TRUE
+AUX1;AT2G38120;Q96247;Gene Ontology;GO:0008361: regulation of cell size;n/a;TRUE
+ERABP1;AT4G02980;P33487;Gene Ontology;GO:0045793: positive regulation of cell size;n/a;TRUE
+GPAT4;AT1G01610;Q9LMM0;Gene Ontology;GO:0008361: regulation of cell size;n/a;TRUE
+GDCST;AT1G11860;O65396;Gene Ontology;GO:0008361: regulation of cell size;n/a;TRUE
+NAC036;AT2G17040;F4IME8;Gene Ontology;GO:0045792: negative regulation of cell size;n/a;TRUE
+;AT2G17040;Q9ASV8;Gene Ontology;GO:0008361: regulation of cell size;n/a;TRUE
+PIN4;AT2G01420;Q8RWZ6;Gene Ontology;GO:0008361: regulation of cell size;n/a;TRUE
+SPL15;AT3G57920;Q9M2Q6;Gene Ontology;GO:0008361: regulation of cell size;n/a;TRUE
+HSL1;AT1G28440;Q9SGP2;Gene Ontology;GO:0008361: regulation of cell size;n/a;TRUE
+ACL5;AT5G19530;Q9S7X6;Gene Ontology;GO:0008361: regulation of cell size;n/a;TRUE
+PHO1-H4;AT4G25350;Q6R8G6;Gene Ontology;GO:0045793: positive regulation of cell size;n/a;TRUE
+;AT5G48900;Q93WF1;Gene Ontology;GO:0008361: regulation of cell size;n/a;TRUE
+WAT1;AT1G75500;Q94AP3;Gene Ontology;GO:0008361: regulation of cell size;n/a;TRUE
+;AT1G75680;Q8LCP6;Gene Ontology;GO:0008361: regulation of cell size;n/a;TRUE
+F12F1.3;AT1G12090;O65369;Gene Ontology;GO:0008361: regulation of cell size;n/a;TRUE
+ASF1B;AT5G38110;Q9LS09;Gene Ontology;GO:0008361: regulation of cell size;n/a;TRUE
+XTH4;AT2G06850;Q39099;Gene Ontology;GO:0008361: regulation of cell size;n/a;TRUE
+PIN1;AT1G73590;Q9C6B8;Gene Ontology;GO:0008361: regulation of cell size;n/a;TRUE
+TCP20;AT3G27010;Q9LSD5;Gene Ontology;GO:0008361: regulation of cell size;n/a;TRUE
+ABCB1;AT2G36910;Q9ZR72;Gene Ontology;GO:0008361: regulation of cell size;n/a;TRUE
+COB;AT5G60920;Q94KT8;Gene Ontology;GO:0008361: regulation of cell size;n/a;TRUE
+APG;AT3G16370;Q9LU14;Gene Ontology;GO:0008361: regulation of cell size;n/a;TRUE
+SUVH8;AT2G24740;Q9C5P0;Gene Ontology;GO:0008361: regulation of cell size;n/a;TRUE
+LRR-RLK;AT3G08680;C0LGM8;Gene Ontology;GO:0008361: regulation of cell size;n/a;TRUE
+;AT3G08680;Q9C9Y8;Gene Ontology;GO:0008361: regulation of cell size;n/a;TRUE
+MT3;AT3G15353;F4IYQ2;Gene Ontology;GO:0008361: regulation of cell size;n/a;TRUE
+MT3;AT3G15353;O22433;Gene Ontology;GO:0008361: regulation of cell size;n/a;TRUE
+CESA3;AT5G05170;Q941L0;Gene Ontology;GO:0008361: regulation of cell size;n/a;TRUE
+;AT1G70940;Q0WV81;Gene Ontology;GO:0008361: regulation of cell size;n/a;TRUE
+PIN3;AT1G70940;Q9S7Z8;Gene Ontology;GO:0008361: regulation of cell size;n/a;TRUE
+BON1;AT5G61900;Q941L3;Gene Ontology;GO:0045793: positive regulation of cell size;n/a;TRUE
+IAA7;AT3G23050;F4J2U7;Gene Ontology;GO:0008361: regulation of cell size;n/a;TRUE
+IAA7;AT3G23050;Q38825;Gene Ontology;GO:0008361: regulation of cell size;n/a;TRUE
+JP650;AT1G70370;P92990;Gene Ontology;GO:0008361: regulation of cell size;n/a;TRUE
+;AT1G70370;Q0WV83;Gene Ontology;GO:0008361: regulation of cell size;n/a;TRUE
+FLA8;AT2G45470;O22126;Gene Ontology;GO:0008361: regulation of cell size;n/a;TRUE
+;AT2G05790;F4IHD3;Gene Ontology;GO:0008361: regulation of cell size;n/a;TRUE
+;AT2G05790;Q9SHZ2;Gene Ontology;GO:0008361: regulation of cell size;n/a;TRUE
+ACLA-1;AT1G10670;F4I5V8;Gene Ontology;GO:0045793: positive regulation of cell size;n/a;TRUE
+ACLA-1;AT1G10670;Q9SGY2;Gene Ontology;GO:0008361: regulation of cell size;n/a;TRUE
+;AT5G57090;Q67YW0;Gene Ontology;GO:0008361: regulation of cell size;n/a;TRUE
+PIN2;AT5G57090;Q9LU77;Gene Ontology;GO:0008361: regulation of cell size;n/a;TRUE
+ROPGEF1;AT4G38430;Q93ZY2;Gene Ontology;GO:0008361: regulation of cell size;n/a;TRUE
+;AT5G42350;Q9FII2;Gene Ontology;GO:0008361: regulation of cell size;n/a;TRUE
+;AT3G23130;C0SVC6;Gene Ontology;GO:0008361: regulation of cell size;n/a;TRUE
+SUP;AT3G23130;Q38895;Gene Ontology;GO:0008361: regulation of cell size;n/a;TRUE
+T19L5_100;AT5G13140;Q9FY96;Gene Ontology;GO:0008361: regulation of cell size;n/a;TRUE
+TCP9;AT2G45680;O64647;Gene Ontology;GO:0008361: regulation of cell size;n/a;TRUE
+ASF1A;AT1G66740;Q9C9M6;Gene Ontology;GO:0008361: regulation of cell size;n/a;TRUE
+NAC081;AT5G08790;Q9C598;Gene Ontology;GO:0008361: regulation of cell size;n/a;TRUE
+PIN7;AT1G23080;A8MQX0;Gene Ontology;GO:0008361: regulation of cell size;n/a;TRUE
+PIN7;AT1G23080;Q940Y5;Gene Ontology;GO:0008361: regulation of cell size;n/a;TRUE
+GTL1;AT1G33240;Q9C882;Gene Ontology;GO:0008361: regulation of cell size;n/a;TRUE
+T5P19_20;AT3G56370;Q9LY03;Gene Ontology;GO:0008361: regulation of cell size;n/a;TRUE
+LRR-RLK;AT2G26730;C0LGL2;Gene Ontology;GO:0008361: regulation of cell size;n/a;TRUE
+;AT2G26730;O48788;Gene Ontology;GO:0008361: regulation of cell size;n/a;TRUE
+PP2AA1;AT1G25490;Q38845;Gene Ontology;GO:0008361: regulation of cell size;n/a;TRUE
+PDF2.3;AT2G02130;Q9ZUL7;Gene Ontology;GO:0008361: regulation of cell size;n/a;TRUE
+;AT1G48350;Q0WWC5;Gene Ontology;GO:0008361: regulation of cell size;n/a;TRUE
+RPL18;AT1G48350;Q9SX68;Gene Ontology;GO:0008361: regulation of cell size;n/a;TRUE
+F7J8_70;AT5G01090;Q9LFC7;Gene Ontology;GO:0008361: regulation of cell size;n/a;TRUE
+;AT1G04680;Q940Q1;Gene Ontology;GO:0008361: regulation of cell size;n/a;TRUE
+;AT3G07100;Q9SFU0;Gene Ontology;GO:0008361: regulation of cell size;n/a;TRUE
+ABCB19;AT3G28860;Q9LJX0;Gene Ontology;GO:0008361: regulation of cell size;n/a;TRUE
+BAM2;AT3G49670;Q9M2Z1;Gene Ontology;GO:0008361: regulation of cell size;n/a;TRUE

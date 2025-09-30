@@ -1,0 +1,499 @@
+name;sysid;uniprot;label1;label2;label3;is_geneontology
+MDM10;YAL010C;P18409;Jorgensen et al. (2002);"haploid-smaller gene; funkcion: Known mitochondrial function";n/a;FALSE
+TPD3;YAL016W;P31383;Jorgensen et al. (2002);"haploid-larger gene; funkcion: Cell cycle (including DNA metabolism and microtubule dynamics)";n/a;FALSE
+CCR4;YAL021C;P31384;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-larger gene; funkcion: RNA Pol II transcription complexes";DAB hyper responsive;FALSE
+FUN12;YAL035W;P39730;Jorgensen et al. (2002);"haploid-larger gene; funkcion: Translation and ribosome biogenesis";n/a;FALSE
+CLN3;YAL040C;P13365;Jorgensen et al. (2002), Moretto et al. (2013), Gene Ontology: regulation of cell size;"haploid-larger gene; funkcion: Cell cycle (including DNA metabolism and microtubule dynamics)";DAB intermed responsive;FALSE
+CDC24;YAL041W;P11433;Jorgensen et al. (2002);"diploid-smaller gene; funkcion: Other function";n/a;FALSE
+SPC72;YAL047C;P39723;Jorgensen et al. (2002);"haploid-larger gene; funkcion: Cell cycle (including DNA metabolism and microtubule dynamics)";n/a;FALSE
+n/a;YBL006C;P38210;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-larger gene; funkcion: 0% 1N DNA content";DAB responsive;FALSE
+NCL1;YBL024W;P38205;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-larger gene; funkcion: Translation and ribosome biogenesis";DAB responsive;FALSE
+URA7;YBL039C;P28274;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-larger gene; funkcion: Vesicular trafficking (including ER, Vacoule and Golgi function)";DAB responsive;FALSE
+n/a;YBL051C;P34217;Jorgensen et al. (2002);"haploid-larger gene; funkcion: Unknown function";n/a;FALSE
+RPB9;YGL070C;P27999;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-larger gene; funkcion: RNA Pol II transcription complexes";DAB responsive;FALSE
+SHP1;YBL058W;P34223;Jorgensen et al. (2002);"haploid-larger gene; funkcion: Vesicular trafficking (including ER, Vacoule and Golgi function)";n/a;FALSE
+RPS8A;YBL072C;P0CX39;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-smaller gene; funkcion: Ribosomal subunits";NAM Hyper responsive;FALSE
+RPL17A;YBL087C;P0CX41;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-smaller gene; funkcion: Ribosomal subunits";NAM unresponsive;FALSE
+ROX3;YBL093C;P25046;Jorgensen et al. (2002);"haploid-larger gene; funkcion: RNA Pol II transcription complexes";n/a;FALSE
+n/a;YBL094C;P38173;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-larger gene; funkcion: Unknown function";DAB responsive;FALSE
+ATP1;YBL099W;P07251;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-smaller gene; funkcion: Known mitochondrial function";NAM Intermed responsive;FALSE
+PKC1;YBL105C;P24583;Jorgensen et al. (2002);"diploid-larger gene; funkcion: Other function";n/a;FALSE
+n/a;YBR022W;P38218;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-larger gene; funkcion: Vesicular trafficking (including ER, Vacoule and Golgi function)";DAB responsive;FALSE
+SCO1;YBR037C;P23833;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-smaller gene; funkcion: Known mitochondrial function";NAM Intermed responsive;FALSE
+ECM33;YBR078W;P38248;Jorgensen et al. (2002);"haploid-larger gene; funkcion: Vesicular trafficking (including ER, Vacoule and Golgi function)";n/a;FALSE
+SPT7;YBR081C;P35177;Jorgensen et al. (2002);"haploid-larger gene; funkcion: RNA Pol II transcription complexes";n/a;FALSE
+RPL19A;YBR084C;P0CX82;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-smaller gene; funkcion: Ribosomal subunits";NAM unresponsive;FALSE
+RPL19A;YBR084C;P0CX83;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-smaller gene; funkcion: Ribosomal subunits";NAM unresponsive;FALSE
+AAC3;YBR085W;P18238;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-larger gene; funkcion: 0% 1N DNA content";DAB responsive;FALSE
+MRS5;YBR091C;P32830;Jorgensen et al. (2002);"diploid-smaller gene; funkcion: Other function";n/a;FALSE
+PHO5;YBR093C;P00635;Jorgensen et al. (2002), Moretto et al. (2013), Gene Ontology: regulation of cell size;"haploid-smaller gene; funkcion: Other function";NAM responsive;FALSE
+CYC8;YBR112C;P14922;Jorgensen et al. (2002);"haploid-larger gene; funkcion: Vesicular trafficking (including ER, Vacoule and Golgi function)";n/a;FALSE
+MRPL36;YBR122C;P36531;Jorgensen et al. (2002);"haploid-larger gene; funkcion: Vesicular trafficking (including ER, Vacoule and Golgi function)";n/a;FALSE
+TPS1;YBR126C;Q00764;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-smaller gene; funkcion: Glucose signaling";NAM Intermed responsive;FALSE
+AGP2;YBR132C;P38090;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-smaller gene; funkcion: DNG Glicerol but MIT function";NAM responsive;FALSE
+RPB5;YBR154C;P20434;Jorgensen et al. (2002);"diploid-smaller gene; funkcion: Other function";n/a;FALSE
+SEC66;YBR171W;P33754;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-larger gene; funkcion: Vesicular trafficking (including ER, Vacoule and Golgi function)";DAB hyper responsive;FALSE
+FZO1;YBR179C;P38297;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-smaller gene; funkcion: Known mitochondrial function";NAM Hyper responsive;FALSE
+RPS6B;YBR181C;P0CX38;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-smaller gene; funkcion: Ribosomal subunits";NAM Intermed responsive;FALSE
+YBR190W;YBR190W;P38303;Jorgensen et al. (2002);"diploid-smaller gene; funkcion: Unknown function";n/a;FALSE
+PGI1;YBR196C;Q3E820;Jorgensen et al. (2002);"diploid-larger gene; funkcion: Glycolysis";n/a;FALSE
+PGI1;YBR196C;Q3E778;Jorgensen et al. (2002);"diploid-larger gene; funkcion: Glycolysis";n/a;FALSE
+BEM1;YBR200W;P29366;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-larger gene; funkcion: Actin cytoskeleton";DAB hyper responsive;FALSE
+CDC47;YBR202W;P38132;Jorgensen et al. (2002);"diploid-larger gene; funkcion: Other function";n/a;FALSE
+MRPS5;YBR251W;P33759;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-smaller gene; funkcion: Known mitochondrial function";NAM responsive;FALSE
+n/a;YBR266C;P38343;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-smaller gene; funkcion: Unknown function";NAM Intermed responsive;FALSE
+MRPL37;YBR268W;P36532;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-smaller gene; funkcion: Known mitochondrial function";NAM Hyper responsive;FALSE
+n/a;YBR277C;P38350;Jorgensen et al. (2002);"haploid-larger gene; funkcion: Unknown function";n/a;FALSE
+DPB3;YBR278W;P27344;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-larger gene; funkcion: Cell cycle (including DNA metabolism and microtubule dynamics)";DAB responsive;FALSE
+PAF1;YBR279W;P38351;Jorgensen et al. (2002);"haploid-larger gene; funkcion: 0% 1N DNA content";n/a;FALSE
+SNF5;YBR289W;P18480;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-larger gene; funkcion: RNA Pol II transcription complexes";DAB hyper responsive;FALSE
+n/a;YCL005W;P25587;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-larger gene; funkcion: 0% 1N DNA content";DAB responsive;FALSE
+DCC1;YCL016C;P25559;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-larger gene; funkcion: Cell cycle (including DNA metabolism and microtubule dynamics)";DAB responsive;FALSE
+FYV5;YCL058C;P25585;Jorgensen et al. (2002);"haploid-smaller gene; funkcion: Unknown function";n/a;FALSE
+MRC1;YCL060C;P25588;Jorgensen et al. (2002);"haploid-larger gene; funkcion: Unknown function";n/a;FALSE
+n/a;YCL061C;P25588;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-larger gene; funkcion: Actin cytoskeleton";DAB hyper responsive;FALSE
+CDC10;YCR002C;P25342;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-larger gene; funkcion: 0% 1N DNA content";DAB unresponsive;FALSE
+YCP4;YCR004C;P25349;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-smaller gene; funkcion: DNG Glicerol but MIT function";NAM responsive;FALSE
+RVS161;YCR009C;P25343;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-larger gene; funkcion: Actin cytoskeleton";DAB intermed responsive;FALSE
+HTL1;YCR020W;Q9URQ5;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-larger gene; funkcion: 0% 1N DNA content";DAB intermed responsive;FALSE
+PMP1;YCR024C;P25345;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-larger gene; funkcion: Vesicular trafficking (including ER, Vacoule and Golgi function)";DAB responsive;FALSE
+n/a;YCR025C;P25352;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-larger gene; funkcion: Unknown function";DAB responsive;FALSE
+n/a;YCR026C;P25353;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-larger gene; funkcion: Unknown function";DAB unresponsive;FALSE
+RSG1;YCR027C;P25378;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-larger gene; funkcion: Vesicular trafficking (including ER, Vacoule and Golgi function)";DAB responsive;FALSE
+RIM1;YCR028C;P25621;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-smaller gene; funkcion: Known mitochondrial function";NAM responsive;FALSE
+RRP43;YCR035C;P25359;Jorgensen et al. (2002);"diploid-larger gene; funkcion: Ribosome biogenesis";n/a;FALSE
+n/a;YCR045C;P25381;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-larger gene; funkcion: Unknown function";DAB responsive;FALSE
+n/a;YCR050C;P25630;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-larger gene; funkcion: Unknown function";DAB responsive;FALSE
+RSC6;YCR052W;P25632;Jorgensen et al. (2002);"diploid-larger gene; funkcion: RNA Pol II transcription";n/a;FALSE
+n/a;YCR061W;P25639;Jorgensen et al. (2002), Moretto et al. (2013), Gene Ontology: regulation of cell size;"haploid-larger gene; funkcion: Unknown function";NAM responsive;FALSE
+n/a;YCR062W;P25639;Jorgensen et al. (2002), Gene Ontology: regulation of cell size;"haploid-smaller gene; funkcion: Unknown function";n/a;FALSE
+BUD31;YCR063W;P25337;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-larger gene; funkcion: Unknown function";DAB unresponsive;FALSE
+HCM1;YCR065W;P25364;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-larger gene; funkcion: Vesicular trafficking (including ER, Vacoule and Golgi function)";DAB responsive;FALSE
+n/a;YCR087C;P37263;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-larger gene; funkcion: Unknown function";DAB responsive;FALSE
+n/a;YCR087W;P25652;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-larger gene; funkcion: Unknown function";DAB intermed responsive;FALSE
+CDC50;YCR094W;P25656;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-larger gene; funkcion: Cell cycle (including DNA metabolism and microtubule dynamics)";DAB responsive;FALSE
+RPT2;YDL007W;P40327;Jorgensen et al. (2002);"diploid-larger gene; funkcion: 26S proteasome subunits";n/a;FALSE
+NOP1;YDL014W;P15646;Jorgensen et al. (2002);"diploid-smaller gene; funkcion: Ribosome biogenesis";n/a;FALSE
+GPM2;YDL021W;Q12008;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-larger gene; funkcion: 0% 1N DNA content";DAB responsive;FALSE
+n/a;YDL032W;Q12281;Jorgensen et al. (2002);"haploid-larger gene; funkcion: Unknown function";n/a;FALSE
+KNH1;YDL049C;P50112;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-smaller gene; funkcion: DNG Glicerol but MIT function";NAM responsive;FALSE
+n/a;YDL057W;Q07379;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-smaller gene; funkcion: DNG Glicerol but MIT function";NAM responsive;FALSE
+RPS29B;YDL061C;P41058;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-smaller gene; funkcion: Ribosomal subunits";NAM unresponsive;FALSE
+n/a;YDL062W;Q07410;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-smaller gene; funkcion: DNG Glicerol but MIT function";NAM Intermed responsive;FALSE
+n/a;YDL063C;Q07395;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-smaller gene; funkcion: DNG Glicerol but MIT function";NAM Intermed responsive;FALSE
+BRE1;YDL074C;Q07457;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-larger gene; funkcion: Cell cycle (including DNA metabolism and microtubule dynamics)";DAB responsive;FALSE
+RPL31A;YDL075W;P0C2H8;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-smaller gene; funkcion: Ribosomal subunits";NAM unresponsive;FALSE
+RPL13A;YDL082W;Q12690;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-smaller gene; funkcion: Ribosomal subunits";NAM unresponsive;FALSE
+RPS16B;YDL083C;P0CX51;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-smaller gene; funkcion: Ribosomal subunits";NAM responsive;FALSE
+RPS16B;YDL083C;P0CX52;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-smaller gene; funkcion: Ribosomal subunits";NAM responsive;FALSE
+RDI1;YDL135C;Q12434;Jorgensen et al. (2002);"haploid-smaller gene; funkcion: DNG Glicerol but MIT function";n/a;FALSE
+RPL35B;YDL136W;P0CX85;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-smaller gene; funkcion: Ribosomal subunits";NAM unresponsive;FALSE
+LUV1;YDR027C;Q12071;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-smaller gene; funkcion: Other function";NAM responsive;FALSE
+MAK21;YDR060W;Q12176;Jorgensen et al. (2002);"diploid-smaller gene; funkcion: Ribosome biogenesis";n/a;FALSE
+RPS13;YDR064W;P05756;Jorgensen et al. (2002);"diploid-smaller gene; funkcion: Ribosomal subunits";n/a;FALSE
+n/a;YDR065W;Q12167;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-smaller gene; funkcion: DNG Glicerol but MIT function";NAM responsive;FALSE
+PPH3;YDR075W;P32345;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-larger gene; funkcion: Vesicular trafficking (including ER, Vacoule and Golgi function)";DAB responsive;FALSE
+PDC2;YDR081C;P32896;Jorgensen et al. (2002);"diploid-larger gene; funkcion: Glycolysis";n/a;FALSE
+RRP8;YDR083W;P38961;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-smaller gene; funkcion: Ribosome biogenesis";NAM Intermed responsive;FALSE
+n/a;YDR101C;Q03862;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-smaller gene; funkcion: Unknown function";NAM Intermed responsive;FALSE
+n/a;YDR115W;Q04598;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-smaller gene; funkcion: Ribosomal subunits";NAM responsive;FALSE
+HPR1;YDR138W;P17629;Jorgensen et al. (2002);"haploid-larger gene; funkcion: 0% 1N DNA content";n/a;FALSE
+FYV9;YDR140W;Q03920;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-smaller gene; funkcion: Unknown function";NAM Intermed responsive;FALSE
+RPA14;YDR156W;P50106;Jorgensen et al. (2002), Moretto et al. (2013), Gene Ontology: regulation of cell size;"haploid-smaller gene; funkcion: Ribosome biogenesis";NAM Intermed responsive;FALSE
+SAC3;YDR159W;P46674;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-larger gene; funkcion: Actin cytoskeleton";DAB intermed responsive;FALSE
+REF2;YDR195W;P42073;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-larger gene; funkcion: Vesicular trafficking (including ER, Vacoule and Golgi function)";DAB unresponsive;FALSE
+ADK1;YDR226W;P07170;Jorgensen et al. (2002);"haploid-larger gene; funkcion: Vesicular trafficking (including ER, Vacoule and Golgi function)";n/a;FALSE
+MNN10;YDR245W;P50108;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-larger gene; funkcion: Vesicular trafficking (including ER, Vacoule and Golgi function)";DAB unresponsive;FALSE
+AKR1;YDR264C;P39010;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-larger gene; funkcion: Vesicular trafficking (including ER, Vacoule and Golgi function)";DAB responsive;FALSE
+PRO1;YDR300C;P32264;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-larger gene; funkcion: 0% 1N DNA content";DAB intermed responsive;FALSE
+MRPS28;YDR337W;P21771;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-smaller gene; funkcion: Known mitochondrial function";NAM Hyper responsive;FALSE
+MRP1;YDR347W;P10662;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-smaller gene; funkcion: Known mitochondrial function";NAM responsive;FALSE
+VID21;YDR359C;Q06337;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-larger gene; funkcion: Unknown function";DAB responsive;FALSE
+CDC40;YDR364C;P40968;Jorgensen et al. (2002);"haploid-larger gene; funkcion: Cell cycle (including DNA metabolism and microtubule dynamics)";n/a;FALSE
+ATP17;YDR377W;Q06405;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-smaller gene; funkcion: Known mitochondrial function";NAM responsive;FALSE
+LSM6;YDR378C;Q06406;Jorgensen et al. (2002);"haploid-larger gene; funkcion: Vesicular trafficking (including ER, Vacoule and Golgi function)";n/a;FALSE
+RPP2B;YDR382W;P02400;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-smaller gene; funkcion: Ribosomal subunits";NAM unresponsive;FALSE
+RPB7;YDR404C;P34087;Jorgensen et al. (2002);"diploid-larger gene; funkcion: RNA Pol II transcription";n/a;FALSE
+MRP20;YDR405W;P32387;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-smaller gene; funkcion: Known mitochondrial function";NAM Hyper responsive;FALSE
+n/a;YDR417C;P87267;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-smaller gene; funkcion: Unknown function";NAM Intermed responsive;FALSE
+KRE22;YDR433W;P87269;Jorgensen et al. (2002);"haploid-larger gene; funkcion: Unknown function";n/a;FALSE
+RPS18A;YDR450W;P0CX55;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-smaller gene; funkcion: Ribosomal subunits";NAM Intermed responsive;FALSE
+n/a;YDR470C;Q03327;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-smaller gene; funkcion: DNG Glicerol but MIT function";NAM Intermed responsive;FALSE
+RPL37B;YDR500C;P51402;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-smaller gene; funkcion: Ribosomal subunits";NAM unresponsive;FALSE
+EUG1;YDR518W;P32474;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-smaller gene; funkcion: DNG Glicerol but MIT function";NAM responsive;FALSE
+YDR526C;YDR526C;P87274;Jorgensen et al. (2002);"diploid-larger gene; funkcion: Unknown function";n/a;FALSE
+YDR531W;YDR531W;Q04430;Jorgensen et al. (2002);"diploid-smaller gene; funkcion: Unknown function";n/a;FALSE
+KRE28;YDR532C;Q04431;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-larger gene; funkcion: Unknown function";DAB responsive;FALSE
+ANP1;YEL036C;P32629;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-larger gene; funkcion: Vesicular trafficking (including ER, Vacoule and Golgi function)";DAB unresponsive;FALSE
+n/a;YEL044W;P32617;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-larger gene; funkcion: 0% 1N DNA content";DAB unresponsive;FALSE
+RML2;YEL050C;P32611;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-smaller gene; funkcion: Ribosomal subunits";NAM responsive;FALSE
+RPL15B;YEL054C;P0CX53;Jorgensen et al. (2002);"haploid-smaller gene; funkcion: Ribosomal subunits";n/a;FALSE
+CIN8;YEL061C;P27895;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-larger gene; funkcion: Cell cycle (including DNA metabolism and microtubule dynamics)";DAB hyper responsive;FALSE
+n/a;YER014C;P85052;Jorgensen et al. (2002);"haploid-smaller gene; funkcion: Unknown function";n/a;FALSE
+GPA2;YER020W;P10823;Jorgensen et al. (2002), Moretto et al. (2013), Gene Ontology: regulation of cell size;"haploid-smaller gene; funkcion: Glucose signaling";NAM Intermed responsive;FALSE
+PHM8;YER037W;P40025;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-larger gene; funkcion: Vesicular trafficking (including ER, Vacoule and Golgi function)";DAB hyper responsive;FALSE
+MOT2;YER068W;P34909;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-larger gene; funkcion: RNA Pol II transcription complexes";DAB responsive;FALSE
+RNR1;YER070W;P21524;Jorgensen et al. (2002);"haploid-larger gene; funkcion: Cell cycle (including DNA metabolism and microtubule dynamics)";n/a;FALSE
+n/a;YER087W;P39965;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-smaller gene; funkcion: Translation";NAM responsive;FALSE
+SSA4;YER103W;P22202;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-smaller gene; funkcion: DNG Glicerol but MIT function";NAM Intermed responsive;FALSE
+SWI4;YER111C;P25302;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-larger gene; funkcion: Cell cycle (including DNA metabolism and microtubule dynamics)";DAB unresponsive;FALSE
+SLX8;YER116C;P40072;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-larger gene; funkcion: Unknown function";DAB hyper responsive;FALSE
+GLO3;YER122C;P38682;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-smaller gene; funkcion: DNG Glicerol but MIT function";NAM responsive;FALSE
+RSP5;YER125W;P39940;Jorgensen et al. (2002);"diploid-larger gene; funkcion: Other function";n/a;FALSE
+UBP3;YER151C;Q01477;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-larger gene; funkcion: Vesicular trafficking (including ER, Vacoule and Golgi function)";DAB hyper responsive;FALSE
+OXA1;YER154W;P39952;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-smaller gene; funkcion: Known mitochondrial function";NAM responsive;FALSE
+BEM2;YER155C;P39960;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-larger gene; funkcion: Actin cytoskeleton";DAB unresponsive;FALSE
+BCK2;YER167W;P33306;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-larger gene; funkcion: Cell cycle (including DNA metabolism and microtubule dynamics)";DAB responsive;FALSE
+DEG1;YFL001W;P31115;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-larger gene; funkcion: Vesicular trafficking (including ER, Vacoule and Golgi function)";DAB responsive;FALSE
+ACT1;YFL039C;P60010;Jorgensen et al. (2002);"diploid-larger gene; funkcion: Other function";n/a;FALSE
+LOC1;YFR001W;P43586;Jorgensen et al. (2002);"haploid-smaller gene; funkcion: Ribosome biogenesis";n/a;FALSE
+RPN11;YFR004W;P43588;Jorgensen et al. (2002);"diploid-larger gene; funkcion: 26S proteasome subunits";n/a;FALSE
+FAB1;YFR019W;P34756;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-larger gene; funkcion: Vesicular trafficking (including ER, Vacoule and Golgi function)";DAB intermed responsive;FALSE
+CDC26;YFR036W;P14724;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-larger gene; funkcion: Cell cycle (including DNA metabolism and microtubule dynamics)";DAB responsive;FALSE
+RPN12;YFR052W;P32496;Jorgensen et al. (2002);"diploid-larger gene; funkcion: 26S proteasome subunits";n/a;FALSE
+CDH1;YGL003C;P53197;Jorgensen et al. (2002), Moretto et al. (2013), Gene Ontology: regulation of cell size;"haploid-smaller gene; funkcion: Known cell cycle regulators";NAM Hyper responsive;FALSE
+PDR6;YGL016W;P32767;Jorgensen et al. (2002), Moretto et al. (2013), Gene Ontology: regulation of cell size;"haploid-smaller gene; funkcion: Unknown function";NAM Hyper responsive;FALSE
+RPL30;YGL030W;P14120;Jorgensen et al. (2002);"diploid-smaller gene; funkcion: Ribosomal subunits";n/a;FALSE
+HOP2;YGL033W;P53187;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-larger gene; funkcion: 0% 1N DNA content";DAB hyper responsive;FALSE
+YGL047W;YGL047W;P53178;Jorgensen et al. (2002);"diploid-smaller gene; funkcion: Unknown function";n/a;FALSE
+RCS1;YGL071W;P22149;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-smaller gene; funkcion: Known cell cycle regulators";NAM responsive;FALSE
+RPL17A;YGL076C;P05737;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-smaller gene; funkcion: Ribosomal subunits";NAM Intermed responsive;FALSE
+DBP3;YGL078C;P20447;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-smaller gene; funkcion: Ribosomal subunits";NAM Intermed responsive;FALSE
+SRM1;YGL097W;P21827;Jorgensen et al. (2002);"diploid-larger gene; funkcion: Other function";n/a;FALSE
+n/a;YGL107C;P53140;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-smaller gene; funkcion: DNG Glicerol but MIT function";NAM responsive;FALSE
+n/a;YGL129C;Q01163;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-smaller gene; funkcion: DNG Glicerol but MIT function";NAM Intermed responsive;FALSE
+RPL1B;YGL135W;P0CX44;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-smaller gene; funkcion: Ribosomal subunits";NAM responsive;FALSE
+MRF1;YGL143C;P30775;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-smaller gene; funkcion: Known mitochondrial function";NAM responsive;FALSE
+KEM1;YGL173C;P22147;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-larger gene; funkcion: Vesicular trafficking (including ER, Vacoule and Golgi function)";DAB unresponsive;FALSE
+n/a;YGL214W;P53087;Jorgensen et al. (2002);"haploid-larger gene; funkcion: Unknown function";n/a;FALSE
+n/a;YGL218W;P53084;Jorgensen et al. (2002);"haploid-smaller gene; funkcion: DNG Glicerol but MIT function";n/a;FALSE
+n/a;YGL220W;P53082;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-smaller gene; funkcion: DNG Glicerol but MIT function";NAM Hyper responsive;FALSE
+n/a;YGL246C;P53063;Jorgensen et al. (2002);"haploid-smaller gene; funkcion: DNG Glicerol but MIT function";n/a;FALSE
+HXK2;YGL253W;P04807;Jorgensen et al. (2002), Moretto et al. (2013), Gene Ontology: regulation of cell size;"haploid-smaller gene; funkcion: Glucose signaling";NAM Intermed responsive;FALSE
+PRP18;YGR006W;P33411;Jorgensen et al. (2002);"haploid-larger gene; funkcion: Vesicular trafficking (including ER, Vacoule and Golgi function)";n/a;FALSE
+CWH8;YGR036C;P53223;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-larger gene; funkcion: Vesicular trafficking (including ER, Vacoule and Golgi function)";DAB hyper responsive;FALSE
+RSC1;YGR056W;P53236;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-larger gene; funkcion: RNA Pol II transcription complexes";DAB unresponsive;FALSE
+SPT4;YGR063C;P32914;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-larger gene; funkcion: RNA Pol II transcription complexes";DAB responsive;FALSE
+n/a;YGR064W;P53240;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-smaller gene; funkcion: Unknown function";NAM responsive;FALSE
+PAC10;YGR078C;P48363;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-larger gene; funkcion: Cell cycle (including DNA metabolism and microtubule dynamics)";DAB responsive;FALSE
+DBF2;YGR092W;P22204;Jorgensen et al. (2002);"haploid-larger gene; funkcion: Cell cycle (including DNA metabolism and microtubule dynamics)";n/a;FALSE
+n/a;YGR102C;P53260;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-smaller gene; funkcion: DNG Glicerol but MIT function";NAM responsive;FALSE
+SRB5;YGR104C;P32585;Jorgensen et al. (2002);"haploid-larger gene; funkcion: RNA Pol II transcription complexes";n/a;FALSE
+n/a;YGR111W;P53265;Jorgensen et al. (2002), Moretto et al. (2013), Gene Ontology: regulation of cell size;"haploid-smaller gene; funkcion: Unknown function";NAM responsive;FALSE
+YGR115C;YGR115C;P53269;Jorgensen et al. (2002);"diploid-larger gene; funkcion: Unknown function";n/a;FALSE
+n/a;YGR150C;P48237;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-smaller gene; funkcion: DNG Glicerol but MIT function";NAM Hyper responsive;FALSE
+FYV13;YGR160W;P53288;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-smaller gene; funkcion: Unknown function";NAM unresponsive;FALSE
+n/a;YGR165W;P53292;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-smaller gene; funkcion: DNG Glicerol but MIT function";NAM Hyper responsive;FALSE
+CLC1;YGR167W;P17891;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-larger gene; funkcion: 0% 1N DNA content";DAB responsive;FALSE
+MSM1;YGR171C;P22438;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-smaller gene; funkcion: Translation";NAM responsive;FALSE
+RNR4;YGR180C;P49723;Jorgensen et al. (2002);"haploid-larger gene; funkcion: Cell cycle (including DNA metabolism and microtubule dynamics)";n/a;FALSE
+RPS0A;YGR214W;P32905;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-smaller gene; funkcion: Ribosomal subunits";NAM Intermed responsive;FALSE
+n/a;YGR219W;P53307;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-smaller gene; funkcion: DNG Glicerol but MIT function";NAM responsive;FALSE
+MRPL9;YGR220C;P31334;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-smaller gene; funkcion: Known mitochondrial function";NAM responsive;FALSE
+BUD32;YGR262C;P53323;Jorgensen et al. (2002);"haploid-larger gene; funkcion: Unknown function";n/a;FALSE
+YGR265W;YGR265W;P53325;Jorgensen et al. (2002);"diploid-larger gene; funkcion: Unknown function";n/a;FALSE
+ZUO1;YGR285C;P32527;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-smaller gene; funkcion: Translation";NAM unresponsive;FALSE
+PRS3;YHL011C;P38689;Jorgensen et al. (2002), Gene Ontology: regulation of cell size;"haploid-smaller gene; funkcion: Other function";n/a;FALSE
+QCR10;YHR001W;P38755;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-smaller gene; funkcion: Known mitochondrial function";NAM Hyper responsive;FALSE
+n/a;YHR009C;P38758;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-larger gene; funkcion: Unknown function";DAB responsive;FALSE
+DIA4;YHR011W;P38705;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-smaller gene; funkcion: Translation";NAM responsive;FALSE
+RPS27B;YHR021C;P38711;Jorgensen et al. (2002);"haploid-larger gene; funkcion: Translation and ribosome biogenesis";n/a;FALSE
+n/a;YHR034C;P38768;Jorgensen et al. (2002), Moretto et al. (2013), Gene Ontology: regulation of cell size;"haploid-smaller gene; funkcion: Unknown function";NAM unresponsive;FALSE
+SSZ1;YHR064C;P38788;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-smaller gene; funkcion: Translation";NAM Intermed responsive;FALSE
+SSF1;YHR066W;P38789;Jorgensen et al. (2002), Moretto et al. (2013), Gene Ontology: regulation of cell size;"haploid-smaller gene; funkcion: Ribosome biogenesis";NAM Intermed responsive;FALSE
+MSR1;YHR091C;P38714;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-smaller gene; funkcion: Known mitochondrial function";NAM Hyper responsive;FALSE
+RPC10;YHR143W;P38844;Jorgensen et al. (2002);"diploid-larger gene; funkcion: Ribosome biogenesis";n/a;FALSE
+MRPL6;YHR147C;P32904;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-smaller gene; funkcion: Known mitochondrial function";NAM Hyper responsive;FALSE
+KEL1;YHR158C;P38853;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-smaller gene; funkcion: Other function";NAM unresponsive;FALSE
+SCH9;YHR205W;P11792;Jorgensen et al. (2002), Moretto et al. (2013), Gene Ontology: regulation of cell size;"haploid-smaller gene; funkcion: Other function";NAM responsive;FALSE
+BET1;YIL004C;P22804;Jorgensen et al. (2002);"diploid-larger gene; funkcion: Other function";n/a;FALSE
+FAA3;YIL009W;P39002;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-larger gene; funkcion: Vesicular trafficking (including ER, Vacoule and Golgi function)";DAB intermed responsive;FALSE
+n/a;YIL011W;P40552;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-larger gene; funkcion: Unknown function";DAB responsive;FALSE
+RPL2B;YIL018W;P0CX46;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-smaller gene; funkcion: Ribosomal subunits";NAM Hyper responsive;FALSE
+CAP2;YIL034C;P13517;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-larger gene; funkcion: Actin cytoskeleton";DAB responsive;FALSE
+n/a;YIL040W;P40532;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-larger gene; funkcion: Unknown function";DAB hyper responsive;FALSE
+SYG1;YIL047C;P40528;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-larger gene; funkcion: Vesicular trafficking (including ER, Vacoule and Golgi function)";DAB responsive;FALSE
+n/a;YIL054W;P40524;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-larger gene; funkcion: Unknown function";DAB responsive;FALSE
+n/a;YIL110W;P40481;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-smaller gene; funkcion: Unknown function";NAM Intermed responsive;FALSE
+n/a;YIL121W;P40474;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-larger gene; funkcion: Unknown function";DAB responsive;FALSE
+KGD1;YIL125W;P20967;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-larger gene; funkcion: 0% 1N DNA content";DAB responsive;FALSE
+RPL16A;YIL133C;P26784;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-smaller gene; funkcion: Ribosomal subunits";NAM Intermed responsive;FALSE
+IMP2';YIL154C;P32351;Jorgensen et al. (2002);"haploid-larger gene; funkcion: Vesicular trafficking (including ER, Vacoule and Golgi function)";n/a;FALSE
+YVH1;YIR026C;Q02256;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-smaller gene; funkcion: Other function";NAM unresponsive;FALSE
+CTK2;YJL006C;P46962;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-larger gene; funkcion: 0% 1N DNA content";DAB responsive;FALSE
+VPS53;YJL029C;P47061;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-larger gene; funkcion: 0% 1N DNA content";DAB responsive;FALSE
+n/a;YJL046W;P47051;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-smaller gene; funkcion: DNG Glicerol but MIT function";NAM responsive;FALSE
+MRPL8;YJL063C;P22353;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-smaller gene; funkcion: Known mitochondrial function";NAM Hyper responsive;FALSE
+SCP160;YJL080C;P06105;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-larger gene; funkcion: 0% 1N DNA content";DAB unresponsive;FALSE
+YJL086C;YJL086C;P47028;Jorgensen et al. (2002);"diploid-larger gene; funkcion: Unknown function";n/a;FALSE
+YJL091C;YJL091C;P47026;Jorgensen et al. (2002);"diploid-larger gene; funkcion: Unknown function";n/a;FALSE
+SPT10;YJL127C;P35208;Jorgensen et al. (2002);"haploid-larger gene; funkcion: RNA Pol II transcription complexes";n/a;FALSE
+RPS21B;YJL136C;Q3E754;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-larger gene; funkcion: Translation and ribosome biogenesis";DAB unresponsive;FALSE
+RPB4;YJL140W;P20433;Jorgensen et al. (2002);"haploid-larger gene; funkcion: RNA Pol II transcription complexes";n/a;FALSE
+ATP12;YJL180C;P22135;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-smaller gene; funkcion: Known mitochondrial function";NAM unresponsive;FALSE
+SWE1;YJL187C;P32944;Jorgensen et al. (2002), Moretto et al. (2013), Gene Ontology: regulation of cell size;"haploid-smaller gene; funkcion: Known cell cycle regulators";NAM Hyper responsive;FALSE
+n/a;YJL188C;O94143;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-smaller gene; funkcion: Unknown function";NAM unresponsive;FALSE
+RCY1;YJL204C;P39531;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-larger gene; funkcion: Vesicular trafficking (including ER, Vacoule and Golgi function)";DAB unresponsive;FALSE
+CBP1;YJL209W;P07252;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-smaller gene; funkcion: Known mitochondrial function";NAM Hyper responsive;FALSE
+n/a;YJR018W;P47091;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-larger gene; funkcion: 0% 1N DNA content";DAB unresponsive;FALSE
+n/a;YJR054W;P47114;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-larger gene; funkcion: Unknown function";DAB responsive;FALSE
+HIT1;YJR055W;P46973;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-larger gene; funkcion: Unknown function";DAB intermed responsive;FALSE
+PTK2;YJR059W;P47116;Jorgensen et al. (2002), Moretto et al. (2013), Gene Ontology: regulation of cell size;"haploid-smaller gene; funkcion: Unknown function";NAM Intermed responsive;FALSE
+MOG1;YJR074W;P47123;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-larger gene; funkcion: Vesicular trafficking (including ER, Vacoule and Golgi function)";DAB hyper responsive;FALSE
+HOC1;YJR075W;P47124;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-larger gene; funkcion: Vesicular trafficking (including ER, Vacoule and Golgi function)";DAB unresponsive;FALSE
+n/a;YJR113C;P47150;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-smaller gene; funkcion: DNG Glicerol but MIT function";NAM responsive;FALSE
+MGM101;YJR144W;P32787;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-smaller gene; funkcion: Known mitochondrial function";NAM responsive;FALSE
+RPS4A;YJR145C;P0CX35;Jorgensen et al. (2002);"haploid-larger gene; funkcion: Translation and ribosome biogenesis";n/a;FALSE
+MRT4;YKL009W;P33201;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-smaller gene; funkcion: Other function";NAM Intermed responsive;FALSE
+n/a;YKL023W;P36103;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-larger gene; funkcion: Unknown function";DAB hyper responsive;FALSE
+n/a;YKL053W;P35733;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-larger gene; funkcion: Unknown function";DAB responsive;FALSE
+VID31;YKL054C;P35732;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-larger gene; funkcion: Vesicular trafficking (including ER, Vacoule and Golgi function)";DAB unresponsive;FALSE
+HSL1;YKL101W;P34244;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-larger gene; funkcion: Cell cycle (including DNA metabolism and microtubule dynamics)";DAB intermed responsive;FALSE
+HAP4;YKL109W;P14064;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-smaller gene; funkcion: DNG Glicerol but MIT function";NAM Intermed responsive;FALSE
+MRPL31;YKL138C;P14063;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-smaller gene; funkcion: Known mitochondrial function";NAM responsive;FALSE
+LTV1;YKL143W;P34078;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-smaller gene; funkcion: Unknown function";NAM Hyper responsive;FALSE
+MCD4;YKL165C;P36051;Jorgensen et al. (2002);"diploid-larger gene; funkcion: Other function";n/a;FALSE
+n/a;YKL169C;P36050;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-smaller gene; funkcion: DNG Glicerol but MIT function";NAM Hyper responsive;FALSE
+MRPL38;YKL170W;P35996;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-smaller gene; funkcion: Known mitochondrial function";NAM responsive;FALSE
+RPL17A;YKL180W;P05740;Jorgensen et al. (2002);"diploid-smaller gene; funkcion: Ribosomal subunits";n/a;FALSE
+EAP1;YKL204W;P36041;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-larger gene; funkcion: Translation and ribosome biogenesis";DAB hyper responsive;FALSE
+MRPL13;YKR006C;Q02204;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-smaller gene; funkcion: Known mitochondrial function";NAM responsive;FALSE
+n/a;YKR020W;P36116;Jorgensen et al. (2002), Gene Ontology: regulation of cell size;"haploid-smaller gene; funkcion: Unknown function";n/a;FALSE
+DBP7;YKR024C;P36120;Jorgensen et al. (2002);"haploid-larger gene; funkcion: Translation and ribosome biogenesis";n/a;FALSE
+RHO4;YKR055W;Q00246;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-larger gene; funkcion: Actin cytoskeleton";DAB responsive;FALSE
+RPS21A;YKR057W;P0C0V8;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-smaller gene; funkcion: Ribosomal subunits";NAM Intermed responsive;FALSE
+KIM2;YLL002W;Q07794;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-larger gene; funkcion: Unknown function";DAB intermed responsive;FALSE
+MMM1;YLL006W;P41800;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-smaller gene; funkcion: Known mitochondrial function";NAM responsive;FALSE
+n/a;YLL044W;Q07880;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-smaller gene; funkcion: Unknown function";NAM responsive;FALSE
+RPL4B;YLL045C;P29453;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-smaller gene; funkcion: Ribosomal subunits";NAM Intermed responsive;FALSE
+RLP24;YLR009W;Q07915;Jorgensen et al. (2002);"diploid-smaller gene; funkcion: Ribosome biogenesis";n/a;FALSE
+RPL15A;YLR029C;P05748;Jorgensen et al. (2002);"diploid-smaller gene; funkcion: Ribosomal subunits";n/a;FALSE
+RAD5;YLR032W;P32849;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-larger gene; funkcion: Cell cycle (including DNA metabolism and microtubule dynamics)";DAB responsive;FALSE
+RPS0B;YLR048W;P46654;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-smaller gene; funkcion: Ribosomal subunits";NAM Intermed responsive;FALSE
+FYV7;YLR068W;Q12247;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-smaller gene; funkcion: Unknown function";NAM Intermed responsive;FALSE
+MEF1;YLR069C;P25039;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-smaller gene; funkcion: Known mitochondrial function";NAM Hyper responsive;FALSE
+n/a;YLR074C;Q08004;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-smaller gene; funkcion: Unknown function";NAM Intermed responsive;FALSE
+n/a;YLR114C;Q12500;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-smaller gene; funkcion: DNG Glicerol but MIT function";NAM Hyper responsive;FALSE
+ACE2;YLR131C;P21192;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-larger gene; funkcion: Cell cycle (including DNA metabolism and microtubule dynamics)";DAB unresponsive;FALSE
+PEP3;YLR148W;P27801;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-smaller gene; funkcion: DNG Glicerol but MIT function";NAM responsive;FALSE
+n/a;YLR181C;Q06263;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-larger gene; funkcion: Cell cycle (including DNA metabolism and microtubule dynamics)";DAB responsive;FALSE
+SWI6;YLR182W;P09959;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-larger gene; funkcion: Cell cycle (including DNA metabolism and microtubule dynamics)";DAB unresponsive;FALSE
+n/a;YLR184W;Q06267;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-smaller gene; funkcion: Unknown function";NAM Intermed responsive;FALSE
+RPL37A;YLR185W;P49166;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-smaller gene; funkcion: Ribosomal subunits";NAM unresponsive;FALSE
+RPL35A;YDL191W;P0CX84;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-smaller gene; funkcion: Ribosomal subunits";NAM unresponsive;FALSE
+YKE2;YLR200W;P52553;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-larger gene; funkcion: 0% 1N DNA content";DAB intermed responsive;FALSE
+QRI5;YLR204W;P32344;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-smaller gene; funkcion: DNG Glicerol but MIT function";NAM Intermed responsive;FALSE
+TUB4;YLR212C;P53378;Jorgensen et al. (2002);"diploid-larger gene; funkcion: gamma-tubulin";n/a;FALSE
+BUR2;YLR226W;Q05949;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-larger gene; funkcion: Vesicular trafficking (including ER, Vacoule and Golgi function)";DAB unresponsive;FALSE
+EST1;YLR233C;P17214;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-larger gene; funkcion: Cell cycle (including DNA metabolism and microtubule dynamics)";DAB responsive;FALSE
+VPS34;YLR240W;P22543;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-larger gene; funkcion: Vesicular trafficking (including ER, Vacoule and Golgi function)";DAB unresponsive;FALSE
+MAP1;YLR244C;Q01662;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-smaller gene; funkcion: Translation";NAM Intermed responsive;FALSE
+n/a;YLR260W;Q06147;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-smaller gene; funkcion: DNG Glicerol but MIT function";NAM Hyper responsive;FALSE
+RPS33B;YLR264W;P0C0X0;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-smaller gene; funkcion: Ribosomal subunits";NAM responsive;FALSE
+SEC22;YLR268W;P22214;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-larger gene; funkcion: Vesicular trafficking (including ER, Vacoule and Golgi function)";DAB responsive;FALSE
+MEC3;YLR288C;Q02574;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-smaller gene; funkcion: DNG Glicerol but MIT function";NAM responsive;FALSE
+GSP1;YLR293C;P32835;Jorgensen et al. (2002);"diploid-larger gene; funkcion: Other function";n/a;FALSE
+ATP14;YLR295C;Q12349;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-smaller gene; funkcion: Known mitochondrial function";NAM Intermed responsive;FALSE
+MRPL15;YLR312W;P36523;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-smaller gene; funkcion: Known mitochondrial function";NAM Hyper responsive;FALSE
+EST2;YLR318W;Q06163;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-larger gene; funkcion: Cell cycle (including DNA metabolism and microtubule dynamics)";DAB unresponsive;FALSE
+n/a;YLR320W;Q06164;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-larger gene; funkcion: Unknown function";DAB responsive;FALSE
+n/a;YLR322W;O13554;Jorgensen et al. (2002);"haploid-larger gene; funkcion: 0% 1N DNA content";n/a;FALSE
+VRP1;YLR337C;P37370;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-larger gene; funkcion: Actin cytoskeleton";DAB unresponsive;FALSE
+KRE21;YLR338W;O94084;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-larger gene; funkcion: Unknown function";DAB unresponsive;FALSE
+RSC2;YLR357W;Q06488;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-larger gene; funkcion: RNA Pol II transcription complexes";DAB unresponsive;FALSE
+n/a;YLR358C;O13565;Jorgensen et al. (2002);"haploid-larger gene; funkcion: RNA Pol II transcription complexes";n/a;FALSE
+NAM2;YLR382C;P11325;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-smaller gene; funkcion: Known mitochondrial function";NAM Hyper responsive;FALSE
+n/a;YLR386W;Q06708;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-larger gene; funkcion: Unknown function";DAB unresponsive;FALSE
+BDF1;YLR399C;P35817;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-larger gene; funkcion: 0% 1N DNA content";DAB unresponsive;FALSE
+n/a;YLR402W;Q06057;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-smaller gene; funkcion: Unknown function";NAM Intermed responsive;FALSE
+SFP1;YLR403W;P32432;Jorgensen et al. (2002), Moretto et al. (2013), Gene Ontology: regulation of cell size;"haploid-smaller gene; funkcion: Unknown function";NAM responsive;FALSE
+CDC73;YLR418C;Q06697;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-larger gene; funkcion: RNA Pol II transcription complexes";DAB unresponsive;FALSE
+n/a;YLR422W;Q06409;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-larger gene; funkcion: Unknown function";DAB hyper responsive;FALSE
+APG17;YLR423C;Q06410;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-larger gene; funkcion: Vesicular trafficking (including ER, Vacoule and Golgi function)";DAB unresponsive;FALSE
+SST2;YLR452C;P11972;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-larger gene; funkcion: Vesicular trafficking (including ER, Vacoule and Golgi function)";DAB responsive;FALSE
+n/a;YML014W;P49957;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-larger gene; funkcion: Unknown function";DAB responsive;FALSE
+PIF1;YML061C;P07271;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-smaller gene; funkcion: Known mitochondrial function";NAM Hyper responsive;FALSE
+RPS1B;YML063W;P23248;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-smaller gene; funkcion: Ribosomal subunits";NAM unresponsive;FALSE
+n/a;YML088W;Q04511;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-smaller gene; funkcion: DNG Glicerol but MIT function";NAM Intermed responsive;FALSE
+GIM5;YML094W;Q04493;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-larger gene; funkcion: Cell cycle (including DNA metabolism and microtubule dynamics)";DAB responsive;FALSE
+CTK3;YML112W;P46963;Jorgensen et al. (2002);"haploid-larger gene; funkcion: RNA Pol II transcription complexes";n/a;FALSE
+n/a;YML122C;Q03207;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-smaller gene; funkcion: Unknown function";NAM responsive;FALSE
+n/a;YMR014W;Q04347;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-larger gene; funkcion: 0% 1N DNA content";DAB intermed responsive;FALSE
+MAC1;YMR021C;P35192;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-smaller gene; funkcion: DNG Glicerol but MIT function";NAM responsive;FALSE
+MRPL3;YMR024W;P36516;Jorgensen et al. (2002);"haploid-smaller gene; funkcion: Known mitochondrial function";n/a;FALSE
+HOF1;YMR032W;Q05080;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-larger gene; funkcion: Cell cycle (including DNA metabolism and microtubule dynamics)";DAB unresponsive;FALSE
+TOM37;YMR060C;P50110;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-smaller gene; funkcion: Known mitochondrial function";NAM Intermed responsive;FALSE
+NPL6;YMR091C;P32832;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-larger gene; funkcion: 0% 1N DNA content";DAB unresponsive;FALSE
+n/a;YMR097C;Q03151;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-smaller gene; funkcion: DNG Glicerol but MIT function";NAM responsive;FALSE
+ASC1;YMR116C;P38011;Jorgensen et al. (2002);"haploid-larger gene; funkcion: Translation and ribosome biogenesis";n/a;FALSE
+RPL15B;YMR121C;P54780;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-larger gene; funkcion: Translation and ribosome biogenesis";NAM responsive;FALSE
+n/a;YMR158W;Q03799;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-smaller gene; funkcion: DNG Glicerol but MIT function";NAM Hyper responsive;FALSE
+CIK1;YMR198W;Q01649;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-larger gene; funkcion: Cell cycle (including DNA metabolism and microtubule dynamics)";DAB intermed responsive;FALSE
+SKY1;YMR216C;Q03656;Jorgensen et al. (2002), Moretto et al. (2013), Gene Ontology: regulation of cell size;"haploid-smaller gene; funkcion: Other function";NAM Intermed responsive;FALSE
+RPL18A;YMR242C;P0CX23;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-smaller gene; funkcion: Ribosomal subunits";NAM Hyper responsive;FALSE
+COX7;YMR256C;P10174;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-smaller gene; funkcion: Known mitochondrial function";NAM responsive;FALSE
+PET111;YMR257C;P08468;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-smaller gene; funkcion: Known mitochondrial function";NAM responsive;FALSE
+n/a;YMR269W;Q03525;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-smaller gene; funkcion: Unknown function";NAM Intermed responsive;FALSE
+BUL1;YMR275C;P48524;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-larger gene; funkcion: Vesicular trafficking (including ER, Vacoule and Golgi function)";DAB intermed responsive;FALSE
+ATP13;YMR282C;P22136;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-smaller gene; funkcion: Known mitochondrial function";NAM Hyper responsive;FALSE
+HDF1;YMR284W;P32807;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-larger gene; funkcion: Cell cycle (including DNA metabolism and microtubule dynamics)";DAB responsive;FALSE
+MRP7;YNL005C;P12687;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-smaller gene; funkcion: Known mitochondrial function";NAM responsive;FALSE
+POR1;YNL055C;P04840;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-smaller gene; funkcion: Known mitochondrial function";NAM responsive;FALSE
+ARP5;YNL059C;P53946;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-larger gene; funkcion: Actin cytoskeleton";DAB intermed responsive;FALSE
+NOP2;YNL061W;P40991;Jorgensen et al. (2002);"diploid-smaller gene; funkcion: Ribosome biogenesis";n/a;FALSE
+YDJ1;YNL064C;P25491;Jorgensen et al. (2002);"haploid-larger gene; funkcion: Vesicular trafficking (including ER, Vacoule and Golgi function)";n/a;FALSE
+MSK1;YNL073W;P32048;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-smaller gene; funkcion: Known mitochondrial function";NAM responsive;FALSE
+SPC98;YNL126W;P53540;Jorgensen et al. (2002);"diploid-larger gene; funkcion: gamma-tubulin";n/a;FALSE
+SRV2;YNL138W;P17555;Jorgensen et al. (2002);"haploid-larger gene; funkcion: 0% 1N DNA content";n/a;FALSE
+RLR1;YNL139C;P53552;Jorgensen et al. (2002);"haploid-larger gene; funkcion: 0% 1N DNA content";n/a;FALSE
+ALF1;YNL148C;P53904;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-larger gene; funkcion: Cell cycle (including DNA metabolism and microtubule dynamics)";DAB responsive;FALSE
+n/a;YNL171C;P53887;Jorgensen et al. (2002);"haploid-larger gene; funkcion: 0% 1N DNA content";n/a;FALSE
+WHI3;YNL197C;P34761;Jorgensen et al. (2002), Moretto et al. (2013), Gene Ontology: regulation of cell size;"haploid-smaller gene; funkcion: Known cell cycle regulators";NAM Hyper responsive;FALSE
+n/a;YNL213C;P40156;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-smaller gene; funkcion: DNG Glicerol but MIT function";NAM Intermed responsive;FALSE
+n/a;YNL226W;P53864;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-smaller gene; funkcion: Unknown function";NAM responsive;FALSE
+n/a;YNL227C;P53863;Jorgensen et al. (2002), Moretto et al. (2013), Gene Ontology: regulation of cell size;"haploid-smaller gene; funkcion: Unknown function";NAM unresponsive;FALSE
+DBP3;YNL228W;P53862;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-smaller gene; funkcion: Ribosome biogenesis";NAM Intermed responsive;FALSE
+URE2;YNL229C;P23202;Jorgensen et al. (2002);"haploid-larger gene; funkcion: Vesicular trafficking (including ER, Vacoule and Golgi function)";n/a;FALSE
+KEX2;YNL238W;P13134;Jorgensen et al. (2002);"haploid-larger gene; funkcion: Vesicular trafficking (including ER, Vacoule and Golgi function)";n/a;FALSE
+SLA2;YNL243W;P33338;Jorgensen et al. (2002);"haploid-larger gene; funkcion: 0% 1N DNA content";n/a;FALSE
+RPA49;YNL248C;Q01080;Jorgensen et al. (2002), Moretto et al. (2013), Gene Ontology: regulation of cell size;"haploid-smaller gene; funkcion: Ribosome biogenesis";NAM unresponsive;FALSE
+RAD50;YNL250W;P12753;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-larger gene; funkcion: Cell cycle (including DNA metabolism and microtubule dynamics)";DAB intermed responsive;FALSE
+MRPL17;YNL252C;P36528;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-smaller gene; funkcion: DNG Glicerol but MIT function";NAM responsive;FALSE
+GIS2;YNL255C;P53849;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-larger gene; funkcion: Unknown function";DAB hyper responsive;FALSE
+MRPL10;YNL284C;P36520;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-smaller gene; funkcion: Known mitochondrial function";NAM responsive;FALSE
+CLA4;YNL298W;P48562;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-larger gene; funkcion: Actin cytoskeleton";DAB intermed responsive;FALSE
+RPS19B;YNL302C;P07281;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-smaller gene; funkcion: Ribosomal subunits";NAM unresponsive;FALSE
+ATP11;YNL315C;P32453;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-smaller gene; funkcion: Known mitochondrial function";NAM Intermed responsive;FALSE
+n/a;YNL324W;P53825;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-larger gene; funkcion: Unknown function";DAB unresponsive;FALSE
+FIG4;YNL325C;P42837;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-larger gene; funkcion: Actin cytoskeleton";DAB intermed responsive;FALSE
+SNF12;YNR023W;P53628;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-smaller gene; funkcion: Other function";NAM responsive;FALSE
+POP2;YNR052C;P39008;Jorgensen et al. (2002);"haploid-larger gene; funkcion: RNA Pol II transcription complexes";n/a;FALSE
+SIN3;YOL004W;P22579;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-larger gene; funkcion: RNA Pol II transcription complexes";DAB unresponsive;FALSE
+MDM12;YOL009C;Q92328;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-smaller gene; funkcion: Known mitochondrial function";NAM responsive;FALSE
+IFM1;YOL023W;P25038;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-smaller gene; funkcion: Known mitochondrial function";NAM Intermed responsive;FALSE
+MSE1;YOL033W;P48525;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-smaller gene; funkcion: Known mitochondrial function";NAM responsive;FALSE
+RPS15;YOL040C;Q01855;Jorgensen et al. (2002);"diploid-smaller gene; funkcion: Ribosomal subunits";n/a;FALSE
+GAL11;YOL051W;P19659;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-larger gene; funkcion: RNA Pol II transcription complexes";DAB unresponsive;FALSE
+n/a;YOL076W;Q12387;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-larger gene; funkcion: Actin cytoskeleton";DAB responsive;FALSE
+IRA2;YOL081W;P19158;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-larger gene; funkcion: Vesicular trafficking (including ER, Vacoule and Golgi function)";DAB hyper responsive;FALSE
+ADH1;YOL086C;P00330;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-larger gene; funkcion: 0% 1N DNA content";DAB unresponsive;FALSE
+TRF4;YOL115W;P53632;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-larger gene; funkcion: Cell cycle (including DNA metabolism and microtubule dynamics)";DAB responsive;FALSE
+RPL18A;YOL120C;P0CX49;Jorgensen et al. (2002);"diploid-smaller gene; funkcion: Ribosomal subunits";n/a;FALSE
+NOP8;YOL144W;Q08287;Jorgensen et al. (2002);"diploid-larger gene; funkcion: Ribosome biogenesis";n/a;FALSE
+RTS1;YOR014W;P38903;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-larger gene; funkcion: Cell cycle (including DNA metabolism and microtubule dynamics)";DAB unresponsive;FALSE
+BUB3;YOR026W;P26449;Jorgensen et al. (2002);"haploid-larger gene; funkcion: Cell cycle (including DNA metabolism and microtubule dynamics)";n/a;FALSE
+DHS1;YOR033C;P39875;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-smaller gene; funkcion: DNG Glicerol but MIT function";NAM Hyper responsive;FALSE
+SHE4;YOR035C;P51534;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-larger gene; funkcion: Vesicular trafficking (including ER, Vacoule and Golgi function)";DAB unresponsive;FALSE
+CYT1;YOR065W;P07143;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-smaller gene; funkcion: Known mitochondrial function";NAM Intermed responsive;FALSE
+n/a;YOR073W;Q08490;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-larger gene; funkcion: Unknown function";DAB intermed responsive;FALSE
+n/a;YOR078W;Q08492;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-smaller gene; funkcion: Unknown function";NAM responsive;FALSE
+FCL1;YOR080W;Q08496;Jorgensen et al. (2002);"haploid-larger gene; funkcion: Cell cycle (including DNA metabolism and microtubule dynamics)";n/a;FALSE
+n/a;YOR083W;Q12416;Jorgensen et al. (2002), Moretto et al. (2013), Gene Ontology: regulation of cell size;"haploid-smaller gene; funkcion: Unknown function";NAM responsive;FALSE
+RPT5;YOR117W;P33297;Jorgensen et al. (2002);"diploid-larger gene; funkcion: 26S proteasome subunits";n/a;FALSE
+ARP8;YOR141C;Q12386;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-larger gene; funkcion: 0% 1N DNA content";DAB unresponsive;FALSE
+MRPL23;YOR150W;Q12487;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-smaller gene; funkcion: Known mitochondrial function";NAM responsive;FALSE
+TUF1;YOR187W;P02992;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-smaller gene; funkcion: Known mitochondrial function";NAM responsive;FALSE
+BFR1;YOR198C;P38934;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-larger gene; funkcion: 0% 1N DNA content";DAB hyper responsive;FALSE
+n/a;YOR200W;Q08620;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-smaller gene; funkcion: DNG Glicerol but MIT function";NAM responsive;FALSE
+NOC2;YOR206W;P39744;Jorgensen et al. (2002);"diploid-smaller gene; funkcion: Ribosome biogenesis";n/a;FALSE
+MET7;YOR241W;Q08645;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-larger gene; funkcion: Vesicular trafficking (including ER, Vacoule and Golgi function)";DAB responsive;FALSE
+HNT3;YOR258W;Q08702;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-larger gene; funkcion: 0% 1N DNA content";DAB responsive;FALSE
+RPT4;YOR259C;P53549;Jorgensen et al. (2002);"diploid-larger gene; funkcion: 26S proteasome subunits";n/a;FALSE
+RPS10A;YOR293W;Q08745;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-smaller gene; funkcion: Ribosomal subunits";NAM responsive;FALSE
+UAF30;YOR295W;Q08747;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-smaller gene; funkcion: Unknown function";NAM unresponsive;FALSE
+n/a;YOR309C;Q12444;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-smaller gene; funkcion: Unknown function";NAM Intermed responsive;FALSE
+NOP5;YOR310C;Q12499;Jorgensen et al. (2002);"diploid-smaller gene; funkcion: Ribosome biogenesis";n/a;FALSE
+MIP1;YOR330C;P15801;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-smaller gene; funkcion: Known mitochondrial function";NAM responsive;FALSE
+RPA190;YOR341W;P10964;Jorgensen et al. (2002);"diploid-smaller gene; funkcion: Ribosome biogenesis";n/a;FALSE
+PDE2;YOR360C;P06776;Jorgensen et al. (2002);"haploid-larger gene; funkcion: Vesicular trafficking (including ER, Vacoule and Golgi function)";n/a;FALSE
+RS12;YOR369C;P48589;Jorgensen et al. (2002);"haploid-larger gene; funkcion: Translation and ribosome biogenesis";n/a;FALSE
+n/a;YPL005W;Q12089;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-smaller gene; funkcion: DNG Glicerol but MIT function";NAM Hyper responsive;FALSE
+SUV3;YPL029W;P32580;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-smaller gene; funkcion: Known mitochondrial function";NAM Hyper responsive;FALSE
+PHO85;YPL031C;P17157;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-smaller gene; funkcion: DNG Glicerol but MIT function";NAM Hyper responsive;FALSE
+ISM1;YPL040C;P48526;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-smaller gene; funkcion: Known mitochondrial function";NAM responsive;FALSE
+SSN3;YPL042C;P39073;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-larger gene; funkcion: RNA Pol II transcription complexes";DAB hyper responsive;FALSE
+MNN9;YPL050C;P39107;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-smaller gene; funkcion: DNG Glicerol but MIT function";NAM responsive;FALSE
+n/a;YPL055C;Q02796;Jorgensen et al. (2002), Gene Ontology: regulation of cell size;"haploid-larger gene; funkcion: Unknown function";n/a;FALSE
+ATP4;YPL078C;P05626;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-smaller gene; funkcion: Known mitochondrial function";NAM responsive;FALSE
+RPL21B;YPL079W;Q12672;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-smaller gene; funkcion: Ribosomal subunits";NAM Intermed responsive;FALSE
+n/a;YPL080C;Q02826;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-smaller gene; funkcion: Unknown function";NAM responsive;FALSE
+NOG1;YPL093W;Q02892;Jorgensen et al. (2002);"diploid-smaller gene; funkcion: Ribosome biogenesis";n/a;FALSE
+MSD1;YPL104W;P15179;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-smaller gene; funkcion: Known mitochondrial function";NAM responsive;FALSE
+ANC1;YPL129W;P35189;Jorgensen et al. (2002);"haploid-larger gene; funkcion: RNA Pol II transcription complexes";n/a;FALSE
+RPL5;YPL131W;P26321;Jorgensen et al. (2002);"diploid-smaller gene; funkcion: Ribosomal subunits";n/a;FALSE
+YPL142C;YPL142C;Q08916;Jorgensen et al. (2002);"diploid-smaller gene; funkcion: Unknown function";n/a;FALSE
+PPT2;YPL148C;Q12036;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-smaller gene; funkcion: Known mitochondrial function";NAM responsive;FALSE
+BEM4;YPL161C;P39011;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-larger gene; funkcion: Actin cytoskeleton";DAB hyper responsive;FALSE
+MEX67;YPL169C;Q99257;Jorgensen et al. (2002);"diploid-smaller gene; funkcion: Other function";n/a;FALSE
+COX10;YPL172C;P21592;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-smaller gene; funkcion: Known mitochondrial function";NAM Hyper responsive;FALSE
+SHD7;YPL180W;Q08921;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-larger gene; funkcion: Unknown function";DAB responsive;FALSE
+RSA1;YPL193W;Q08932;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-smaller gene; funkcion: Ribosome biogenesis";NAM Intermed responsive;FALSE
+RVB2;YPL235W;Q12464;Jorgensen et al. (2002);"diploid-smaller gene; funkcion: Ribosome biogenesis";n/a;FALSE
+HFI1;YPL254W;Q12060;Jorgensen et al. (2002);"haploid-larger gene; funkcion: RNA Pol II transcription complexes";n/a;FALSE
+PLC1;YPL268W;P32383;Jorgensen et al. (2002);"haploid-larger gene; funkcion: Vesicular trafficking (including ER, Vacoule and Golgi function)";n/a;FALSE
+TIF6;YPR016C;Q12522;Jorgensen et al. (2002);"diploid-smaller gene; funkcion: Ribosome biogenesis";n/a;FALSE
+RPL43A;YPR043W;P0CX25;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-larger gene; funkcion: Translation and ribosome biogenesis";DAB unresponsive;FALSE
+n/a;YPR044C;C8ZJ69;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-larger gene; funkcion: Unknown function";DAB intermed responsive;FALSE
+n/a;YPR045C;Q12049;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-larger gene; funkcion: Unknown function";DAB responsive;FALSE
+MSF1;YPR047W;P08425;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-smaller gene; funkcion: Known mitochondrial function";NAM Hyper responsive;FALSE
+ISA2;YPR067W;Q12425;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-smaller gene; funkcion: DNG Glicerol but MIT function";NAM responsive;FALSE
+n/a;YPR087W;O13584;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-larger gene; funkcion: 0% 1N DNA content";DAB hyper responsive;FALSE
+n/a;YPR099C;O13548;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-smaller gene; funkcion: DNG Glicerol but MIT function";NAM Hyper responsive;FALSE
+n/a;YPR100W;Q06090;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-smaller gene; funkcion: DNG Glicerol but MIT function";NAM Hyper responsive;FALSE
+RPN7;YPR108W;Q3E7B3;Jorgensen et al. (2002);"diploid-larger gene; funkcion: 26S proteasome subunits";n/a;FALSE
+CLB2;YPR119W;P24869;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-larger gene; funkcion: Cell cycle (including DNA metabolism and microtubule dynamics)";DAB responsive;FALSE
+POB1;YPR135W;Q01454;Jorgensen et al. (2002), Moretto et al. (2013);"haploid-larger gene; funkcion: Cell cycle (including DNA metabolism and microtubule dynamics)";DAB unresponsive;FALSE
+n/a;YPR139C;Q06508;Jorgensen et al. (2002);"haploid-larger gene; funkcion: 0% 1N DNA content";n/a;FALSE
+KAR3;YPR141C;P17119;Jorgensen et al. (2002);"haploid-larger gene; funkcion: Cell cycle (including DNA metabolism and microtubule dynamics)";n/a;FALSE
+KRE6;YPR159W;P32486;Jorgensen et al. (2002);"haploid-larger gene; funkcion: 0% 1N DNA content";n/a;FALSE
+TIF3;YPR163C;P34167;Jorgensen et al. (2002);"haploid-larger gene; funkcion: 0% 1N DNA content";n/a;FALSE
+RPI1;YIL119C;P23250;Moretto et al. (2013);n/a;NAM responsive;FALSE
+YPS51;YLR120C;P32329;Moretto et al. (2013);n/a;NAM responsive;FALSE
+FOB1;YDR110W;O13329;Moretto et al. (2013);n/a;NAM Intermed responsive;FALSE
+TOM1;YDR457W;Q03280;Moretto et al. (2013), Gene Ontology: regulation of cell size;n/a;NAM Intermed responsive;FALSE
+SLM6;YPR164W;Q06211;Moretto et al. (2013);n/a;NAM Hyper responsive;FALSE
+NPT1;YOR209C;P39683;Moretto et al. (2013);n/a;DAB responsive;FALSE
+RPL43B;YJR094W;P0CX26;Moretto et al. (2013);n/a;DAB responsive and SMALL rib.;FALSE
+HST1;YOL068C;P53685;Moretto et al. (2013);n/a;DAB responsive;FALSE
+DBF20;YPR111W;P32328;Moretto et al. (2013);n/a;DAB responsive;FALSE
+TNA1;YGR260W;P53322;Moretto et al. (2013);n/a;DAB responsive;FALSE
+HST3;YOR025W;P53687;Moretto et al. (2013);n/a;DAB responsive;FALSE
+SIR2;YDL042C;P06700;Moretto et al. (2013);n/a;DAB responsive;FALSE
+IMP2;YMR035W;P46972;Moretto et al. (2013);n/a;DAB intermed responsive;FALSE
+RAD54;YGL163C;P32863;Moretto et al. (2013);n/a;DAB intermed responsive;FALSE
+MBP1;YDL056W;P39678;Moretto et al. (2013);n/a;DAB hyper responsive;FALSE
+rpl34b;YIL052C;P40525;Moretto et al. (2013);n/a;SMALL ribosomal mutant;FALSE
+rpl39;YJL189W;P04650;Moretto et al. (2013);n/a;SMALL ribosomal mutant;FALSE
+rpl41a;YDL184C;P0CX86;Moretto et al. (2013);n/a;SMALL ribosomal mutant;FALSE
+rpl21a;YBR191W;Q02753;Moretto et al. (2013);n/a;SMALL ribosomal mutant;FALSE
+rpl38;YLR325C;P49167;Moretto et al. (2013);n/a;SMALL ribosomal mutant;FALSE
+rpl20b;YOR312C;P0CX24;Moretto et al. (2013);n/a;SMALL ribosomal mutant;FALSE
+rpl24b;YGR148C;P24000;Moretto et al. (2013);n/a;SMALL ribosomal mutant;FALSE
+rpl40b;YKR094C;P0CH09;Moretto et al. (2013);n/a;SMALL ribosomal mutant;FALSE
+rpl41b;YDL133C;P0CX87;Moretto et al. (2013);n/a;SMALL ribosomal mutant;FALSE
+rps14b;YJL191W;P39516;Moretto et al. (2013);n/a;SMALL ribosomal mutant;FALSE
+rpl24a;YGL031C;P04449;Moretto et al. (2013);n/a;SMALL ribosomal mutant;FALSE
+rps6a;YPL090C;P0CX37;Moretto et al. (2013);n/a;BIG ribosomal mutant;FALSE
+rpl22b;YFL034C;P56628;Moretto et al. (2013);n/a;BIG ribosomal mutant;FALSE
+rpl9b;YNL067W;P51401;Moretto et al. (2013);n/a;BIG ribosomal mutant;FALSE
+rps22a;YJL190C;P0C0W1;Moretto et al. (2013);n/a;BIG ribosomal mutant;FALSE
+rps17b;YDR447C;P14127;Moretto et al. (2013);n/a;BIG ribosomal mutant;FALSE
+rps7b;YNL096C;P48164;Moretto et al. (2013);n/a;BIG ribosomal mutant;FALSE
+rps30a;YLR287C;Q05881;Moretto et al. (2013);n/a;BIG ribosomal mutant;FALSE
+rps30b;YOR182C;P0CX34;Moretto et al. (2013);n/a;BIG ribosomal mutant;FALSE
+rps1a;YLR441C;P33442;Moretto et al. (2013);n/a;BIG ribosomal mutant;FALSE
+rps9b;YBR189W;P05755;Moretto et al. (2013);n/a;BIG ribosomal mutant;FALSE
+rps7a;YOR096W;P26786;Moretto et al. (2013);n/a;BIG ribosomal mutant;FALSE
+rps17a;YML024W;P02407;Moretto et al. (2013);n/a;BIG ribosomal mutant;FALSE
+rps11a;YDR025W;P0CX47;Moretto et al. (2013);n/a;BIG ribosomal mutant;FALSE
+rpl14a;YKL006W;P36105;Moretto et al. (2013);n/a;BIG ribosomal mutant;FALSE
+rps19a;YOL121C;P07280;Moretto et al. (2013);n/a;BIG ribosomal mutant;FALSE
+rps25a;YGR027C;Q3E792;Moretto et al. (2013);n/a;BIG ribosomal mutant;FALSE
+rpl13b;YMR142C;P40212;Moretto et al. (2013);n/a;BIG ribosomal mutant;FALSE
+rps24b;YIL069C;P0CX32;Moretto et al. (2013);n/a;BIG ribosomal mutant;FALSE
+WHI4;YDL224C;Q07655;Gene Ontology: regulation of cell size;n/a;n/a;TRUE
+SLT2;YHR030C;Q00772;Gene Ontology: regulation of cell size;n/a;n/a;TRUE
+SKN7;YHR206W;P38889;Gene Ontology: regulation of cell size;n/a;n/a;TRUE
+FKS1;YLR342W;P38631;Gene Ontology: regulation of cell size;n/a;n/a;TRUE
+MSA1;YOR066W;Q08471;Gene Ontology: regulation of cell size;n/a;n/a;TRUE
+RHO1;YPR165W;P06780;Gene Ontology: regulation of cell size;n/a;n/a;TRUE

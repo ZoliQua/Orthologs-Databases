@@ -1,0 +1,129 @@
+name;sysid;uniprot;label1;label2;label3;is_geneontology
+mapk14a;ZDB-GENE-010202-2;B2GPM7;Gene Ontology;GO:0048696 negative regulation of axon extension involved in axon guidance;n/a;TRUE
+mapk14a;ZDB-GENE-010202-2;Q9DGE2;Gene Ontology;GO:0048696 negative regulation of axon extension involved in axon guidance;n/a;TRUE
+robo2;ZDB-GENE-001019-1;A4JYH1;Gene Ontology;GO:0048843 regulation of collateral sprouting in absence of injury;n/a;TRUE
+robo2;ZDB-GENE-001019-1;B8K0D7;Gene Ontology;GO:0048843 regulation of collateral sprouting in absence of injury;n/a;TRUE
+robo2;ZDB-GENE-001019-1;F1QBD4;Gene Ontology;GO:0048843 regulation of collateral sprouting in absence of injury;n/a;TRUE
+robo2;ZDB-GENE-001019-1;F1QEH0;Gene Ontology;GO:0048843 regulation of collateral sprouting in absence of injury;n/a;TRUE
+robo2;ZDB-GENE-001019-1;F1QJ09;Gene Ontology;GO:0048843 regulation of collateral sprouting in absence of injury;n/a;TRUE
+robo2;ZDB-GENE-001019-1;F1R006;Gene Ontology;GO:0048843 regulation of collateral sprouting in absence of injury;n/a;TRUE
+robo2;ZDB-GENE-001019-1;Q19S04;Gene Ontology;GO:0048843 regulation of collateral sprouting in absence of injury;n/a;TRUE
+robo2;ZDB-GENE-001019-1;Q19S05;Gene Ontology;GO:0048843 regulation of collateral sprouting in absence of injury;n/a;TRUE
+robo2;ZDB-GENE-001019-1;Q1LY64;Gene Ontology;GO:0048843 regulation of collateral sprouting in absence of injury;n/a;TRUE
+robo2;ZDB-GENE-001019-1;Q804R9;Gene Ontology;GO:0048843 regulation of collateral sprouting in absence of injury;n/a;TRUE
+robo2;ZDB-GENE-001019-1;Q90Z70;Gene Ontology;GO:0048843 regulation of collateral sprouting in absence of injury;n/a;TRUE
+myo5b;ZDB-GENE-031219-7;F1QFQ2;Gene Ontology;GO:0008361 regulation of collateral sprouting in absence of injury;n/a;TRUE
+myo5b;ZDB-GENE-031219-7;F1QKS0;Gene Ontology;GO:0008361 regulation of collateral sprouting in absence of injury;n/a;TRUE
+myo5b;ZDB-GENE-031219-7;F1QT88;Gene Ontology;GO:0008361 regulation of collateral sprouting in absence of injury;n/a;TRUE
+myo5b;ZDB-GENE-031219-7;Q1LWT8;Gene Ontology;GO:0008361 regulation of collateral sprouting in absence of injury;n/a;TRUE
+myo5b;ZDB-GENE-031219-7;Q1LWT9;Gene Ontology;GO:0008361 regulation of collateral sprouting in absence of injury;n/a;TRUE
+apoea;ZDB-GENE-010724-18;Q503V2;Gene Ontology;GO:0030516 positive regulation of axon extension;n/a;TRUE
+nsmfb;ZDB-GENE-080603-4;A2BG34;Gene Ontology;GO:0045773 regulation of axon extension;n/a;TRUE
+nsmf;ZDB-GENE-080603-4;B8PYG1;Gene Ontology;GO:0045773 regulation of axon extension;n/a;TRUE
+nsmfb;ZDB-GENE-080603-4;F1QPC6;Gene Ontology;GO:0045773 regulation of axon extension;n/a;TRUE
+nsmfb;ZDB-GENE-080603-4;F1QVV8;Gene Ontology;GO:0045773 regulation of axon extension;n/a;TRUE
+nsmfb;ZDB-GENE-080603-4;F8W301;Gene Ontology;GO:0045773 regulation of axon extension;n/a;TRUE
+ntn1a;ZDB-GENE-990415-169;A5PM98;Gene Ontology;GO:0030516 regulation of axon extension;n/a;TRUE
+ntn1a;ZDB-GENE-990415-169;O13128;Gene Ontology;GO:0030516 regulation of axon extension;n/a;TRUE
+ntn1a;ZDB-GENE-990415-169;O42140;Gene Ontology;GO:0030516 regulation of axon extension;n/a;TRUE
+ntn1a;ZDB-GENE-990415-169;Q29RD2;Gene Ontology;GO:0030516 regulation of axon extension;n/a;TRUE
+ntn1b;ZDB-GENE-990415-168;B0CM04;Gene Ontology;GO:0030516 positive regulation of axon extension;n/a;TRUE
+ntn1b;ZDB-GENE-990415-168;B3DJ84;Gene Ontology;GO:0030516 positive regulation of axon extension;n/a;TRUE
+ntn1b;ZDB-GENE-990415-168;F1QUK5;Gene Ontology;GO:0030516 positive regulation of axon extension;n/a;TRUE
+ntn1b;ZDB-GENE-990415-168;O42203;Gene Ontology;GO:0030516 positive regulation of axon extension;n/a;TRUE
+cntn2;ZDB-GENE-990630-12;A4JYG8;Gene Ontology;GO:0045773 regulation of axon extension;n/a;TRUE
+cntn2;ZDB-GENE-990630-12;B3DH04;Gene Ontology;GO:0045773 regulation of axon extension;n/a;TRUE
+cntn2;ZDB-GENE-990630-12;F1QCV0;Gene Ontology;GO:0045773 regulation of axon extension;n/a;TRUE
+cntn2;ZDB-GENE-990630-12;F1QN84;Gene Ontology;GO:0045773 regulation of axon extension;n/a;TRUE
+cntn2;ZDB-GENE-990630-12;Q801V8;Gene Ontology;GO:0045773 regulation of axon extension;n/a;TRUE
+cntn2;ZDB-GENE-990630-12;Q9W675;Gene Ontology;GO:0045773 regulation of axon extension;n/a;TRUE
+dcc;ZDB-GENE-011101-2;Q49BB0;Gene Ontology;GO:0030516 regulation of axon extension;n/a;TRUE
+ext2;ZDB-GENE-041124-3;F1QUC2;Gene Ontology;GO:0030516 regulation of axon extension;n/a;TRUE
+ext2;ZDB-GENE-041124-3;Q5U7A7;Gene Ontology;GO:0030516 regulation of axon extension;n/a;TRUE
+extl3;ZDB-GENE-041124-2;Q5U7D2;Gene Ontology;GO:0030516 regulation of collateral sprouting in absence of injury;n/a;TRUE
+casp9;ZDB-GENE-030825-5;F1QSB1;Gene Ontology;GO:0048696 positive regulation of axon extension;n/a;TRUE
+casp9;ZDB-GENE-030825-5;Q4V923;Gene Ontology;GO:0048696 positive regulation of axon extension;n/a;TRUE
+casp9;ZDB-GENE-030825-5;Q5U3Q7;Gene Ontology;GO:0048696 positive regulation of axon extension;n/a;TRUE
+slit1a;ZDB-GENE-030722-3;B3DJM7;Gene Ontology;GO:0045773 negative regulation of axon extension;n/a;TRUE
+slit1a;ZDB-GENE-030722-3;B8A498;Gene Ontology;GO:0045773 negative regulation of axon extension;n/a;TRUE
+slit1a;ZDB-GENE-030722-3;Q3S2J2;Gene Ontology;GO:0045773 negative regulation of axon extension;n/a;TRUE
+epha4a;ZDB-GENE-001207-7;A2BG00;Gene Ontology;GO:0030517 negative regulation of collateral sprouting of intact axon in response to injury;n/a;TRUE
+epha4a;ZDB-GENE-001207-7;F1QIM7;Gene Ontology;GO:0030517 negative regulation of collateral sprouting of intact axon in response to injury;n/a;TRUE
+epha4a;ZDB-GENE-001207-7;F8W2C8;Gene Ontology;GO:0030517 negative regulation of collateral sprouting of intact axon in response to injury;n/a;TRUE
+epha4a;ZDB-GENE-001207-7;F8W481;Gene Ontology;GO:0030517 negative regulation of collateral sprouting of intact axon in response to injury;n/a;TRUE
+epha4a;ZDB-GENE-001207-7;O13148;Gene Ontology;GO:0030517 negative regulation of collateral sprouting of intact axon in response to injury;n/a;TRUE
+epha4a;ZDB-GENE-001207-7;Q4KMK2;Gene Ontology;GO:0030517 negative regulation of collateral sprouting of intact axon in response to injury;n/a;TRUE
+epha4a;ZDB-GENE-001207-7;Q5ZEW1;Gene Ontology;GO:0030517 negative regulation of collateral sprouting of intact axon in response to injury;n/a;TRUE
+pard3;ZDB-GENE-030925-47;A2BEM5;Gene Ontology;GO:0048696 negative regulation of collateral sprouting of intact axon in response to injury;n/a;TRUE
+pard3;ZDB-GENE-030925-47;A2BEM6;Gene Ontology;GO:0048696 negative regulation of collateral sprouting of intact axon in response to injury;n/a;TRUE
+pard3;ZDB-GENE-030925-47;A2BEM7;Gene Ontology;GO:0048696 negative regulation of collateral sprouting of intact axon in response to injury;n/a;TRUE
+pard3;ZDB-GENE-030925-47;Q6QUY1;Gene Ontology;GO:0048696 negative regulation of collateral sprouting of intact axon in response to injury;n/a;TRUE
+pard3;ZDB-GENE-030925-47;Q6QUY2;Gene Ontology;GO:0048696 negative regulation of collateral sprouting of intact axon in response to injury;n/a;TRUE
+pard3;ZDB-GENE-030925-47;Q7T1R3;Gene Ontology;GO:0048696 negative regulation of collateral sprouting of intact axon in response to injury;n/a;TRUE
+epha4b;ZDB-GENE-030826-6;F1RCL1;Gene Ontology;GO:0048685 negative regulation of axon extension;n/a;TRUE
+epha4b;ZDB-GENE-030826-6;Q90ZN9;Gene Ontology;GO:0048685 negative regulation of axon extension;n/a;TRUE
+pard6gb;ZDB-GENE-010319-35;Q6TNS1;Gene Ontology;GO:0048696 regulation of collateral sprouting in absence of injury;n/a;TRUE
+plxna3;ZDB-GENE-070613-1;A0A0A0MPG5;Gene Ontology;GO:0048696 regulation of axon extension;n/a;TRUE
+plxna3;ZDB-GENE-070613-1;B0S5N4;Gene Ontology;GO:0048696 regulation of axon extension;n/a;TRUE
+cxcl12a;ZDB-GENE-030318-1;Q8AV10;Gene Ontology;GO:0030516 positive regulation of axon extension involved in axon guidance;n/a;TRUE
+casp3a;ZDB-GENE-011210-1;B8JK20;Gene Ontology;GO:0048696 regulation of axon extension involved in axon guidance;n/a;TRUE
+casp3a;ZDB-GENE-011210-1;B8JK21;Gene Ontology;GO:0048696 regulation of axon extension involved in axon guidance;n/a;TRUE
+casp3a;ZDB-GENE-011210-1;E9QIX2;Gene Ontology;GO:0048696 regulation of axon extension involved in axon guidance;n/a;TRUE
+casp3a;ZDB-GENE-011210-1;F1QDH1;Gene Ontology;GO:0048696 regulation of axon extension involved in axon guidance;n/a;TRUE
+casp3a;ZDB-GENE-011210-1;Q98UI8;Gene Ontology;GO:0048696 regulation of axon extension involved in axon guidance;n/a;TRUE
+arl3l2;ZDB-GENE-040426-1678;Q6PC43;Gene Ontology;GO:0048841 regulation of axon extension involved in axon guidance;n/a;TRUE
+arl3l1;ZDB-GENE-040426-1649;Q6DI21;Gene Ontology;GO:0048841 regulation of axon extension;n/a;TRUE
+arl3l1;ZDB-GENE-040426-1649;Q6PC92;Gene Ontology;GO:0048841 regulation of axon extension;n/a;TRUE
+cxcr4b;ZDB-GENE-010614-1;Q504H4;Gene Ontology;GO:0030516 regulation of axon extension;n/a;TRUE
+cxcr4b;ZDB-GENE-010614-1;Q9PTF7;Gene Ontology;GO:0030516 regulation of axon extension;n/a;TRUE
+pik3cd;ZDB-GENE-040426-1128;F1RB17;Gene Ontology;GO:0048696 regulation of collateral sprouting;n/a;TRUE
+pik3cd;ZDB-GENE-040426-1128;Q7SYE7;Gene Ontology;GO:0048696 regulation of collateral sprouting;n/a;TRUE
+clstn1;ZDB-GENE-040426-1064;A0JPF2;Gene Ontology;GO:0048670 negative regulation of axon extension;n/a;TRUE
+clstn1;ZDB-GENE-040426-1064;A5PL93;Gene Ontology;GO:0048670 negative regulation of axon extension;n/a;TRUE
+clstn1;ZDB-GENE-040426-1064;E7EYL3;Gene Ontology;GO:0048670 negative regulation of axon extension;n/a;TRUE
+clstn1;ZDB-GENE-040426-1064;E9QIY1;Gene Ontology;GO:0048670 negative regulation of axon extension;n/a;TRUE
+clstn1;ZDB-GENE-040426-1064;F1QW86;Gene Ontology;GO:0048670 negative regulation of axon extension;n/a;TRUE
+clstn1;ZDB-GENE-040426-1064;F1R520;Gene Ontology;GO:0048670 negative regulation of axon extension;n/a;TRUE
+clstn1;ZDB-GENE-040426-1064;Q7ZTX9;Gene Ontology;GO:0048670 negative regulation of axon extension;n/a;TRUE
+musk;ZDB-GENE-030131-6458;A4JYH2;Gene Ontology;GO:0030517 positive regulation of axon extension;n/a;TRUE
+musk;ZDB-GENE-030131-6458;A4JYH3;Gene Ontology;GO:0030517 positive regulation of axon extension;n/a;TRUE
+musk;ZDB-GENE-030131-6458;E7F9A1;Gene Ontology;GO:0030517 positive regulation of axon extension;n/a;TRUE
+musk;ZDB-GENE-030131-6458;E9QIU6;Gene Ontology;GO:0030517 positive regulation of axon extension;n/a;TRUE
+musk;ZDB-GENE-030131-6458;F1QGQ1;Gene Ontology;GO:0030517 positive regulation of axon extension;n/a;TRUE
+musk;ZDB-GENE-030131-6458;F8W2G8;Gene Ontology;GO:0030517 positive regulation of axon extension;n/a;TRUE
+musk;ZDB-GENE-030131-6458;Q5J1R8;Gene Ontology;GO:0030517 positive regulation of axon extension;n/a;TRUE
+musk;ZDB-GENE-030131-6458;Q5J1R9;Gene Ontology;GO:0030517 positive regulation of axon extension;n/a;TRUE
+musk;ZDB-GENE-030131-6458;Q7SY58;Gene Ontology;GO:0030517 positive regulation of axon extension;n/a;TRUE
+musk;ZDB-GENE-030131-6458;Q7ZZ92;Gene Ontology;GO:0030517 positive regulation of axon extension;n/a;TRUE
+musk;ZDB-GENE-030131-6458;Q8JFU3;Gene Ontology;GO:0030517 positive regulation of axon extension;n/a;TRUE
+spast;ZDB-GENE-040426-2331;Q6NW58;Gene Ontology;GO:0045773 regulation of axon extension;n/a;TRUE
+apoeb;ZDB-GENE-980526-368;A4VAJ8;Gene Ontology;GO:0030516 regulation of axon extension involved in axon guidance;n/a;TRUE
+apoeb;ZDB-GENE-980526-368;A8KBA6;Gene Ontology;GO:0030516 regulation of axon extension involved in axon guidance;n/a;TRUE
+apoeb;ZDB-GENE-980526-368;E9QBB8;Gene Ontology;GO:0030516 regulation of axon extension involved in axon guidance;n/a;TRUE
+apoeb;ZDB-GENE-980526-368;O42364;Gene Ontology;GO:0030516 regulation of axon extension involved in axon guidance;n/a;TRUE
+wnt4a;ZDB-GENE-980526-352;P47793;Gene Ontology;GO:0048841 regulation of axon extension involved in axon guidance;n/a;TRUE
+wnt4a;ZDB-GENE-980526-352;Q1RLW9;Gene Ontology;GO:0048841 regulation of axon extension involved in axon guidance;n/a;TRUE
+unc119.2;ZDB-GENE-030131-7635;E7F2M1;Gene Ontology;GO:0048841 regulation of axon extension;n/a;TRUE
+dpysl2b;ZDB-GENE-031105-1;A8DZ95;Gene Ontology;GO:0030516 regulation of axon extension;n/a;TRUE
+dpysl2b;ZDB-GENE-031105-1;Q52PJ3;Gene Ontology;GO:0030516 regulation of axon extension;n/a;TRUE
+chrna1;ZDB-GENE-980526-137;E9QGW8;Gene Ontology;GO:0030516 negative regulation of axon extension;n/a;TRUE
+chrna1;ZDB-GENE-980526-137;Q98880;Gene Ontology;GO:0030516 negative regulation of axon extension;n/a;TRUE
+tnc;ZDB-GENE-980526-104;A2BDW2;Gene Ontology;GO:0030517 regulation of axon extension;n/a;TRUE
+tnc;ZDB-GENE-980526-104;A2BDW3;Gene Ontology;GO:0030517 regulation of axon extension;n/a;TRUE
+tnc;ZDB-GENE-980526-104;B3DJP3;Gene Ontology;GO:0030517 regulation of axon extension;n/a;TRUE
+tnc;ZDB-GENE-980526-104;E9QHI1;Gene Ontology;GO:0030517 regulation of axon extension;n/a;TRUE
+tnc;ZDB-GENE-980526-104;F1QYE2;Gene Ontology;GO:0030517 regulation of axon extension;n/a;TRUE
+tnc;ZDB-GENE-980526-104;Q4FAI8;Gene Ontology;GO:0030517 regulation of axon extension;n/a;TRUE
+tnc;ZDB-GENE-980526-104;Q90484;Gene Ontology;GO:0030517 regulation of axon extension;n/a;TRUE
+sema3d;ZDB-GENE-990715-2;B3DGT3;Gene Ontology;GO:0030516 regulation of cell size;n/a;TRUE
+sema3d;ZDB-GENE-990715-2;E7F4B6;Gene Ontology;GO:0030516 regulation of cell size;n/a;TRUE
+sema3d;ZDB-GENE-990715-2;E9QD84;Gene Ontology;GO:0030516 regulation of cell size;n/a;TRUE
+sema3d;ZDB-GENE-990715-2;Q9W6G6;Gene Ontology;GO:0030516 regulation of cell size;n/a;TRUE
+lamtor4;ZDB-GENE-030131-7438;Q0P3X8;Gene Ontology;GO:0008361 regulation of collateral sprouting in absence of injury;n/a;TRUE
+slit3;ZDB-GENE-010306-4;A4QNR7;Gene Ontology;GO:0030517 negative regulation of axon extension;n/a;TRUE
+slit3;ZDB-GENE-010306-4;F1QIA2;Gene Ontology;GO:0030517 negative regulation of axon extension;n/a;TRUE
+slit3;ZDB-GENE-010306-4;F1RCV3;Gene Ontology;GO:0030517 negative regulation of axon extension;n/a;TRUE
+slit3;ZDB-GENE-010306-4;Q567L5;Gene Ontology;GO:0030517 negative regulation of axon extension;n/a;TRUE
+slit3;ZDB-GENE-010306-4;Q9DE37;Gene Ontology;GO:0030517 negative regulation of axon extension;n/a;TRUE
+slit2;ZDB-GENE-010306-3;F1QQE4;Gene Ontology;GO:0030517 ;n/a;TRUE
+slit2;ZDB-GENE-010306-3;Q9DE36;Gene Ontology;GO:0030517 ;n/a;TRUE
