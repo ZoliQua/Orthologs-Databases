@@ -1,0 +1,35 @@
+Ensembl BioMart table information
+==================================
+
+Tables retrieved on 10/06/2014
+
+A.thaliana
+==========
+Arabidopsis thaliana genes (TAIR10 (2010-09-TAIR10))
+
+S.cerevisiae
+============
+Saccharomyces cerevisiae genes (R64-1-1 (2011-11-EnsemblFungi))
+
+S.pombe
+========
+Schizosaccharomyces pombe genes (ASM294v2 (2012-03-PomBase))
+
+H.sapiens
+=========
+Homo sapiens genes (GRCh37.p13)
+
+D.melanogaster
+==============
+Drosophila melanogaster genes (BDGP5)
+
+I retrieved from both two kind of tables
+1.) GO terms (term id, name, description)
+2.) Name to UniProt conversation (Gene Spec id, SwissProt, TrEMBL)
+
+I made some cleaning and removed the duplicates then merged to 1-1 files.
+
+1.) -> the same just merged & without duplicates + Species
+2.) -> Gene Spec id, UniProt id, Type (Swiss/TrEMBL), Species
+
+
