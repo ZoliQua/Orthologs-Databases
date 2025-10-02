@@ -1,0 +1,42 @@
+=======================
+=== UNIPROT MAPPING ===
+=======================
+
+HUMAN
+====
+GI mapping
+387 out of 1,527 identifiers mapped to 451 identifiers in the target data set
+FINAL: 456 ROWS
+
+ARABIDOPSIS
+===========
+FlyBase mapping
+842 out of 917 identifiers mapped to 1,105 identifiers in the target data set
+FINAL: 1105 ROWS
+
+
+DROPSOPHILA
+===========
+GI mapping
+582 out of 1,092 identifiers mapped to 582 identifiers in the target data set
+FINAL: 582 ROWS
+
+CEREVISIAE
+==========
+SGD mapping
+598 out of 684 identifiers mapped to 598 identifiers in the target data set
+FINAL: 598 ROWS
+
+POMBE
+======
+PomBase mapping
+583 out of 609 identifiers mapped to 583 identifiers in the target data set
+FINAL: 583 ROWS
+
+
+
+ALL ENTREZ
+===========
+UniProt KB to EntrezID
+3,247 out of 3,319 identifiers mapped to 3,034 identifiers in the target data set
+FINAL: 3322 ROWS

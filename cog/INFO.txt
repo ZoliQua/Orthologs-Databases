@@ -1,0 +1,14 @@
+
+NAME: COG DATABASE
+TYPE: Ortholog Database
+VERSION: 2003 update
+SOURCE: ftp://ftp.ncbi.nih.gov/pub/COG/KOG
+UPDATED: 29/05/2014
+
+DOWNLOADED: 
+fun.txt - functionalis csoportok
+kog.txt - parosítasok
+
+FILES
+cog.php - primary file create simple pairing without mapping to output folder & create a list of selected species for mapping
+cog2.php - using the mapping files it makes the mapping & pairing to UniProt KB id. & makes a file called kog_clusters
