@@ -1,0 +1,220 @@
+GO:0031011_Ino80 complex	NHT1	SPAC10F6.08C	none
+GO:0031011_Ino80 complex	IEC1	SPAC144.02	none
+GO:0031011_Ino80 complex	IES6	SPAC222.04C	none
+GO:0031011_Ino80 complex	ARP42	SPAC23D3.09	none
+GO:0031011_Ino80 complex	IES4	SPAC23G3.04	none
+GO:0031011_Ino80 complex	INO80	SPAC29B12.01	list_protein
+GO:0031011_Ino80 complex	ARP8	SPAC664.02C	none
+GO:0031011_Ino80 complex	IES2	SPAC6B12.05C	none
+GO:0031011_Ino80 complex	IEC5	SPAPB1E7.14	none
+GO:0031011_Ino80 complex	RVB1	SPAPB8E5.09	none
+GO:0031011_Ino80 complex	PHT1	SPBC11B10.10C	none
+GO:0031011_Ino80 complex	ACT1	SPBC32H8.12C	none
+GO:0031011_Ino80 complex	ARP5	SPBC365.10	none
+GO:0031011_Ino80 complex	RVB2	SPBC83.08	none
+GO:0031011_Ino80 complex	ALP5	SPBP23A10.08	none
+GO:0031011_Ino80 complex	IEC3	SPCC1259.04	none
+GO:0016272_prefoldin complex	GIM3	SPAC227.05	none
+GO:0016272_prefoldin complex	GIM4	SPAC227.10	none
+GO:0016272_prefoldin complex	YKE2	SPAC3A11.13	none
+GO:0016272_prefoldin complex	PAC10	SPAC3H8.07C	list_protein
+GO:0016272_prefoldin complex	PFD1	SPBC1D7.01	none
+GO:0016272_prefoldin complex	BOB1	SPBC215.02	none
+GO:0035267_NuA4 histone acetyltransferase complex	YAF9	SPAC17G8.07	none
+GO:0035267_NuA4 histone acetyltransferase complex	TRA2	SPAC1F5.11C	none
+GO:0035267_NuA4 histone acetyltransferase complex	ARP42	SPAC23D3.09	none
+GO:0035267_NuA4 histone acetyltransferase complex	ALP13	SPAC23H4.12	none
+GO:0035267_NuA4 histone acetyltransferase complex	PNG1	SPAC3G9.08	none
+GO:0035267_NuA4 histone acetyltransferase complex	MST1	SPAC637.12C	none
+GO:0035267_NuA4 histone acetyltransferase complex	SWC4	SPAC9G1.13C	list_protein
+GO:0035267_NuA4 histone acetyltransferase complex	EAF7	SPBC16A3.19	none
+GO:0035267_NuA4 histone acetyltransferase complex	PNG2	SPBC1709.11C	none
+GO:0035267_NuA4 histone acetyltransferase complex	BDC1	SPBC21D10.10	none
+GO:0035267_NuA4 histone acetyltransferase complex	ACT1	SPBC32H8.12C	none
+GO:0035267_NuA4 histone acetyltransferase complex	ALP5	SPBP23A10.08	none
+GO:0035267_NuA4 histone acetyltransferase complex	VID21	SPCC1795.08C	none
+GO:0035267_NuA4 histone acetyltransferase complex	EPL1	SPCC830.05C	none
+GO:0005643_nuclear pore	POM34	SPAC1002.02	none
+GO:0005643_nuclear pore	NUP189	SPAC1486.05	none
+GO:0005643_nuclear pore	SEH1	SPAC15F9.02	none
+GO:0005643_nuclear pore	SHD1	SPAC16E8.01	none
+GO:0005643_nuclear pore	CUT11	SPAC1786.03	none
+GO:0005643_nuclear pore	NUP132	SPAC1805.04	none
+GO:0005643_nuclear pore	CRM1	SPAC1805.17	none
+GO:0005643_nuclear pore	NUP40	SPAC19E9.01C	none
+GO:0005643_nuclear pore	KAP95	SPAC1B1.03C	none
+GO:0005643_nuclear pore	KAP111	SPAC22G7.02	none
+GO:0005643_nuclear pore	NUP45	SPAC22G7.09C	none
+GO:0005643_nuclear pore	KAP114	SPAC22H10.03C	none
+GO:0005643_nuclear pore	NUP146	SPAC23D3.06C	none
+GO:0005643_nuclear pore	NSP1	SPAC26A3.15C	none
+GO:0005643_nuclear pore	KAP104	SPAC2F3.06C	none
+GO:0005643_nuclear pore	NUP124	SPAC30D11.04C	none
+GO:0005643_nuclear pore	MSN5	SPAC328.01C	none
+GO:0005643_nuclear pore	RPN15	SPAC3G6.02	none
+GO:0005643_nuclear pore	NUP37	SPAC4F10.18	none
+GO:0005643_nuclear pore	NUP155	SPAC890.06	none
+GO:0005643_nuclear pore	NUP184	SPAP27G11.10C	none
+GO:0005643_nuclear pore	SPBC1105.07C	SPBC1105.07C	none
+GO:0005643_nuclear pore	MTR10	SPBC11G11.07	list_protein
+GO:0005643_nuclear pore	NUP82	SPBC13A2.02	none
+GO:0005643_nuclear pore	KAP123	SPBC14F5.03C	none
+GO:0005643_nuclear pore	AMO1	SPBC15D4.10C	none
+GO:0005643_nuclear pore	IMP1	SPBC1604.08C	none
+GO:0005643_nuclear pore	RAE1	SPBC16A3.05C	none
+GO:0005643_nuclear pore	NUP85	SPBC17G9.04C	none
+GO:0005643_nuclear pore	MEX67	SPBC1921.03C	none
+GO:0005643_nuclear pore	NUP44	SPBC19G7.15	none
+GO:0005643_nuclear pore	SEC13	SPBC215.15	none
+GO:0005643_nuclear pore	ELY5	SPBC29A10.06C	none
+GO:0005643_nuclear pore	POM152	SPBC29A10.07	none
+GO:0005643_nuclear pore	KAP109	SPBC30B4.05	none
+GO:0005643_nuclear pore	GLE1	SPBC31E1.05	none
+GO:0005643_nuclear pore	NUP120	SPBC3B9.16C	none
+GO:0005643_nuclear pore	NUP107	SPBC428.01C	none
+GO:0005643_nuclear pore	SUS1	SPBC6B1.12C	none
+GO:0005643_nuclear pore	NUP131	SPBP35G2.06C	none
+GO:0005643_nuclear pore	LOS1	SPBP8B7.09C	none
+GO:0005643_nuclear pore	KAP113	SPCC1322.06	none
+GO:0005643_nuclear pore	NUP211	SPCC162.08C	none
+GO:0005643_nuclear pore	NUP97	SPCC1620.11	none
+GO:0005643_nuclear pore	NPP106	SPCC1739.14	none
+GO:0005643_nuclear pore	SAL3	SPCC1840.03	none
+GO:0005643_nuclear pore	DCR1	SPCC188.13C	none
+GO:0005643_nuclear pore	NUP61	SPCC18B5.07C	none
+GO:0005643_nuclear pore	NUP60	SPCC285.13C	none
+GO:0005643_nuclear pore	NUP186	SPCC290.03C	none
+GO:0005643_nuclear pore	SPCC550.11	SPCC550.11	none
+GO:0005643_nuclear pore	SAC3	SPCC576.05	none
+GO:0005643_nuclear pore	SPCC70.06	SPCC70.06	none
+GO:0005643_nuclear pore	CUT15	SPCC962.03C	none
+GO:0017119_Golgi transport complex	COG1	SPAC144.15C	none
+GO:0017119_Golgi transport complex	COG8	SPBC11B10.03	none
+GO:0017119_Golgi transport complex	COG3	SPBC1539.05	none
+GO:0017119_Golgi transport complex	COG5	SPBC19G7.14C	none
+GO:0017119_Golgi transport complex	COG2	SPBC36.08C	none
+GO:0017119_Golgi transport complex	COG6	SPBC776.10C	list_protein
+GO:0017119_Golgi transport complex	COG4	SPCC338.13	none
+GO:0005684_U2-type spliceosomal complex	PRP22	SPAC10F6.02C	none
+GO:0005684_U2-type spliceosomal complex	DRE4	SPAC13C5.02	none
+GO:0005684_U2-type spliceosomal complex	SAF3	SPAC1782.03	none
+GO:0005684_U2-type spliceosomal complex	NTR2	SPAC17A2.08C	none
+GO:0005684_U2-type spliceosomal complex	USP101	SPAC19A8.13	none
+GO:0005684_U2-type spliceosomal complex	SMD1	SPAC27D7.07C	none
+GO:0005684_U2-type spliceosomal complex	SAF2	SPAC2F3.14C	none
+GO:0005684_U2-type spliceosomal complex	CWF19	SPAC30D11.09	none
+GO:0005684_U2-type spliceosomal complex	CWF21	SPAC4A8.09C	none
+GO:0005684_U2-type spliceosomal complex	USP104	SPAC4D7.13	none
+GO:0005684_U2-type spliceosomal complex	CWF16	SPAC9.13C	none
+GO:0005684_U2-type spliceosomal complex	UAF2	SPAP8A3.06	none
+GO:0005684_U2-type spliceosomal complex	UAP2	SPBC1289.02C	none
+GO:0005684_U2-type spliceosomal complex	CBC2	SPBC13A2.01C	none
+GO:0005684_U2-type spliceosomal complex	CWF22	SPBC13E7.01	none
+GO:0005684_U2-type spliceosomal complex	CWF25	SPBC146.05C	none
+GO:0005684_U2-type spliceosomal complex	PRP2	SPBC146.07	none
+GO:0005684_U2-type spliceosomal complex	PRP43	SPBC16H5.10C	none
+GO:0005684_U2-type spliceosomal complex	PRP16	SPBC1711.17	none
+GO:0005684_U2-type spliceosomal complex	SAF4	SPBC18H10.10C	none
+GO:0005684_U2-type spliceosomal complex	SMD3	SPBC19C2.14	none
+GO:0005684_U2-type spliceosomal complex	CXR1	SPBC23E6.01C	none
+GO:0005684_U2-type spliceosomal complex	CWF14	SPBC24C6.11	none
+GO:0005684_U2-type spliceosomal complex	USP105	SPBC4B4.09	none
+GO:0005684_U2-type spliceosomal complex	CWF11	SPBC646.02	none
+GO:0005684_U2-type spliceosomal complex	USP103	SPBP35G2.09	none
+GO:0005684_U2-type spliceosomal complex	PRP11	SPCC10H11.01	none
+GO:0005684_U2-type spliceosomal complex	CWF26	SPCC1620.10	list_protein
+GO:0005684_U2-type spliceosomal complex	SAF1	SPCC663.11	none
+GO:0005684_U2-type spliceosomal complex	BPB1	SPCC962.06C	none
+GO:0005684_U2-type spliceosomal complex	CWF18	SPCP1E11.07C	none
+GO:0030897_HOPS complex	VAM6	SPAC23H4.14	none
+GO:0030897_HOPS complex	VPS11	SPAC823.12	none
+GO:0030897_HOPS complex	VPS16	SPAC824.05	none
+GO:0030897_HOPS complex	VPS41	SPAP27G11.05C	none
+GO:0030897_HOPS complex	VPS33	SPBC1703.15C	none
+GO:0030897_HOPS complex	PEP3	SPCC790.02	list_protein
+GO:1902500_vacuolar HOPS complex	VAM6	SPAC23H4.14	none
+GO:1902500_vacuolar HOPS complex	VPS11	SPAC823.12	none
+GO:1902500_vacuolar HOPS complex	VPS16	SPAC824.05	none
+GO:1902500_vacuolar HOPS complex	VPS41	SPAP27G11.05C	none
+GO:1902500_vacuolar HOPS complex	VPS33	SPBC1703.15C	none
+GO:1902500_vacuolar HOPS complex	PEP3	SPCC790.02	list_protein
+GO:0033263_CORVET complex	VPS8	SPAC17A2.06C	none
+GO:0033263_CORVET complex	VPS11	SPAC823.12	none
+GO:0033263_CORVET complex	VPS16	SPAC824.05	none
+GO:0033263_CORVET complex	VPS33	SPBC1703.15C	none
+GO:0033263_CORVET complex	VPS3	SPCC364.05	none
+GO:0033263_CORVET complex	PEP3	SPCC790.02	list_protein
+GO:0032040_small-subunit processome	UTP8	SPAC1565.05	none
+GO:0032040_small-subunit processome	UTP11	SPAC18G6.06	none
+GO:0032040_small-subunit processome	MRA1	SPAC18G6.07C	none
+GO:0032040_small-subunit processome	IMP4	SPAC19A8.07C	none
+GO:0032040_small-subunit processome	IMP3	SPAC19D5.05C	none
+GO:0032040_small-subunit processome	NAN1	SPAC1B3.13	none
+GO:0032040_small-subunit processome	UTP5	SPAC20H4.01	none
+GO:0032040_small-subunit processome	MPP1	SPAC23C11.03	none
+GO:0032040_small-subunit processome	NOP58	SPAC23G3.06	none
+GO:0032040_small-subunit processome	RRP9	SPAC2E1P5.05	none
+GO:0032040_small-subunit processome	UTP14	SPAC57A7.06	none
+GO:0032040_small-subunit processome	SNU13	SPAC607.03C	none
+GO:0032040_small-subunit processome	UTP7	SPAC959.03C	none
+GO:0032040_small-subunit processome	SPAPB1A10.06C	SPAPB1A10.06C	none
+GO:0032040_small-subunit processome	NOK4	SPBC1604.06C	none
+GO:0032040_small-subunit processome	UTP4	SPBC19F5.02C	none
+GO:0032040_small-subunit processome	SOF1	SPBC1A4.07C	none
+GO:0032040_small-subunit processome	UTP10	SPBC23E6.04C	none
+GO:0032040_small-subunit processome	UTP6	SPBC244.02C	none
+GO:0032040_small-subunit processome	MIS3	SPBC25B2.05	none
+GO:0032040_small-subunit processome	UTP18	SPBC29A3.06	none
+GO:0032040_small-subunit processome	FIB1	SPBC2D10.10C	none
+GO:0032040_small-subunit processome	SPBC32H8.04C	SPBC32H8.04C	none
+GO:0032040_small-subunit processome	UTP3	SPBC3B8.09	none
+GO:0032040_small-subunit processome	DIP2	SPBC3D6.12	none
+GO:0032040_small-subunit processome	NOP14	SPBC3F6.04C	list_protein
+GO:0032040_small-subunit processome	UTP15	SPBC428.19C	none
+GO:0032040_small-subunit processome	UTP20	SPBC56F2.04	list_protein
+GO:0032040_small-subunit processome	UTP22	SPBC776.08C	none
+GO:0032040_small-subunit processome	UTP16	SPBP8B7.10C	none
+GO:0032040_small-subunit processome	RRP5	SPCC1183.07	none
+GO:0032040_small-subunit processome	SPCC1672.07	SPCC1672.07	none
+GO:0032040_small-subunit processome	UTP13	SPCC16A11.02	none
+GO:0032040_small-subunit processome	UTP23	SPCC18.12C	none
+GO:0032040_small-subunit processome	UTP25	SPCC1827.01C	none
+GO:0032040_small-subunit processome	RPS2	SPCC576.08C	none
+GO:0000812_Swr1 complex	SWR1	SPAC11E3.01C	none
+GO:0000812_Swr1 complex	YAF9	SPAC17G8.07	none
+GO:0000812_Swr1 complex	ARP42	SPAC23D3.09	none
+GO:0000812_Swr1 complex	MSC1	SPAC343.11C	none
+GO:0000812_Swr1 complex	SWC3	SPAC4H3.02C	none
+GO:0000812_Swr1 complex	SWC4	SPAC9G1.13C	list_protein
+GO:0000812_Swr1 complex	RVB1	SPAPB8E5.09	none
+GO:0000812_Swr1 complex	PHT1	SPBC11B10.10C	none
+GO:0000812_Swr1 complex	VPS71	SPBC29A3.05	none
+GO:0000812_Swr1 complex	ACT1	SPBC32H8.12C	none
+GO:0000812_Swr1 complex	RVB2	SPBC83.08	none
+GO:0000812_Swr1 complex	ALP5	SPBP23A10.08	none
+GO:0000812_Swr1 complex	SWC2	SPBP35G2.13C	none
+GO:0000812_Swr1 complex	BDF1	SPCC1450.02	none
+GO:0000812_Swr1 complex	ARP6	SPCC550.12	list_protein
+GO:0000812_Swr1 complex	SWC5	SPCC576.13	none
+GO:0016592_mediator complex	MED6	SPAC1002.15C	list_protein
+GO:0016592_mediator complex	HRP1	SPAC1783.05	none
+GO:0016592_mediator complex	PMC3	SPAC17C9.05C	none
+GO:0016592_mediator complex	MED20	SPAC17G8.05	none
+GO:0016592_mediator complex	SRB10	SPAC23H4.17C	none
+GO:0016592_mediator complex	SRB6	SPAC29A4.07	none
+GO:0016592_mediator complex	PMC2	SPAC2F7.04	none
+GO:0016592_mediator complex	MED13	SPAC589.02C	none
+GO:0016592_mediator complex	MED18	SPAC5D6.05	none
+GO:0016592_mediator complex	MED11	SPAC644.10	none
+GO:0016592_mediator complex	SRB8	SPAC688.08	none
+GO:0016592_mediator complex	PMC4	SPBC1105.06	none
+GO:0016592_mediator complex	SRB11	SPBC12D12.06	none
+GO:0016592_mediator complex	MED15	SPBC146.01	none
+GO:0016592_mediator complex	MED7	SPBC14F5.08	none
+GO:0016592_mediator complex	SRB7	SPBC1604.10	none
+GO:0016592_mediator complex	PMC1	SPBC1A4.10C	none
+GO:0016592_mediator complex	MED8	SPBC21.04	none
+GO:0016592_mediator complex	SRB4	SPBC31F10.04C	none
+GO:0016592_mediator complex	NUT2	SPBC31F10.09C	none
+GO:0016592_mediator complex	ROX3	SPCC1450.05C	none
+GO:0016592_mediator complex	MED31	SPCP31B10.03C	list_protein

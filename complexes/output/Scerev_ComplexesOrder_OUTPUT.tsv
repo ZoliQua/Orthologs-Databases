@@ -1,0 +1,455 @@
+GO:0000148_1,3-beta-D-glucan synthase complex	3	0	0	
+GO:0005945_6-phosphofructokinase complex	2	0	0	
+GO:0030686_90S preribosome	89	16	0,18	
+GO:0031588_AMP-activated protein kinase complex	5	0	0	
+GO:0030121_AP-1 adaptor complex	6	0	0	
+GO:0030122_AP-2 adaptor complex	4	0	0	
+GO:0030123_AP-3 adaptor complex	4	0	0	
+GO:0070209_ASTRA complex	7	1	0,14	
+GO:0034273_ATG1/UKL1 signaling complex	3	1	0,33	
+GO:0005671_Ada2/Gcn5/Ada3 transcription activator complex	7	1	0,14	
+GO:0005885_Arp2/3 protein complex	8	0	0	
+GO:0097658_Asi complex	3	0	0	
+GO:0034274_Atg12-Atg5-Atg16 complex	3	0	0	
+GO:0031083_BLOC-1 complex	6	0	0	
+GO:0005953_CAAX-protein geranylgeranyltransferase complex	2	0	0	
+GO:0033186_CAF-1 complex	3	0	0	
+GO:0031518_CBF3 complex	5	0	0	
+GO:0016602_CCAAT-binding factor complex	4	1	0,25	
+GO:0030014_CCR4-NOT complex	12	3	0,25	
+GO:0030015_CCR4-NOT core complex	10	3	0,30	
+GO:0043505_CENP-A containing nucleosome	4	0	0	
+GO:0008623_CHRAC	4	0	0	
+GO:0000817_COMA complex	4	0	0	
+GO:0008180_COP9 signalosome	6	0	0	
+GO:0030126_COPI vesicle coat	8	1	0,13	
+GO:0030127_COPII vesicle coat	8	0	0	
+GO:0033263_CORVET complex	6	1	0,17	
+GO:0032545_CURI complex	5	0	0	
+GO:0034270_CVT complex	2	0	0	
+GO:0089713_Cbf1-Met4-Met28 complex	3	0	0	
+GO:0061671_Cbp3p-Cbp6 complex	2	0	0	
+GO:0036266_Cdc48p-Npl4p-Vms1p AAA ATPase complex	3	0	0	
+GO:1990530_Cdc50p-Drs2p complex	2	1	0,50	
+GO:0016593_Cdc73/Paf1 complex	7	4	0,57	
+GO:1990143_CoA-synthesizing protein complex	6	0	0	
+GO:0031390_Ctf18 RFC-like complex	7	1	0,14	
+GO:0031463_Cul3-RING ubiquitin ligase complex	6	0	0	
+GO:0035361_Cul8-RING ubiquitin ligase complex	5	2	0,40	
+GO:0042729_DASH complex	10	0	0	
+GO:0033203_DNA helicase A complex	1	0	0	
+GO:0032807_DNA ligase IV complex	3	0	0	
+GO:0005662_DNA replication factor A complex	3	0	0	
+GO:0005663_DNA replication factor C complex	5	0	0	
+GO:0031261_DNA replication preinitiation complex	22	1	0,05	
+GO:0005736_DNA-directed RNA polymerase I complex	14	4	0,29	
+GO:0005665_DNA-directed RNA polymerase II, core complex	13	4	0,31	
+GO:0016591_DNA-directed RNA polymerase II, holoenzyme	75	12	0,16	
+GO:0005666_DNA-directed RNA polymerase III complex	17	1	0,06	
+GO:0032044_DSIF complex	2	1	0,50	
+GO:0071819_DUBm complex	4	0	0	
+GO:0031431_Dbf4-dependent protein kinase complex	2	0	0	
+GO:0000837_Doa10p ubiquitin ligase complex	8	0	0	
+GO:1990533_Dom34-Hbs1 complex	2	0	0	
+GO:0044695_Dsc E3 ubiquitin ligase complex	4	0	0	
+GO:0070939_Dsl1p complex	3	0	0	
+GO:0034448_EGO complex	5	1	0,20	
+GO:0000408_EKC/KEOPS complex	5	1	0,20	
+GO:0072546_ER membrane protein complex	6	0	0	
+GO:0032865_ERMES complex	5	3	0,60	
+GO:0000813_ESCRT I complex	4	0	0	
+GO:0000814_ESCRT II complex	3	0	0	
+GO:0000815_ESCRT III complex	4	0	0	
+GO:0033565_ESCRT-0 complex	2	0	0	
+GO:0031391_Elg1 RFC-like complex	5	0	0	
+GO:0033588_Elongator holoenzyme complex	6	0	0	
+GO:0008290_F-actin capping protein complex	2	1	0,50	
+GO:0035101_FACT complex	2	0	0	
+GO:0071821_FANCM-MHF complex	2	0	0	
+GO:0097078_FAl1-SGD1 complex	2	0	0	
+GO:0000938_GARP complex	4	3	0,75	
+GO:0043529_GET complex	3	0	0	
+GO:0034657_GID complex	7	0	0	
+GO:0000811_GINS complex	4	0	0	
+GO:0042765_GPI-anchor transamidase complex	5	0	0	
+GO:0017119_Golgi transport complex	8	0	0	
+GO:1990131_Gtr1-Gtr2 GTPase complex	2	0	0	
+GO:0070823_HDA1 complex	3	0	0	
+GO:0044697_HICS complex	4	1	0,25	
+GO:0000417_HIR complex	4	0	0	
+GO:0030897_HOPS complex	6	1	0,17	
+GO:0048476_Holliday junction resolvase complex	2	0	0	
+GO:0000839_Hrd1p ubiquitin ligase ERAD-L complex	12	0	0	
+GO:0000838_Hrd1p ubiquitin ligase ERAD-M complex	2	0	0	
+GO:1990524_INA complex	2	0	0	
+GO:1990130_Iml1 complex	3	0	0	
+GO:0031011_Ino80 complex	15	6	0,40	
+GO:0016587_Isw1 complex	4	0	0	
+GO:0036436_Isw1a complex	2	0	0	
+GO:0036437_Isw1b complex	3	0	0	
+GO:1990615_Kelch-containing formin regulatory complex	3	1	0,33	
+GO:0043564_Ku70:Ku80 complex	2	1	0,50	
+GO:1990221_L-cysteine desulfurase complex	2	0	0	
+GO:1990531_Lem3p-Dnf1p complex	2	0	0	
+GO:0030907_MBF transcription complex	4	2	0,50	
+GO:0042555_MCM complex	6	1	0,17	
+GO:0097373_MCM core complex	3	1	0,33	
+GO:0061617_MICOS complex	6	0	0	
+GO:0036396_MIS complex	3	0	0	
+GO:0035658_Mon1-Ccz1 complex	2	0	0	
+GO:0034457_Mpp10 complex	3	0	0	
+GO:0030870_Mre11 complex	3	1	0,33	
+GO:0032389_MutLalpha complex	2	0	0	
+GO:0097587_MutLgamma complex	2	0	0	
+GO:0032301_MutSalpha complex	3	0	0	
+GO:0032302_MutSbeta complex	2	0	0	
+GO:0071563_Myo2p-Vac17p-Vac8p transport complex	3	0	0	
+GO:0031415_NatA complex	3	0	0	
+GO:0031416_NatB complex	2	1	0,50	
+GO:0031417_NatC complex	3	0	0	
+GO:0031262_Ndc80 complex	5	0	0	
+GO:0071595_Nem1-Spo7 phosphatase complex	2	0	0	
+GO:0030690_Noc1p-Noc2p complex	2	2	1,00	
+GO:0030691_Noc2p-Noc3p complex	2	1	0,50	
+GO:0030692_Noc4p-Nop14p complex	2	0	0	
+GO:0035649_Nrd1 complex	3	0	0	
+GO:0033100_NuA3 histone acetyltransferase complex	6	1	0,17	
+GO:1990467_NuA3a histone acetyltransferase complex	5	1	0,20	
+GO:1990468_NuA3b histone acetyltransferase complex	5	1	0,20	
+GO:0035267_NuA4 histone acetyltransferase complex	16	2	0,13	
+GO:0031251_PAN complex	2	0	0	
+GO:0070772_PAS complex	5	3	0,60	
+GO:0043626_PCNA complex	1	0	0	
+GO:0070545_PeBoW complex	3	0	0	
+GO:1990415_Pex17p-Pex14p docking complex	21	0	0	
+GO:0032777_Piccolo NuA4 histone acetyltransferase complex	6	0	0	
+GO:0089716_Pip2-Oaf1 complex	2	0	0	
+GO:0000974_Prp19 complex	10	0	0	
+GO:0034388_Pwp2p-containing subcomplex of 90S preribosome	6	0	0	
+GO:0097255_R2TP complex	4	2	0,50	
+GO:0043291_RAVE complex	3	0	0	
+GO:0030869_RENT complex	4	1	0,25	
+GO:0070274_RES complex	3	0	0	
+GO:0034066_RIC1-RGP1 guanyl-nucleotide exchange factor complex	2	0	0	
+GO:0070860_RNA polymerase I core factor complex	4	0	0	
+GO:0000120_RNA polymerase I transcription factor complex	8	1	0,13	
+GO:0000500_RNA polymerase I upstream activating factor complex	5	1	0,20	
+GO:1990112_RQC complex	6	0	0	
+GO:0016586_RSC complex	17	5	0,29	
+GO:0005968_Rab-protein geranylgeranyltransferase complex	3	0	0	
+GO:0031389_Rad17 RFC-like complex	5	0	0	
+GO:0097505_Rad6-Rad18 complex	2	0	0	
+GO:0031422_RecQ helicase-Topo III complex	3	0	0	
+GO:0033062_Rhp55-Rhp57 complex	2	0	0	
+GO:0097344_Rix1 complex	3	0	0	
+GO:0033698_Rpd3L complex	12	1	0,08	
+GO:0070210_Rpd3L-Expanded complex	19	1	0,05	
+GO:0032221_Rpd3S complex	5	1	0,20	
+GO:1990528_Rvs161p-Rvs167p complex	2	1	0,50	
+GO:0000124_SAGA complex	20	2	0,10	
+GO:0033255_SAS acetyltransferase complex	3	0	0	
+GO:0033309_SBF transcription complex	4	3	0,75	
+GO:0019005_SCF ubiquitin ligase complex	19	2	0,11	
+GO:0046695_SLIK (SAGA-like) complex	17	2	0,12	
+GO:0032116_SMC loading complex	2	0	0	
+GO:0031201_SNARE complex	25	2	0,08	
+GO:0035339_SPOTS complex	6	0	0	
+GO:0031510_SUMO activating enzyme complex	2	0	0	
+GO:0033768_SUMO-targeted ubiquitin ligase complex	2	1	0,50	
+GO:0016514_SWI/SNF complex	12	3	0,25	
+GO:0005784_Sec61 translocon complex	3	0	0	
+GO:0031207_Sec62/Sec63 complex	4	1	0,25	
+GO:0035859_Seh1-associated complex	8	0	0	
+GO:0048188_Set1C/COMPASS complex	8	0	0	
+GO:0034967_Set3 complex	7	1	0,14	
+GO:0097196_Shu complex	4	0	0	
+GO:0070822_Sin3-type complex	16	1	0,06	
+GO:0055087_Ski complex	4	0	0	
+GO:0033557_Slx1-Slx4 complex	2	0	0	
+GO:0030915_Smc5-Smc6 complex	8	0	0	
+GO:0070211_Snt2C complex	3	0	0	
+GO:0071261_Ssh1 translocon complex	3	0	0	
+GO:1990526_Ste12p-Dig1p-Dig2p complex	3	0	0	
+GO:0070188_Stn1-Ten1 complex	3	0	0	
+GO:0000812_Swr1 complex	14	3	0,21	
+GO:0070985_TFIIK complex	3	0	0	
+GO:0000445_THO complex part of transcription export complex	4	2	0,50	
+GO:0031931_TORC1 complex	5	1	0,20	
+GO:0031932_TORC2 complex	8	0	0	
+GO:0031499_TRAMP complex	7	1	0,14	
+GO:0030008_TRAPP complex	11	0	0	
+GO:1990070_TRAPPI protein complex	6	0	0	
+GO:1990071_TRAPPII protein complex	10	0	0	
+GO:1990072_TRAPPIII protein complex	7	0	0	
+GO:0072380_TRC complex	6	1	0,17	
+GO:1990527_Tec1p-Ste12p-Dig1p complex	3	0	0	
+GO:0005685_U1 snRNP	19	0	0	
+GO:0005686_U2 snRNP	13	1	0,08	
+GO:0071006_U2-type catalytic step 1 spliceosome	13	0	0	
+GO:0071007_U2-type catalytic step 2 spliceosome	8	0	0	
+GO:0071008_U2-type post-mRNA release spliceosomal complex	5	0	0	
+GO:0071021_U2-type post-spliceosomal complex	3	1	0,33	
+GO:0071004_U2-type prespliceosome	28	0	0	
+GO:0005684_U2-type spliceosomal complex	55	1	0,02	
+GO:0046540_U4/U6 x U5 tri-snRNP complex	33	2	0,06	
+GO:0005682_U5 snRNP	17	1	0,06	
+GO:0005688_U6 snRNP	9	1	0,11	
+GO:0043541_UDP-N-acetylglucosamine transferase complex	3	1	0,33	
+GO:0034456_UTP-C complex	6	0	0	
+GO:0034098_VCP-NPL4-UFD1 AAA ATPase complex	3	0	0	
+GO:0034424_Vps55/Vps68 complex	2	0	0	
+GO:0005948_acetolactate synthase complex	2	0	0	
+GO:0005884_actin filament	8	2	0,25	
+GO:0061576_acyl-CoA ceramide synthase complex	3	0	0	
+GO:0005658_alpha DNA polymerase:primase complex	7	0	0	
+GO:0005946_alpha,alpha-trehalose-phosphate synthase complex (UDP-forming)	4	1	0,25	
+GO:0000136_alpha-1,6-mannosyltransferase complex	6	4	0,67	
+GO:0005680_anaphase-promoting complex	16	2	0,13	
+GO:0005950_anthranilate synthase complex	2	0	0	
+GO:0000235_astral microtubule	9	1	0,11	
+GO:0031428_box C/D snoRNP complex	53	2	0,04	
+GO:0031429_box H/ACA snoRNP complex	34	0	0	
+GO:0005952_cAMP-dependent protein kinase complex	3	0	0	
+GO:0005955_calcineurin complex	3	0	0	
+GO:0005951_carbamoyl-phosphate synthase complex	2	0	0	
+GO:0032806_carboxy-terminal domain protein kinase complex	14	2	0,14	
+GO:0005823_central plaque of spindle pole body	6	0	0	
+GO:0005832_chaperonin-containing T-complex	11	0	0	
+GO:0030896_checkpoint clamp complex	3	1	0,33	
+GO:0005677_chromatin silencing complex	7	1	0,14	
+GO:0000785_chromatin	158	22	0,14	
+GO:0032133_chromosome passenger complex	4	0	0	
+GO:0000775_chromosome, centromeric region	83	8	0,10	
+GO:0030125_clathrin vesicle coat	14	1	0,07	
+GO:0000243_commitment complex	12	0	0	
+GO:0000778_condensed nuclear chromosome kinetochore	50	6	0,12	
+GO:0000942_condensed nuclear chromosome outer kinetochore	12	0	0	
+GO:0000780_condensed nuclear chromosome, centromeric region	56	7	0,13	
+GO:0000439_core TFIIH complex	7	0	0	
+GO:0070847_core mediator complex	20	3	0,15	
+GO:0000307_cyclin-dependent protein kinase holoenzyme complex	17	2	0,12	
+GO:0005868_cytoplasmic dynein complex	4	0	0	
+GO:0000177_cytoplasmic exosome (RNase complex)	13	2	0,15	
+GO:0000932_cytoplasmic mRNA processing body	43	8	0,19	
+GO:0005881_cytoplasmic microtubule	23	3	0,13	
+GO:0010494_cytoplasmic stress granule	40	4	0,10	
+GO:0022625_cytosolic large ribosomal subunit	94	37	0,39	
+GO:0022626_cytosolic ribosome	175	73	0,42	
+GO:0022627_cytosolic small ribosomal subunit	65	35	0,54	
+GO:0043625_delta DNA polymerase complex	3	0	0	
+GO:0097582_dolichyl-phosphate-mannose-protein mannosyltransferase Pmt1p-Pmt2p dimer complex	2	0	0	
+GO:0097583_dolichyl-phosphate-mannose-protein mannosyltransferase Pmt1p-Pmt3p dimer complex	2	0	0	
+GO:0097586_dolichyl-phosphate-mannose-protein mannosyltransferase Pmt4p homodimer complex	1	0	0	
+GO:0097584_dolichyl-phosphate-mannose-protein mannosyltransferase Pmt5p-Pmt2p dimer complex	2	0	0	
+GO:0097585_dolichyl-phosphate-mannose-protein mannosyltransferase Pmt5p-Pmt3p dimer complex	2	0	0	
+GO:0031502_dolichyl-phosphate-mannose-protein mannosyltransferase complex	5	0	0	
+GO:0005869_dynactin complex	5	0	0	
+GO:0035657_eRF1 methyltransferase complex	2	1	0,50	
+GO:0032126_eisosome	9	0	0	
+GO:0070449_elongin complex	2	0	0	
+GO:0031211_endoplasmic reticulum palmitoyltransferase complex	8	0	0	
+GO:0008622_epsilon DNA polymerase complex	5	1	0,20	
+GO:0016282_eukaryotic 43S preinitiation complex	8	0	0	
+GO:0033290_eukaryotic 48S preinitiation complex	10	1	0,10	
+GO:0005853_eukaryotic translation elongation factor 1 complex	4	0	0	
+GO:0005850_eukaryotic translation initiation factor 2 complex	3	0	0	
+GO:0005851_eukaryotic translation initiation factor 2B complex	5	0	0	
+GO:0005852_eukaryotic translation initiation factor 3 complex	7	0	0	
+GO:0016281_eukaryotic translation initiation factor 4F complex	5	0	0	
+GO:0000145_exocyst	8	0	0	
+GO:0034044_exomer complex	5	0	0	
+GO:0000178_exosome (RNase complex)	18	2	0,11	
+GO:0005835_fatty acid synthase complex	2	0	0	
+GO:0031941_filamentous actin	2	0	0	
+GO:0000928_gamma-tubulin small complex, spindle pole body	3	2	0,67	
+GO:0017177_glucosidase II complex	2	0	0	
+GO:1903600_glutaminase complex	2	0	0	
+GO:0030956_glutamyl-tRNA(Gln) amidotransferase complex	3	1	0,33	
+GO:0061672_glutathione hydrolase complex	2	0	0	
+GO:0005960_glycine cleavage complex	4	0	0	
+GO:0000506_glycosylphosphatidylinositol-N-acetylglucosaminyltransferase (GPI-GnT) complex	6	0	0	
+GO:1990529_glycosylphosphatidylinositol-mannosyltransferase I complex	2	0	0	
+GO:0032045_guanyl-nucleotide exchange factor complex	7	0	0	
+GO:0005825_half bridge of spindle pole body	4	0	0	
+GO:0005834_heterotrimeric G-protein complex	3	0	0	
+GO:0033573_high-affinity iron permease complex	2	0	0	
+GO:0000123_histone acetyltransferase complex	46	5	0,11	
+GO:0000118_histone deacetylase complex	33	2	0,06	
+GO:0005675_holo TFIIH complex	11	0	0	
+GO:0031942_i-AAA complex	3	0	0	
+GO:0005822_inner plaque of spindle pole body	4	2	0,50	
+GO:0070916_inositol phosphoceramide synthase complex	2	0	0	
+GO:0005882_intermediate filament	1	0	0	
+GO:0005821_intermediate layer of spindle pole body	1	0	0	
+GO:0005871_kinesin complex	5	1	0,20	
+GO:0005828_kinetochore microtubule	6	1	0,17	
+GO:0000776_kinetochore	65	8	0,12	
+GO:0015934_large ribosomal subunit	141	55	0,39	
+GO:0034099_luminal surveillance complex	3	0	0	
+GO:0005745_m-AAA complex	2	0	0	
+GO:0005845_mRNA cap binding complex	3	1	0,33	
+GO:0031533_mRNA cap methyltransferase complex	2	0	0	
+GO:0005847_mRNA cleavage and polyadenylation specificity factor complex	15	1	0,07	
+GO:0005849_mRNA cleavage factor complex	20	1	0,05	
+GO:0031501_mannosyltransferase complex	15	4	0,27	
+GO:0031934_mating-type region heterochromatin	2	1	0,50	
+GO:0016592_mediator complex	9	2	0,22	
+GO:0072687_meiotic spindle	4	1	0,25	
+GO:0017102_methionyl glutamyl tRNA synthetase complex	3	0	0	
+GO:0035371_microtubule plus-end	2	0	0	
+GO:0005874_microtubule	36	4	0,11	
+GO:0034245_mitochondrial DNA-directed RNA polymerase complex	2	0	0	
+GO:0045025_mitochondrial degradosome	2	1	0,50	
+GO:0042720_mitochondrial inner membrane peptidase complex	3	1	0,33	
+GO:0005744_mitochondrial inner membrane presequence translocase complex	12	0	0	
+GO:0042721_mitochondrial inner membrane protein insertion complex	6	1	0,17	
+GO:0042719_mitochondrial intermembrane space protein transporter complex	4	0	0	
+GO:0005962_mitochondrial isocitrate dehydrogenase complex (NAD+)	2	0	0	
+GO:0005762_mitochondrial large ribosomal subunit	46	18	0,39	
+GO:0005742_mitochondrial outer membrane translocase complex	7	0	0	
+GO:0009353_mitochondrial oxoglutarate dehydrogenase complex	4	1	0,25	
+GO:0017087_mitochondrial processing peptidase complex	2	0	0	
+GO:0000276_mitochondrial proton-transporting ATP synthase complex, coupling factor F(o)	12	3	0,25	
+GO:0005753_mitochondrial proton-transporting ATP synthase complex	17	4	0,24	
+GO:0005754_mitochondrial proton-transporting ATP synthase, catalytic core	2	1	0,50	
+GO:0005756_mitochondrial proton-transporting ATP synthase, central stalk	3	0	0	
+GO:0000274_mitochondrial proton-transporting ATP synthase, stator stalk	3	1	0,33	
+GO:0005967_mitochondrial pyruvate dehydrogenase complex	5	0	0	
+GO:0005749_mitochondrial respiratory chain complex II, succinate dehydrogenase complex (ubiquinone)	5	0	0	
+GO:0005750_mitochondrial respiratory chain complex III	10	1	0,10	
+GO:0005751_mitochondrial respiratory chain complex IV	12	1	0,08	
+GO:0097249_mitochondrial respiratory chain supercomplex	2	0	0	
+GO:0030678_mitochondrial ribonuclease P complex	2	0	0	
+GO:0005761_mitochondrial ribosome	86	25	0,29	
+GO:0005763_mitochondrial small ribosomal subunit	34	7	0,21	
+GO:0001401_mitochondrial sorting and assembly machinery complex	4	2	0,50	
+GO:0033597_mitotic checkpoint complex	4	1	0,25	
+GO:0072686_mitotic spindle	2	0	0	
+GO:0033551_monopolin complex	4	0	0	
+GO:0043614_multi-eIF complex	10	0	0	
+GO:0016460_myosin II complex	3	0	0	
+GO:0005854_nascent polypeptide-associated complex	3	0	0	
+GO:0017054_negative cofactor 2 complex	2	0	0	
+GO:0000818_nuclear MIS12/MIND complex	5	0	0	
+GO:0042272_nuclear RNA export factor complex	2	1	0,50	
+GO:0043224_nuclear SCF ubiquitin ligase complex	2	0	0	
+GO:0005846_nuclear cap binding complex	2	0	0	
+GO:0000790_nuclear chromatin	131	17	0,13	
+GO:0000798_nuclear cohesin complex	6	0	0	
+GO:0000799_nuclear condensin complex	6	0	0	
+GO:0000176_nuclear exosome (RNase complex)	15	1	0,07	
+GO:0005720_nuclear heterochromatin	8	4	0,50	
+GO:0005880_nuclear microtubule	7	0	0	
+GO:0034990_nuclear mitotic cohesin complex	5	0	0	
+GO:0000788_nuclear nucleosome	9	0	0	
+GO:0005664_nuclear origin of replication recognition complex	6	0	0	
+GO:0044613_nuclear pore central transport channel	12	0	0	
+GO:0044614_nuclear pore cytoplasmic filaments	7	0	0	
+GO:0044611_nuclear pore inner ring	4	0	0	
+GO:0044612_nuclear pore linkers	2	0	0	
+GO:0044615_nuclear pore nuclear basket	9	0	0	
+GO:0031080_nuclear pore outer ring	7	0	0	
+GO:0070762_nuclear pore transmembrane ring	3	0	0	
+GO:0005643_nuclear pore	54	4	0,07	
+GO:0005656_nuclear pre-replicative complex	17	1	0,06	
+GO:0000783_nuclear telomere cap complex	6	0	0	
+GO:0005724_nuclear telomeric heterochromatin	8	4	0,50	
+GO:0030874_nucleolar chromatin	4	0	0	
+GO:0005655_nucleolar ribonuclease P complex	10	0	0	
+GO:0000446_nucleoplasmic THO complex	4	2	0,50	
+GO:0000110_nucleotide-excision repair factor 1 complex	3	0	0	
+GO:0000111_nucleotide-excision repair factor 2 complex	3	0	0	
+GO:0000112_nucleotide-excision repair factor 3 complex	7	0	0	
+GO:0000113_nucleotide-excision repair factor 4 complex	4	0	0	
+GO:0008250_oligosaccharyltransferase complex	9	0	0	
+GO:0005824_outer plaque of spindle pole body	5	3	0,60	
+GO:1990429_peroxisomal importomer complex	20	0	0	
+GO:0009328_phenylalanine-tRNA ligase complex	2	0	0	
+GO:0034271_phosphatidylinositol 3-kinase complex, class III, type I	5	1	0,20	
+GO:0034272_phosphatidylinositol 3-kinase complex, class III, type II	4	1	0,25	
+GO:0071513_phosphopantothenoylcysteine decarboxylase complex	3	0	0	
+GO:0000015_phosphopyruvate hydratase complex	2	0	0	
+GO:0005827_polar microtubule	1	0	0	
+GO:0000133_polarisome	6	0	0	
+GO:0042788_polysomal ribosome	4	1	0,25	
+GO:0005844_polysome	33	7	0,21	
+GO:0071014_post-mRNA release spliceosomal complex	8	0	0	
+GO:0071020_post-spliceosomal complex	4	1	0,25	
+GO:0016272_prefoldin complex	6	3	0,50	
+GO:0030687_preribosome, large subunit precursor	78	20	0,26	
+GO:0030688_preribosome, small subunit precursor	11	1	0,09	
+GO:0030684_preribosome	175	38	0,22	
+GO:0001405_presequence translocase-associated import motor	7	0	0	
+GO:0000502_proteasome complex	47	6	0,13	
+GO:0019773_proteasome core complex, alpha-subunit complex	7	0	0	
+GO:0019774_proteasome core complex, beta-subunit complex	7	0	0	
+GO:0005839_proteasome core complex	15	0	0	
+GO:0008540_proteasome regulatory particle, base subcomplex	11	3	0,27	
+GO:0008541_proteasome regulatory particle, lid subcomplex	10	3	0,30	
+GO:0005838_proteasome regulatory particle	23	6	0,26	
+GO:0034515_proteasome storage granule	26	2	0,08	
+GO:0005965_protein farnesyltransferase complex	2	0	0	
+GO:0005956_protein kinase CK2 complex	4	0	0	
+GO:0030289_protein phosphatase 4 complex	3	1	0,33	
+GO:0000164_protein phosphatase type 1 complex	8	0	0	
+GO:0000159_protein phosphatase type 2A complex	3	1	0,33	
+GO:0045261_proton-transporting ATP synthase complex, catalytic core F(1)	5	1	0,20	
+GO:0033553_rDNA heterochromatin	11	2	0,18	
+GO:0031298_replication fork protection complex	25	3	0,12	
+GO:0030906_retromer complex, inner shell	4	0	0	
+GO:0030905_retromer complex, outer shell	2	0	0	
+GO:0030904_retromer complex	6	0	0	
+GO:0032299_ribonuclease H2 complex	3	0	0	
+GO:0000172_ribonuclease MRP complex	11	0	0	
+GO:0030677_ribonuclease P complex	12	0	0	
+GO:0030529_ribonucleoprotein complex	766	137	0,18	
+GO:0005971_ribonucleoside-diphosphate reductase complex	4	2	0,50	
+GO:0002189_ribose phosphate diphosphokinase complex	5	1	0,20	
+GO:0005840_ribosome	352	102	0,29	
+GO:0031105_septin complex	7	1	0,14	
+GO:0017059_serine C-palmitoyltransferase complex	6	0	0	
+GO:0005787_signal peptidase complex	4	0	0	
+GO:0005785_signal recognition particle receptor complex	2	0	0	
+GO:0005786_signal recognition particle, endoplasmic reticulum targeting	7	0	0	
+GO:0030532_small nuclear ribonucleoprotein complex	64	3	0,05	
+GO:0005732_small nucleolar ribonucleoprotein complex	105	4	0,04	
+GO:0015935_small ribosomal subunit	100	42	0,42	
+GO:0032040_small-subunit processome	53	9	0,17	
+GO:0005876_spindle microtubule	21	2	0,10	
+GO:0051233_spindle midzone	7	0	0	
+GO:0005816_spindle pole body	71	12	0,17	
+GO:0000922_spindle pole	75	12	0,16	
+GO:0005819_spindle	91	14	0,15	
+GO:0005681_spliceosomal complex	62	2	0,03	
+GO:0009337_sulfite reductase complex (NADPH)	2	0	0	
+GO:0034455_t-UTP complex	7	0	0	
+GO:0031515_tRNA (m1A) methyltransferase complex	2	0	0	
+GO:0043528_tRNA (m2G10) methyltransferase complex	2	0	0	
+GO:0043527_tRNA methyltransferase complex	6	0	0	
+GO:0000214_tRNA-intron endonuclease complex	4	0	0	
+GO:0000333_telomerase catalytic core complex	2	1	0,50	
+GO:0005697_telomerase holoenzyme complex	4	2	0,50	
+GO:0070187_telosome	3	0	0	
+GO:0008023_transcription elongation factor complex	20	8	0,40	
+GO:0070390_transcription export complex 2	4	1	0,25	
+GO:0000346_transcription export complex	7	2	0,29	
+GO:0005672_transcription factor TFIIA complex	2	0	0	
+GO:0005669_transcription factor TFIID complex	15	1	0,07	
+GO:0005673_transcription factor TFIIE complex	2	0	0	
+GO:0005674_transcription factor TFIIF complex	3	1	0,33	
+GO:0000126_transcription factor TFIIIB complex	3	0	0	
+GO:0000127_transcription factor TFIIIC complex	6	0	0	
+GO:0005667_transcription factor complex	79	10	0,13	
+GO:0097550_transcriptional preinitiation complex	4	0	0	
+GO:0017053_transcriptional repressor complex	4	1	0,25	
+GO:0035327_transcriptionally active chromatin	8	3	0,38	
+GO:0018444_translation release factor complex	2	0	0	
+GO:0070692_trimeric positive transcription elongation factor complex b	3	2	0,67	
+GO:0045298_tubulin complex	3	0	0	
+GO:0031371_ubiquitin conjugating enzyme complex	2	0	0	
+GO:0000151_ubiquitin ligase complex	68	9	0,13	
+GO:0000220_vacuolar proton-transporting V-type ATPase, V0 domain	7	0	0	
+GO:0000221_vacuolar proton-transporting V-type ATPase, V1 domain	8	0	0	
+GO:0033254_vacuolar transporter chaperone complex	4	0	0	
+GO:0030120_vesicle coat	32	2	0,06	
+GO:0016035_zeta DNA polymerase complex	2	0	0	

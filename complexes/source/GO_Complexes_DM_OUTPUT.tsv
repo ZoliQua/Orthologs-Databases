@@ -1,0 +1,2312 @@
+FBgn0020238	14-3-3epsilon	GO:0005875	microtubule associated complex
+FBgn0004907	14-3-3zeta	GO:0005875	microtubule associated complex
+FBgn0250848	26-29-p	GO:0005875	microtubule associated complex
+FBgn0035244	ABCB7	GO:0043190	ATP-binding cassette (ABC) transporter complex
+FBgn0262739	AGO1	GO:0005850	eukaryotic translation initiation factor 2 complex
+FBgn0023169	AMPKalpha	GO:0031588	AMP-activated protein kinase complex
+FBgn0010380	AP-1-2beta	GO:0030119	AP-type membrane coat adaptor complex
+FBgn0016120	ATPsynD	GO:0005875	microtubule associated complex
+FBgn0002069	Aats-asp	GO:0005875	microtubule associated complex
+FBgn0027090	Aats-gln	GO:0005875	microtubule associated complex
+FBgn0005674	Aats-glupro	GO:0017101	aminoacyl-tRNA synthetase multienzyme complex
+FBgn0027084	Aats-lys	GO:0005875	microtubule associated complex
+FBgn0020510	Abi	GO:0031209	SCAR complex
+FBgn0036372	Abp1	GO:0005884	actin filament
+FBgn0000043	Act42A	GO:0005884	actin filament
+FBgn0000043	Act42A	GO:0005884	actin filament
+FBgn0000043	Act42A	GO:0005875	microtubule associated complex
+FBgn0000044	Act57B	GO:0005884	actin filament
+FBgn0000044	Act57B	GO:0005884	actin filament
+FBgn0000044	Act57B	GO:0005875	microtubule associated complex
+FBgn0000042	Act5C	GO:0005884	actin filament
+FBgn0000042	Act5C	GO:0005884	actin filament
+FBgn0000042	Act5C	GO:0005875	microtubule associated complex
+FBgn0000045	Act79B	GO:0005884	actin filament
+FBgn0000045	Act79B	GO:0005884	actin filament
+FBgn0000046	Act87E	GO:0005884	actin filament
+FBgn0000046	Act87E	GO:0005884	actin filament
+FBgn0000047	Act88F	GO:0005884	actin filament
+FBgn0027619	Adam	GO:0005852	eukaryotic translation initiation factor 3 complex
+FBgn0027619	Adam	GO:0005852	eukaryotic translation initiation factor 3 complex
+FBgn0000055	Adh	GO:0005875	microtubule associated complex
+FBgn0029512	Aos1	GO:0031510	SUMO activating enzyme complex
+FBgn0015589	Apc	GO:0005875	microtubule associated complex
+FBgn0026598	Apc2	GO:0005875	microtubule associated complex
+FBgn0026598	Apc2	GO:0005884	actin filament
+FBgn0026598	Apc2	GO:0030877	beta-catenin destruction complex
+FBgn0026598	Apc2	GO:0030877	beta-catenin destruction complex
+FBgn0032136	Apoltp	GO:0005875	microtubule associated complex
+FBgn0038742	Arc42	GO:0016592	mediator complex
+FBgn0011745	Arp1	GO:0005884	actin filament
+FBgn0011745	Arp1	GO:0005875	microtubule associated complex
+FBgn0031050	Arp10	GO:0005884	actin filament
+FBgn0031050	Arp10	GO:0005884	actin filament
+FBgn0011742	Arp2	GO:0005884	actin filament
+FBgn0011742	Arp2	GO:0005885	Arp2/3 protein complex
+FBgn0011742	Arp2	GO:0005885	Arp2/3 protein complex
+FBgn0011742	Arp2	GO:0005885	Arp2/3 protein complex
+FBgn0011742	Arp2	GO:0005885	Arp2/3 protein complex
+FBgn0262716	Arp3	GO:0005884	actin filament
+FBgn0262716	Arp3	GO:0005885	Arp2/3 protein complex
+FBgn0262716	Arp3	GO:0005885	Arp2/3 protein complex
+FBgn0262716	Arp3	GO:0005885	Arp2/3 protein complex
+FBgn0262716	Arp3	GO:0005885	Arp2/3 protein complex
+FBgn0262716	Arp3	GO:0005885	Arp2/3 protein complex
+FBgn0011743	Arp53D	GO:0005884	actin filament
+FBgn0001961	Arpc1	GO:0005885	Arp2/3 protein complex
+FBgn0001961	Arpc1	GO:0005885	Arp2/3 protein complex
+FBgn0001961	Arpc1	GO:0005885	Arp2/3 protein complex
+FBgn0032859	Arpc2	GO:0005885	Arp2/3 protein complex
+FBgn0032859	Arpc2	GO:0005885	Arp2/3 protein complex
+FBgn0032859	Arpc2	GO:0005885	Arp2/3 protein complex
+FBgn0038369	Arpc3A	GO:0005885	Arp2/3 protein complex
+FBgn0065032	Arpc3B	GO:0005885	Arp2/3 protein complex
+FBgn0065032	Arpc3B	GO:0005885	Arp2/3 protein complex
+FBgn0031781	Arpc4	GO:0005885	Arp2/3 protein complex
+FBgn0031437	Arpc5	GO:0005885	Arp2/3 protein complex
+FBgn0037770	Art4	GO:0035097	histone methyltransferase complex
+FBgn0020762	Atet	GO:0043190	ATP-binding cassette (ABC) transporter complex
+FBgn0260945	Atg1	GO:0034273	ATG1/UKL1 signaling complex
+FBgn0260945	Atg1	GO:0034273	ATG1/UKL1 signaling complex
+FBgn0260945	Atg1	GO:0034273	ATG1/UKL1 signaling complex
+FBgn0030960	Atg101	GO:0034273	ATG1/UKL1 signaling complex
+FBgn0030960	Atg101	GO:0034273	ATG1/UKL1 signaling complex
+FBgn0036255	Atg12	GO:0034274	Atg12-Atg5-Atg16 complex
+FBgn0261108	Atg13	GO:0034273	ATG1/UKL1 signaling complex
+FBgn0261108	Atg13	GO:0034273	ATG1/UKL1 signaling complex
+FBgn0261108	Atg13	GO:0034273	ATG1/UKL1 signaling complex
+FBgn0039705	Atg16	GO:0034274	Atg12-Atg5-Atg16 complex
+FBgn0037363	Atg17	GO:0034273	ATG1/UKL1 signaling complex
+FBgn0037363	Atg17	GO:0034273	ATG1/UKL1 signaling complex
+FBgn0029943	Atg5	GO:0034274	Atg12-Atg5-Atg16 complex
+FBgn0002921	Atpalpha	GO:0005890	sodium:potassium-exchanging ATPase complex
+FBgn0002921	Atpalpha	GO:0005890	sodium:potassium-exchanging ATPase complex
+FBgn0002921	Atpalpha	GO:0005890	sodium:potassium-exchanging ATPase complex
+FBgn0038530	AttD	GO:0031201	SNARE complex
+FBgn0035741	BBS1	GO:0034464	BBSome
+FBgn0033578	BBS4	GO:0034464	BBSome
+FBgn0031255	BBS8	GO:0034464	BBSome
+FBgn0039558	BCAS2	GO:0000974	Prp19 complex
+FBgn0260857	Bet1	GO:0031201	SNARE complex
+FBgn0260859	Bet3	GO:0030008	TRAPP complex
+FBgn0260859	Bet3	GO:0030008	TRAPP complex
+FBgn0260860	Bet5	GO:0030008	TRAPP complex
+FBgn0260860	Bet5	GO:0030008	TRAPP complex
+FBgn0038499	Brf	GO:0000126	transcription factor TFIIIB complex
+FBgn0038499	Brf	GO:0005667	transcription factor complex
+FBgn0000227	Bsg25A	GO:0005677	chromatin silencing complex
+FBgn0025457	Bub3	GO:0000776	kinetochore
+FBgn0025457	Bub3	GO:0000776	kinetochore
+FBgn0025457	Bub3	GO:0005875	microtubule associated complex
+FBgn0263855	BubR1	GO:0000776	kinetochore
+FBgn0263855	BubR1	GO:0000940	condensed chromosome outer kinetochore
+FBgn0263855	BubR1	GO:0000776	kinetochore
+FBgn0263855	BubR1	GO:0000776	kinetochore
+FBgn0263855	BubR1	GO:0000776	kinetochore
+FBgn0038901	Burs	GO:0031395	bursicon neuropeptide hormone complex
+FBgn0038901	Burs	GO:0031395	bursicon neuropeptide hormone complex
+FBgn0004856	Bx42	GO:0000974	Prp19 complex
+FBgn0013759	CASK	GO:0005954	calcium- and calmodulin-dependent protein kinase complex
+FBgn0035720	CG10077	GO:0005875	microtubule associated complex
+FBgn0032798	CG10132	GO:0005875	microtubule associated complex
+FBgn0035704	CG10144	GO:0033263	CORVET complex
+FBgn0039104	CG10252	GO:0016272	prefoldin complex
+FBgn0034654	CG10306	GO:0005852	eukaryotic translation initiation factor 3 complex
+FBgn0031877	CG10399	GO:0005875	microtubule associated complex
+FBgn0034612	CG10505	GO:0043190	ATP-binding cassette (ABC) transporter complex
+FBgn0035603	CG10635	GO:0016272	prefoldin complex
+FBgn0035603	CG10635	GO:0016272	prefoldin complex
+FBgn0028858	CG10839	GO:0005875	microtubule associated complex
+FBgn0032520	CG10859	GO:0005875	microtubule associated complex
+FBgn0029969	CG10932	GO:0005875	microtubule associated complex
+FBgn0039244	CG11069	GO:0043190	ATP-binding cassette (ABC) transporter complex
+FBgn0028467	CG11070	GO:0000151	ubiquitin ligase complex
+FBgn0030266	CG11122	GO:0005875	microtubule associated complex
+FBgn0031734	CG11147	GO:0043190	ATP-binding cassette (ABC) transporter complex
+FBgn0030035	CG11190	GO:0042765	GPI-anchor transamidase complex
+FBgn0037280	CG1126	GO:0034464	BBSome
+FBgn0039849	CG11334	GO:0005851	eukaryotic translation initiation factor 2B complex
+FBgn0035397	CG11486	GO:0031251	PAN complex
+FBgn0029856	CG11700	GO:0005875	microtubule associated complex
+FBgn0038690	CG11703	GO:0005890	sodium:potassium-exchanging ATPase complex
+FBgn0038690	CG11703	GO:0005890	sodium:potassium-exchanging ATPase complex
+FBgn0038683	CG11779	GO:0005744	mitochondrial inner membrane presequence translocase complex
+FBgn0038683	CG11779	GO:0005744	mitochondrial inner membrane presequence translocase complex
+FBgn0039259	CG11781	GO:0072546	ER membrane protein complex
+FBgn0039616	CG11828	GO:0016222	procollagen-proline 4-dioxygenase complex
+FBgn0039635	CG11876	GO:0045254	pyruvate dehydrogenase complex
+FBgn0039635	CG11876	GO:0045254	pyruvate dehydrogenase complex
+FBgn0039635	CG11876	GO:0005875	microtubule associated complex
+FBgn0031253	CG11885	GO:0000502	proteasome complex
+FBgn0036678	CG11905	GO:0005875	microtubule associated complex
+FBgn0037293	CG12007	GO:0005968	Rab-protein geranylgeranyltransferase complex
+FBgn0037293	CG12007	GO:0005968	Rab-protein geranylgeranyltransferase complex
+FBgn0027903	CG12018	GO:0005875	microtubule associated complex
+FBgn0035227	CG12090	GO:0035859	Seh1-associated complex
+FBgn0035811	CG12262	GO:0005875	microtubule associated complex
+FBgn0032393	CG12264	GO:0005875	microtubule associated complex
+FBgn0036571	CG12272	GO:0071203	WASH complex
+FBgn0032620	CG12288	GO:0005875	microtubule associated complex
+FBgn0036515	CG12304	GO:0017101	aminoacyl-tRNA synthetase multienzyme complex
+FBgn0038577	CG12321	GO:0000502	proteasome complex
+FBgn0031703	CG12512	GO:0005875	microtubule associated complex
+FBgn0032054	CG13090	GO:0019008	molybdopterin synthase complex
+FBgn0032051	CG13097	GO:0034457	Mpp10 complex
+FBgn0033781	CG13319	GO:0000502	proteasome complex
+FBgn0035256	CG13930	GO:0005875	microtubule associated complex
+FBgn0035256	CG13930	GO:0005875	microtubule associated complex
+FBgn0030739	CG13957	GO:0071203	WASH complex
+FBgn0031776	CG13993	GO:0016272	prefoldin complex
+FBgn0029964	CG1409	GO:0005744	mitochondrial inner membrane presequence translocase complex
+FBgn0036889	CG14100	GO:0005875	microtubule associated complex
+FBgn0036932	CG14184	GO:0071986	Ragulator complex
+FBgn0029922	CG14431	GO:0016592	mediator complex
+FBgn0033243	CG14763	GO:0005875	microtubule associated complex
+FBgn0031169	CG1494	GO:0043190	ATP-binding cassette (ABC) transporter complex
+FBgn0035469	CG14977	GO:0071986	Ragulator complex
+FBgn0034401	CG15100	GO:0005875	microtubule associated complex
+FBgn0032692	CG15161	GO:0030992	intraciliary transport particle B
+FBgn0031377	CG15356	GO:0005875	microtubule associated complex
+FBgn0031440	CG15395	GO:0005874	microtubule
+FBgn0039782	CG15539	GO:0016222	procollagen-proline 4-dioxygenase complex
+FBgn0034622	CG15666	GO:0034464	BBSome
+FBgn0034651	CG15676	GO:0016272	prefoldin complex
+FBgn0029993	CG1571	GO:0005875	microtubule associated complex
+FBgn0029993	CG1571	GO:0005875	microtubule associated complex
+FBgn0033467	CG15863	GO:0016272	prefoldin complex
+FBgn0038814	CG15923	GO:0036038	TCTN-B9D complex
+FBgn0035009	CG16837	GO:0005875	microtubule associated complex
+FBgn0033883	CG16935	GO:0005875	microtubule associated complex
+FBgn0031816	CG16947	GO:0000151	ubiquitin ligase complex
+FBgn0030321	CG1703	GO:0043190	ATP-binding cassette (ABC) transporter complex
+FBgn0035581	CG17150	GO:0005875	microtubule associated complex
+FBgn0031170	CG1718	GO:0043190	ATP-binding cassette (ABC) transporter complex
+FBgn0031410	CG17237	GO:0016459	myosin complex
+FBgn0031164	CG1724	GO:0005744	mitochondrial inner membrane presequence translocase complex
+FBgn0031164	CG1724	GO:0005744	mitochondrial inner membrane presequence translocase complex
+FBgn0030305	CG1749	GO:0019008	molybdopterin synthase complex
+FBgn0261387	CG17528	GO:0005875	microtubule associated complex
+FBgn0038462	CG17556	GO:0005875	microtubule associated complex
+FBgn0038424	CG17565	GO:0005968	Rab-protein geranylgeranyltransferase complex
+FBgn0038424	CG17565	GO:0005965	protein farnesyltransferase complex
+FBgn0031196	CG17599	GO:0030992	intraciliary transport particle B
+FBgn0264494	CG17646	GO:0043190	ATP-binding cassette (ABC) transporter complex
+FBgn0039993	CG17691	GO:0017086	3-methyl-2-oxobutanoate dehydrogenase (lipoamide) complex
+FBgn0039993	CG17691	GO:0017086	3-methyl-2-oxobutanoate dehydrogenase (lipoamide) complex
+FBgn0033756	CG17760	GO:0005834	heterotrimeric G-protein complex
+FBgn0033756	CG17760	GO:0005834	heterotrimeric G-protein complex
+FBgn0031171	CG1801	GO:0043190	ATP-binding cassette (ABC) transporter complex
+FBgn0030360	CG1806	GO:0016010	dystrophin-associated glycoprotein complex
+FBgn0034403	CG18190	GO:0005875	microtubule associated complex
+FBgn0042182	CG18749	GO:0016222	procollagen-proline 4-dioxygenase complex
+FBgn0033401	CG1968	GO:0017119	Golgi transport complex
+FBgn0037383	CG2023	GO:0031201	SNARE complex
+FBgn0037378	CG2046	GO:0000502	proteasome complex
+FBgn0033190	CG2137	GO:0009331	glycerol-3-phosphate dehydrogenase complex
+FBgn0039890	CG2316	GO:0043190	ATP-binding cassette (ABC) transporter complex
+FBgn0034753	CG2852	GO:0005875	microtubule associated complex
+FBgn0037530	CG2943	GO:0072546	ER membrane protein complex
+FBgn0050054	CG30054	GO:0005834	heterotrimeric G-protein complex
+FBgn0050054	CG30054	GO:0005834	heterotrimeric G-protein complex
+FBgn0050185	CG30185	GO:0005875	microtubule associated complex
+FBgn0050379	CG30379	GO:0017146	N-methyl-D-aspartate selective glutamate receptor complex
+FBgn0050382	CG30382	GO:0019773	proteasome core complex, alpha-subunit complex
+FBgn0050441	CG30441	GO:0030992	intraciliary transport particle B
+FBgn0023527	CG3071	GO:0034455	t-UTP complex
+FBgn0051016	CG31016	GO:0016222	procollagen-proline 4-dioxygenase complex
+FBgn0051121	CG31121	GO:0043190	ATP-binding cassette (ABC) transporter complex
+FBgn0034957	CG3121	GO:0005875	microtubule associated complex
+FBgn0051229	CG31229	GO:0005744	mitochondrial inner membrane presequence translocase complex
+FBgn0051229	CG31229	GO:0042721	mitochondrial inner membrane protein insertion complex
+FBgn0051368	CG31368	GO:0000974	Prp19 complex
+FBgn0051638	CG31638	GO:0016459	myosin complex
+FBgn0025683	CG3164	GO:0043190	ATP-binding cassette (ABC) transporter complex
+FBgn0031449	CG31689	GO:0043190	ATP-binding cassette (ABC) transporter complex
+FBgn0028539	CG31731	GO:0043190	ATP-binding cassette (ABC) transporter complex
+FBgn0051792	CG31792	GO:0043190	ATP-binding cassette (ABC) transporter complex
+FBgn0051793	CG31793	GO:0043190	ATP-binding cassette (ABC) transporter complex
+FBgn0051812	CG31812	GO:0000214	tRNA-intron endonuclease complex
+FBgn0051874	CG31874	GO:0045239	tricarboxylic acid cycle enzyme complex
+FBgn0052006	CG32006	GO:0005667	transcription factor complex
+FBgn0052026	CG32026	GO:0005875	microtubule associated complex
+FBgn0052091	CG32091	GO:0043190	ATP-binding cassette (ABC) transporter complex
+FBgn0052113	CG32113	GO:0005875	microtubule associated complex
+FBgn0034825	CG3215	GO:0009331	glycerol-3-phosphate dehydrogenase complex
+FBgn0052199	CG32199	GO:0016222	procollagen-proline 4-dioxygenase complex
+FBgn0052201	CG32201	GO:0016222	procollagen-proline 4-dioxygenase complex
+FBgn0029882	CG3226	GO:0005875	microtubule associated complex
+FBgn0052350	CG32350	GO:0030897	HOPS complex
+FBgn0052350	CG32350	GO:0033263	CORVET complex
+FBgn0052350	CG32350	GO:0030897	HOPS complex
+FBgn0052392	CG32392	GO:0005875	microtubule associated complex
+FBgn0052396	CG32396	GO:0005874	microtubule
+FBgn0052396	CG32396	GO:0005874	microtubule
+FBgn0052396	CG32396	GO:0005874	microtubule
+FBgn0052396	CG32396	GO:0005874	microtubule
+FBgn0038221	CG3259	GO:0030990	intraciliary transport particle
+FBgn0052850	CG32850	GO:0000151	ubiquitin ligase complex
+FBgn0052971	CG32971	GO:0016592	mediator complex
+FBgn0053080	CG33080	GO:0017177	glucosidase II complex
+FBgn0053123	CG33123	GO:0005875	microtubule associated complex
+FBgn0053158	CG33158	GO:0005850	eukaryotic translation initiation factor 2 complex
+FBgn0053260	CG33260	GO:0000214	tRNA-intron endonuclease complex
+FBgn0053303	CG33303	GO:0008250	oligosaccharyltransferase complex
+FBgn0053310	CG33310	GO:0005890	sodium:potassium-exchanging ATPase complex
+FBgn0039510	CG3339	GO:0005875	microtubule associated complex
+FBgn0039510	CG3339	GO:0005875	microtubule associated complex
+FBgn0053774	CG33774	GO:0008250	oligosaccharyltransferase complex
+FBgn0037975	CG3397	GO:0008076	voltage-gated potassium channel complex
+FBgn0053970	CG33970	GO:0043190	ATP-binding cassette (ABC) transporter complex
+FBgn0054001	CG34001	GO:0005875	microtubule associated complex
+FBgn0083956	CG34120	GO:0043190	ATP-binding cassette (ABC) transporter complex
+FBgn0083956	CG34120	GO:0043190	ATP-binding cassette (ABC) transporter complex
+FBgn0031875	CG3430	GO:0042555	MCM complex
+FBgn0085374	CG34345	GO:0016222	procollagen-proline 4-dioxygenase complex
+FBgn0085446	CG34417	GO:0005875	microtubule associated complex
+FBgn0085464	CG34435	GO:0016459	myosin complex
+FBgn0028913	CG3473	GO:0000151	ubiquitin ligase complex
+FBgn0034791	CG3501	GO:0005875	microtubule associated complex
+FBgn0038461	CG3678	GO:0005875	microtubule associated complex
+FBgn0035987	CG3689	GO:0005849	mRNA cleavage factor complex
+FBgn0035987	CG3689	GO:0005849	mRNA cleavage factor complex
+FBgn0031657	CG3756	GO:0005875	microtubule associated complex
+FBgn0030421	CG3812	GO:0000502	proteasome complex
+FBgn0025692	CG3814	GO:0017146	N-methyl-D-aspartate selective glutamate receptor complex
+FBgn0034958	CG3907	GO:0000796	condensin complex
+FBgn0020312	CG4050	GO:0017122	protein N-acetylglucosaminyltransferase complex
+FBgn0085506	CG40635	GO:0005956	protein kinase CK2 complex
+FBgn0037017	CG4074	GO:0030906	retromer complex, inner shell
+FBgn0029890	CG4095	GO:0045239	tricarboxylic acid cycle enzyme complex
+FBgn0036793	CG4174	GO:0016222	procollagen-proline 4-dioxygenase complex
+FBgn0038300	CG4203	GO:0032116	SMC loading complex
+FBgn0259140	CG42255	GO:0005875	microtubule associated complex
+FBgn0259145	CG42260	GO:0017071	intracellular cyclic nucleotide activated cation channel complex
+FBgn0259195	CG42299	GO:0030915	Smc5-Smc6 complex
+FBgn0259196	CG42300	GO:0030915	Smc5-Smc6 complex
+FBgn0259927	CG42450	GO:0005834	heterotrimeric G-protein complex
+FBgn0260237	CG42511	GO:0034464	BBSome
+FBgn0260392	CG42518	GO:0016592	mediator complex
+FBgn0263048	CG43343	GO:0009331	glycerol-3-phosphate dehydrogenase complex
+FBgn0037024	CG4365	GO:0005875	microtubule associated complex
+FBgn0264751	CG44009	GO:0031201	SNARE complex
+FBgn0264751	CG44009	GO:0031201	SNARE complex
+FBgn0023545	CG4406	GO:0042765	GPI-anchor transamidase complex
+FBgn0031296	CG4415	GO:0005854	nascent polypeptide-associated complex
+FBgn0038358	CG4525	GO:0030992	intraciliary transport particle B
+FBgn0038745	CG4538	GO:0009368	endopeptidase Clp complex
+FBgn0038740	CG4562	GO:0043190	ATP-binding cassette (ABC) transporter complex
+FBgn0032339	CG4705	GO:0035859	Seh1-associated complex
+FBgn0037994	CG4810	GO:0005852	eukaryotic translation initiation factor 3 complex
+FBgn0037994	CG4810	GO:0005852	eukaryotic translation initiation factor 3 complex
+FBgn0037994	CG4810	GO:0005852	eukaryotic translation initiation factor 3 complex
+FBgn0031220	CG4822	GO:0043190	ATP-binding cassette (ABC) transporter complex
+FBgn0039358	CG5028	GO:0005875	microtubule associated complex
+FBgn0038324	CG5038	GO:0017122	protein N-acetylglucosaminyltransferase complex
+FBgn0032642	CG5110	GO:0071986	Ragulator complex
+FBgn0032470	CG5142	GO:0030992	intraciliary transport particle B
+FBgn0034350	CG5189	GO:0071986	Ragulator complex
+FBgn0037891	CG5214	GO:0005875	microtubule associated complex
+FBgn0038691	CG5250	GO:0005890	sodium:potassium-exchanging ATPase complex
+FBgn0032444	CG5525	GO:0005832	chaperonin-containing T-complex
+FBgn0032444	CG5525	GO:0005875	microtubule associated complex
+FBgn0039537	CG5590	GO:0005875	microtubule associated complex
+FBgn0036258	CG5642	GO:0005852	eukaryotic translation initiation factor 3 complex
+FBgn0039180	CG5715	GO:0017090	meprin A complex
+FBgn0032446	CG5780	GO:0030991	intraciliary transport particle A
+FBgn0032448	CG5781	GO:0005874	microtubule
+FBgn0032454	CG5787	GO:0005875	microtubule associated complex
+FBgn0039207	CG5789	GO:0043190	ATP-binding cassette (ABC) transporter complex
+FBgn0032167	CG5853	GO:0043190	ATP-binding cassette (ABC) transporter complex
+FBgn0036747	CG6052	GO:0043190	ATP-binding cassette (ABC) transporter complex
+FBgn0036195	CG6053	GO:0005875	microtubule associated complex
+FBgn0036195	CG6053	GO:0005875	microtubule associated complex
+FBgn0036162	CG6140	GO:0045239	tricarboxylic acid cycle enzyme complex
+FBgn0038922	CG6439	GO:0005875	microtubule associated complex
+FBgn0032361	CG6488	GO:0017119	Golgi transport complex
+FBgn0030943	CG6540	GO:0044613	nuclear pore central transport channel
+FBgn0033879	CG6543	GO:0005875	microtubule associated complex
+FBgn0030947	CG6696	GO:0017090	meprin A complex
+FBgn0032298	CG6724	GO:0070545	PeBoW complex
+FBgn0039069	CG6763	GO:0017090	meprin A complex
+FBgn0036242	CG6793	GO:0005875	microtubule associated complex
+FBgn0031711	CG6907	GO:0033588	Elongator holoenzyme complex
+FBgn0031711	CG6907	GO:0008023	transcription elongation factor complex
+FBgn0038285	CG6974	GO:0017090	meprin A complex
+FBgn0029722	CG7024	GO:0045254	pyruvate dehydrogenase complex
+FBgn0030086	CG7033	GO:0005832	chaperonin-containing T-complex
+FBgn0030086	CG7033	GO:0005875	microtubule associated complex
+FBgn0038976	CG7048	GO:0016272	prefoldin complex
+FBgn0038976	CG7048	GO:0016272	prefoldin complex
+FBgn0034422	CG7137	GO:0005677	chromatin silencing complex
+FBgn0035872	CG7185	GO:0005849	mRNA cleavage factor complex
+FBgn0028848	CG7311	GO:0009331	glycerol-3-phosphate dehydrogenase complex
+FBgn0031708	CG7382	GO:0005744	mitochondrial inner membrane presequence translocase complex
+FBgn0036173	CG7394	GO:0005744	mitochondrial inner membrane presequence translocase complex
+FBgn0036173	CG7394	GO:0001405	presequence translocase-associated import motor
+FBgn0031979	CG7429	GO:0071203	WASH complex
+FBgn0034432	CG7461	GO:0005875	microtubule associated complex
+FBgn0038106	CG7488	GO:0005875	microtubule associated complex
+FBgn0035842	CG7504	GO:0005875	microtubule associated complex
+FBgn0027518	CG7609	GO:0035859	Seh1-associated complex
+FBgn0032026	CG7627	GO:0043190	ATP-binding cassette (ABC) transporter complex
+FBgn0038619	CG7685	GO:0017177	glucosidase II complex
+FBgn0030087	CG7766	GO:0005964	phosphorylase kinase complex
+FBgn0036918	CG7770	GO:0016272	prefoldin complex
+FBgn0036918	CG7770	GO:0016272	prefoldin complex
+FBgn0038565	CG7794	GO:0005874	microtubule
+FBgn0038565	CG7794	GO:0005874	microtubule
+FBgn0039697	CG7834	GO:0005875	microtubule associated complex
+FBgn0035251	CG7967	GO:1990621	Vps4-Vta1 complex
+FBgn0037607	CG8036	GO:0005875	microtubule associated complex
+FBgn0033388	CG8046	GO:0009331	glycerol-3-phosphate dehydrogenase complex
+FBgn0036410	CG8100	GO:0005616	larval serum protein complex
+FBgn0030871	CG8142	GO:0005663	DNA replication factor C complex
+FBgn0030871	CG8142	GO:0005875	microtubule associated complex
+FBgn0037709	CG8199	GO:0017086	3-methyl-2-oxobutanoate dehydrogenase (lipoamide) complex
+FBgn0037709	CG8199	GO:0017086	3-methyl-2-oxobutanoate dehydrogenase (lipoamide) complex
+FBgn0033351	CG8235	GO:0017101	aminoacyl-tRNA synthetase multienzyme complex
+FBgn0033342	CG8258	GO:0005832	chaperonin-containing T-complex
+FBgn0033342	CG8258	GO:0005875	microtubule associated complex
+FBgn0033069	CG8335	GO:0005852	eukaryotic translation initiation factor 3 complex
+FBgn0033069	CG8335	GO:0005852	eukaryotic translation initiation factor 3 complex
+FBgn0033687	CG8407	GO:0005875	microtubule associated complex
+FBgn0031995	CG8475	GO:0005964	phosphorylase kinase complex
+FBgn0037756	CG8507	GO:0005875	microtubule associated complex
+FBgn0033925	CG8617	GO:0016272	prefoldin complex
+FBgn0033766	CG8771	GO:0044611	nuclear pore inner ring
+FBgn0033761	CG8778	GO:0005875	microtubule associated complex
+FBgn0033698	CG8858	GO:0000502	proteasome complex
+FBgn0034493	CG8908	GO:0043190	ATP-binding cassette (ABC) transporter complex
+FBgn0034106	CG9068	GO:0005875	microtubule associated complex
+FBgn0031769	CG9135	GO:0005875	microtubule associated complex
+FBgn0032908	CG9270	GO:0043190	ATP-binding cassette (ABC) transporter complex
+FBgn0030672	CG9281	GO:0043190	ATP-binding cassette (ABC) transporter complex
+FBgn0032512	CG9305	GO:0000126	transcription factor TFIIIB complex
+FBgn0034566	CG9313	GO:0005875	microtubule associated complex
+FBgn0036888	CG9330	GO:0043190	ATP-binding cassette (ABC) transporter complex
+FBgn0037726	CG9492	GO:0005875	microtubule associated complex
+FBgn0037726	CG9492	GO:0005875	microtubule associated complex
+FBgn0031824	CG9547	GO:0005875	microtubule associated complex
+FBgn0038166	CG9588	GO:0005838	proteasome regulatory particle
+FBgn0031516	CG9663	GO:0043190	ATP-binding cassette (ABC) transporter complex
+FBgn0031515	CG9664	GO:0043190	ATP-binding cassette (ABC) transporter complex
+FBgn0037550	CG9667	GO:0000974	Prp19 complex
+FBgn0039784	CG9698	GO:0016222	procollagen-proline 4-dioxygenase complex
+FBgn0037270	CG9769	GO:0005852	eukaryotic translation initiation factor 3 complex
+FBgn0037270	CG9769	GO:0005852	eukaryotic translation initiation factor 3 complex
+FBgn0032467	CG9934	GO:0000151	ubiquitin ligase complex
+FBgn0034527	CG9945	GO:0005875	microtubule associated complex
+FBgn0032781	CG9987	GO:0072669	tRNA-splicing ligase complex
+FBgn0039594	CG9990	GO:0043190	ATP-binding cassette (ABC) transporter complex
+FBgn0029504	CHES-1-like	GO:0005667	transcription factor complex
+FBgn0020503	CLIP-190	GO:0005875	microtubule associated complex
+FBgn0020503	CLIP-190	GO:0005875	microtubule associated complex
+FBgn0020503	CLIP-190	GO:0005875	microtubule associated complex
+FBgn0020503	CLIP-190	GO:0000776	kinetochore
+FBgn0020503	CLIP-190	GO:0005875	microtubule associated complex
+FBgn0017424	CR11538	GO:0005616	larval serum protein complex
+FBgn0058005	CR40005	GO:0005834	heterotrimeric G-protein complex
+FBgn0028838	CSN1a	GO:0008180	COP9 signalosome
+FBgn0028838	CSN1a	GO:0008180	COP9 signalosome
+FBgn0028838	CSN1a	GO:0008180	COP9 signalosome
+FBgn0027057	CSN1b	GO:0008180	COP9 signalosome
+FBgn0027057	CSN1b	GO:0008180	COP9 signalosome
+FBgn0027055	CSN3	GO:0008180	COP9 signalosome
+FBgn0027055	CSN3	GO:0008180	COP9 signalosome
+FBgn0027055	CSN3	GO:0008180	COP9 signalosome
+FBgn0027055	CSN3	GO:0008180	COP9 signalosome
+FBgn0027054	CSN4	GO:0008180	COP9 signalosome
+FBgn0027054	CSN4	GO:0008180	COP9 signalosome
+FBgn0027054	CSN4	GO:0008180	COP9 signalosome
+FBgn0027054	CSN4	GO:0008180	COP9 signalosome
+FBgn0027054	CSN4	GO:0008180	COP9 signalosome
+FBgn0027054	CSN4	GO:0008180	COP9 signalosome
+FBgn0027053	CSN5	GO:0008180	COP9 signalosome
+FBgn0027053	CSN5	GO:0008180	COP9 signalosome
+FBgn0027053	CSN5	GO:0008180	COP9 signalosome
+FBgn0027053	CSN5	GO:0008180	COP9 signalosome
+FBgn0027053	CSN5	GO:0008180	COP9 signalosome
+FBgn0027053	CSN5	GO:0008180	COP9 signalosome
+FBgn0028837	CSN6	GO:0008180	COP9 signalosome
+FBgn0028837	CSN6	GO:0008180	COP9 signalosome
+FBgn0028836	CSN7	GO:0008180	COP9 signalosome
+FBgn0028836	CSN7	GO:0008180	COP9 signalosome
+FBgn0028836	CSN7	GO:0008180	COP9 signalosome
+FBgn0028836	CSN7	GO:0008180	COP9 signalosome
+FBgn0028836	CSN7	GO:0008180	COP9 signalosome
+FBgn0028836	CSN7	GO:0008180	COP9 signalosome
+FBgn0028836	CSN7	GO:0008180	COP9 signalosome
+FBgn0261437	CSN8	GO:0008180	COP9 signalosome
+FBgn0261437	CSN8	GO:0008180	COP9 signalosome
+FBgn0261437	CSN8	GO:0008180	COP9 signalosome
+FBgn0001991	Ca-alpha1D	GO:0005891	voltage-gated calcium channel complex
+FBgn0001991	Ca-alpha1D	GO:0005891	voltage-gated calcium channel complex
+FBgn0001991	Ca-alpha1D	GO:0005891	voltage-gated calcium channel complex
+FBgn0001991	Ca-alpha1D	GO:0005891	voltage-gated calcium channel complex
+FBgn0264386	Ca-alpha1T	GO:0005891	voltage-gated calcium channel complex
+FBgn0264386	Ca-alpha1T	GO:0005891	voltage-gated calcium channel complex
+FBgn0015607	Ca-alpha2	GO:0005891	voltage-gated calcium channel complex
+FBgn0015607	Ca-alpha2	GO:0005891	voltage-gated calcium channel complex
+FBgn0259822	Ca-beta	GO:0005891	voltage-gated calcium channel complex
+FBgn0259822	Ca-beta	GO:0005891	voltage-gated calcium channel complex
+FBgn0259822	Ca-beta	GO:0005891	voltage-gated calcium channel complex
+FBgn0264607	CaMKII	GO:0005954	calcium- and calmodulin-dependent protein kinase complex
+FBgn0263979	Caf1	GO:0033186	CAF-1 complex
+FBgn0263979	Caf1	GO:0031523	Myb complex
+FBgn0263979	Caf1	GO:0005667	transcription factor complex
+FBgn0263979	Caf1	GO:0031523	Myb complex
+FBgn0263979	Caf1	GO:0031523	Myb complex
+FBgn0263979	Caf1	GO:0035097	histone methyltransferase complex
+FBgn0000253	Cam	GO:0005875	microtubule associated complex
+FBgn0039680	Cap-D2	GO:0000796	condensin complex
+FBgn0039680	Cap-D2	GO:0000796	condensin complex
+FBgn0039680	Cap-D2	GO:0000796	condensin complex
+FBgn0039680	Cap-D2	GO:0000796	condensin complex
+FBgn0039680	Cap-D2	GO:0000796	condensin complex
+FBgn0051989	Cap-D3	GO:0000796	condensin complex
+FBgn0051989	Cap-D3	GO:0000796	condensin complex
+FBgn0051989	Cap-D3	GO:0000796	condensin complex
+FBgn0259876	Cap-G	GO:0000796	condensin complex
+FBgn0259876	Cap-G	GO:0000796	condensin complex
+FBgn0259876	Cap-G	GO:0000796	condensin complex
+FBgn0037831	Cap-H2	GO:0000796	condensin complex
+FBgn0037831	Cap-H2	GO:0000796	condensin complex
+FBgn0037831	Cap-H2	GO:0000796	condensin complex
+FBgn0022943	Cbp20	GO:0005875	microtubule associated complex
+FBgn0010621	Cct5	GO:0005832	chaperonin-containing T-complex
+FBgn0010621	Cct5	GO:0005832	chaperonin-containing T-complex
+FBgn0010621	Cct5	GO:0005875	microtubule associated complex
+FBgn0015019	Cctgamma	GO:0005832	chaperonin-containing T-complex
+FBgn0015019	Cctgamma	GO:0005832	chaperonin-containing T-complex
+FBgn0015019	Cctgamma	GO:0005875	microtubule associated complex
+FBgn0035470	Ccz1	GO:0035658	Mon1-Ccz1 complex
+FBgn0265574	Cdc5	GO:0000974	Prp19 complex
+FBgn0004106	Cdk1	GO:0005875	microtubule associated complex
+FBgn0004107	Cdk2	GO:0005875	microtubule associated complex
+FBgn0013762	Cdk5	GO:0016533	cyclin-dependent protein kinase 5 holoenzyme complex
+FBgn0027491	Cdk5alpha	GO:0016533	cyclin-dependent protein kinase 5 holoenzyme complex
+FBgn0263237	Cdk7	GO:0032806	carboxy-terminal domain protein kinase complex
+FBgn0015618	Cdk8	GO:0016592	mediator complex
+FBgn0015618	Cdk8	GO:0016592	mediator complex
+FBgn0015618	Cdk8	GO:0016592	mediator complex
+FBgn0032409	Ced-12	GO:0005875	microtubule associated complex
+FBgn0266916	Cenp-C	GO:0000776	kinetochore
+FBgn0266916	Cenp-C	GO:0000776	kinetochore
+FBgn0266916	Cenp-C	GO:0000776	kinetochore
+FBgn0000299	Cg25C	GO:0005581	collagen trimer
+FBgn0000319	Chc	GO:0071439	clathrin complex
+FBgn0031550	Che-13	GO:0030992	intraciliary transport particle B
+FBgn0033972	Ciao1	GO:0097361	CIA complex
+FBgn0264492	CkIIalpha	GO:0005956	protein kinase CK2 complex
+FBgn0264492	CkIIalpha	GO:0005956	protein kinase CK2 complex
+FBgn0264492	CkIIalpha	GO:0005956	protein kinase CK2 complex
+FBgn0264492	CkIIalpha	GO:0005956	protein kinase CK2 complex
+FBgn0000259	CkIIbeta	GO:0005956	protein kinase CK2 complex
+FBgn0000259	CkIIbeta	GO:0005956	protein kinase CK2 complex
+FBgn0026136	CkIIbeta2	GO:0005956	protein kinase CK2 complex
+FBgn0026136	CkIIbeta2	GO:0005956	protein kinase CK2 complex
+FBgn0026136	CkIIbeta2	GO:0005956	protein kinase CK2 complex
+FBgn0024814	Clc	GO:0071439	clathrin complex
+FBgn0023076	Clk	GO:0005667	transcription factor complex
+FBgn0261612	CngA	GO:0017071	intracellular cyclic nucleotide activated cation channel complex
+FBgn0261612	CngA	GO:0017071	intracellular cyclic nucleotide activated cation channel complex
+FBgn0261612	CngA	GO:0017071	intracellular cyclic nucleotide activated cation channel complex
+FBgn0261612	CngA	GO:0017071	intracellular cyclic nucleotide activated cation channel complex
+FBgn0266346	CngB	GO:0017071	intracellular cyclic nucleotide activated cation channel complex
+FBgn0266346	CngB	GO:0017071	intracellular cyclic nucleotide activated cation channel complex
+FBgn0263257	Cngl	GO:0017071	intracellular cyclic nucleotide activated cation channel complex
+FBgn0261573	CoRest	GO:0017053	transcriptional repressor complex
+FBgn0261573	CoRest	GO:0017053	transcriptional repressor complex
+FBgn0031536	Cog3	GO:0017119	Golgi transport complex
+FBgn0051040	Cog7	GO:0017119	Golgi transport complex
+FBgn0263240	Coop	GO:0005667	transcription factor complex
+FBgn0000283	Cp190	GO:0005875	microtubule associated complex
+FBgn0000283	Cp190	GO:0005875	microtubule associated complex
+FBgn0021738	Crg-1	GO:0005667	transcription factor complex
+FBgn0004597	CycC	GO:0016592	mediator complex
+FBgn0004597	CycC	GO:0016592	mediator complex
+FBgn0022936	CycH	GO:0032806	carboxy-terminal domain protein kinase complex
+FBgn0004432	Cyp1	GO:0005875	microtubule associated complex
+FBgn0259113	DNApol-alpha180	GO:0005658	alpha DNA polymerase:primase complex
+FBgn0259113	DNApol-alpha180	GO:0005658	alpha DNA polymerase:primase complex
+FBgn0259113	DNApol-alpha180	GO:0005658	alpha DNA polymerase:primase complex
+FBgn0259113	DNApol-alpha180	GO:0005658	alpha DNA polymerase:primase complex
+FBgn0259113	DNApol-alpha180	GO:0005658	alpha DNA polymerase:primase complex
+FBgn0011762	DNApol-alpha50	GO:0005658	alpha DNA polymerase:primase complex
+FBgn0011762	DNApol-alpha50	GO:0005658	alpha DNA polymerase:primase complex
+FBgn0011762	DNApol-alpha50	GO:0005658	alpha DNA polymerase:primase complex
+FBgn0011762	DNApol-alpha50	GO:0005658	alpha DNA polymerase:primase complex
+FBgn0011762	DNApol-alpha50	GO:0005658	alpha DNA polymerase:primase complex
+FBgn0259676	DNApol-alpha60	GO:0005658	alpha DNA polymerase:primase complex
+FBgn0259676	DNApol-alpha60	GO:0005658	alpha DNA polymerase:primase complex
+FBgn0259676	DNApol-alpha60	GO:0005658	alpha DNA polymerase:primase complex
+FBgn0259676	DNApol-alpha60	GO:0005658	alpha DNA polymerase:primase complex
+FBgn0005696	DNApol-alpha73	GO:0005658	alpha DNA polymerase:primase complex
+FBgn0005696	DNApol-alpha73	GO:0005658	alpha DNA polymerase:primase complex
+FBgn0005696	DNApol-alpha73	GO:0005658	alpha DNA polymerase:primase complex
+FBgn0263600	DNApol-delta	GO:0005875	microtubule associated complex
+FBgn0020493	Dad	GO:0005667	transcription factor complex
+FBgn0263864	Dark	GO:0043293	apoptosome
+FBgn0024804	Dbp80	GO:0044614	nuclear pore cytoplasmic filaments
+FBgn0264291	Det	GO:0000776	kinetochore
+FBgn0034072	Dg	GO:0016011	dystroglycan complex
+FBgn0034072	Dg	GO:0016011	dystroglycan complex
+FBgn0034072	Dg	GO:0016011	dystroglycan complex
+FBgn0034072	Dg	GO:0016011	dystroglycan complex
+FBgn0034072	Dg	GO:0016010	dystrophin-associated glycoprotein complex
+FBgn0025441	Dhc1	GO:0005875	microtubule associated complex
+FBgn0013809	Dhc16F	GO:0005875	microtubule associated complex
+FBgn0013809	Dhc16F	GO:0005875	microtubule associated complex
+FBgn0013810	Dhc36C	GO:0005875	microtubule associated complex
+FBgn0013810	Dhc36C	GO:0005875	microtubule associated complex
+FBgn0013810	Dhc36C	GO:0009331	glycerol-3-phosphate dehydrogenase complex
+FBgn0013811	Dhc62B	GO:0005875	microtubule associated complex
+FBgn0013811	Dhc62B	GO:0005875	microtubule associated complex
+FBgn0261797	Dhc64C	GO:0005875	microtubule associated complex
+FBgn0261797	Dhc64C	GO:0005875	microtubule associated complex
+FBgn0261797	Dhc64C	GO:0000776	kinetochore
+FBgn0261797	Dhc64C	GO:0005875	microtubule associated complex
+FBgn0013812	Dhc93AB	GO:0005875	microtubule associated complex
+FBgn0013812	Dhc93AB	GO:0005875	microtubule associated complex
+FBgn0013813	Dhc98D	GO:0005875	microtubule associated complex
+FBgn0013813	Dhc98D	GO:0005875	microtubule associated complex
+FBgn0013813	Dhc98D	GO:0005875	microtubule associated complex
+FBgn0263988	Dic61B	GO:0005875	microtubule associated complex
+FBgn0024432	Dlc90F	GO:0005875	microtubule associated complex
+FBgn0024432	Dlc90F	GO:0005875	microtubule associated complex
+FBgn0024432	Dlc90F	GO:0005875	microtubule associated complex
+FBgn0030276	Dlic	GO:0005875	microtubule associated complex
+FBgn0263106	DnaJ-1	GO:0005875	microtubule associated complex
+FBgn0265998	Doa	GO:0005875	microtubule associated complex
+FBgn0011763	Dp	GO:0031523	Myb complex
+FBgn0011763	Dp	GO:0031523	Myb complex
+FBgn0015664	Dref	GO:0005667	transcription factor complex
+FBgn0026404	Dronc	GO:0043293	apoptosome
+FBgn0026479	Drp1	GO:0005875	microtubule associated complex
+FBgn0026479	Drp1	GO:0005875	microtubule associated complex
+FBgn0026479	Drp1	GO:0005875	microtubule associated complex
+FBgn0033739	Dyb	GO:0016010	dystrophin-associated glycoprotein complex
+FBgn0033739	Dyb	GO:0016010	dystrophin-associated glycoprotein complex
+FBgn0033739	Dyb	GO:0016014	dystrobrevin complex
+FBgn0033739	Dyb	GO:0016014	dystrobrevin complex
+FBgn0260003	Dys	GO:0016010	dystrophin-associated glycoprotein complex
+FBgn0260003	Dys	GO:0016010	dystrophin-associated glycoprotein complex
+FBgn0260003	Dys	GO:0016010	dystrophin-associated glycoprotein complex
+FBgn0260003	Dys	GO:0016010	dystrophin-associated glycoprotein complex
+FBgn0260003	Dys	GO:0016010	dystrophin-associated glycoprotein complex
+FBgn0260003	Dys	GO:0016010	dystrophin-associated glycoprotein complex
+FBgn0000581	E(Pc)	GO:0000123	histone acetyltransferase complex
+FBgn0000629	E(z)	GO:0035097	histone methyltransferase complex
+FBgn0020445	E23	GO:0043190	ATP-binding cassette (ABC) transporter complex
+FBgn0024371	E2f2	GO:0031523	Myb complex
+FBgn0024371	E2f2	GO:0031523	Myb complex
+FBgn0000559	EF2	GO:0005875	microtubule associated complex
+FBgn0033663	ERp60	GO:0005875	microtubule associated complex
+FBgn0027066	Eb1	GO:0005875	microtubule associated complex
+FBgn0027066	Eb1	GO:0005875	microtubule associated complex
+FBgn0027066	Eb1	GO:0005874	microtubule
+FBgn0027066	Eb1	GO:0005874	microtubule
+FBgn0027066	Eb1	GO:0005875	microtubule associated complex
+FBgn0036735	Edc3	GO:0005875	microtubule associated complex
+FBgn0000557	Ef1alpha100E	GO:0005853	eukaryotic translation elongation factor 1 complex
+FBgn0000556	Ef1alpha48D	GO:0005853	eukaryotic translation elongation factor 1 complex
+FBgn0000556	Ef1alpha48D	GO:0005853	eukaryotic translation elongation factor 1 complex
+FBgn0000556	Ef1alpha48D	GO:0005875	microtubule associated complex
+FBgn0028737	Ef1beta	GO:0005853	eukaryotic translation elongation factor 1 complex
+FBgn0028737	Ef1beta	GO:0005853	eukaryotic translation elongation factor 1 complex
+FBgn0028737	Ef1beta	GO:0005853	eukaryotic translation elongation factor 1 complex
+FBgn0028737	Ef1beta	GO:0005853	eukaryotic translation elongation factor 1 complex
+FBgn0029176	Ef1gamma	GO:0005853	eukaryotic translation elongation factor 1 complex
+FBgn0029176	Ef1gamma	GO:0005853	eukaryotic translation elongation factor 1 complex
+FBgn0029176	Ef1gamma	GO:0005853	eukaryotic translation elongation factor 1 complex
+FBgn0029176	Ef1gamma	GO:0005875	microtubule associated complex
+FBgn0030691	Efhc1.1	GO:0005874	microtubule
+FBgn0034180	Ehbp1	GO:0031941	filamentous actin
+FBgn0031435	Elba2	GO:0005677	chromatin silencing complex
+FBgn0031621	Elba3	GO:0005677	chromatin silencing complex
+FBgn0011589	Elk	GO:0008076	voltage-gated potassium channel complex
+FBgn0011589	Elk	GO:0008076	voltage-gated potassium channel complex
+FBgn0039066	EloA	GO:0008023	transcription elongation factor complex
+FBgn0023212	EloB	GO:0008023	transcription elongation factor complex
+FBgn0023212	EloB	GO:0005875	microtubule associated complex
+FBgn0266711	EloC	GO:0008023	transcription elongation factor complex
+FBgn0037926	Elp1	GO:0008023	transcription elongation factor complex
+FBgn0033540	Elp2	GO:0000502	proteasome complex
+FBgn0031604	Elp3	GO:0008023	transcription elongation factor complex
+FBgn0028515	EndoGI	GO:0043564	Ku70:Ku80 complex
+FBgn0000579	Eno	GO:0000015	phosphopyruvate hydratase complex
+FBgn0085421	Epac	GO:0005952	cAMP-dependent protein kinase complex
+FBgn0033465	Etf-QO	GO:0005875	microtubule associated complex
+FBgn0266667	Exo70	GO:0000145	exocyst
+FBgn0266667	Exo70	GO:0000145	exocyst
+FBgn0266667	Exo70	GO:0000145	exocyst
+FBgn0266668	Exo84	GO:0000145	exocyst
+FBgn0266668	Exo84	GO:0000145	exocyst
+FBgn0266668	Exo84	GO:0000145	exocyst
+FBgn0266668	Exo84	GO:0000145	exocyst
+FBgn0040001	FASN3	GO:0005835	fatty acid synthase complex
+FBgn0037760	FBXO11	GO:0000151	ubiquitin ligase complex
+FBgn0013269	FK506-bp1	GO:0005875	microtubule associated complex
+FBgn0029174	FKBP59	GO:0016027	inaD signaling complex
+FBgn0011595	FTasealpha	GO:0005965	protein farnesyltransferase complex
+FBgn0037781	Fancl	GO:0043240	Fanconi anaemia nuclear complex
+FBgn0266268	FeCH	GO:0005875	microtubule associated complex
+FBgn0015222	Fer1HCH	GO:0005875	microtubule associated complex
+FBgn0024754	Flo1	GO:0016600	flotillin complex
+FBgn0024754	Flo1	GO:0016600	flotillin complex
+FBgn0264078	Flo2	GO:0016600	flotillin complex
+FBgn0264078	Flo2	GO:0016600	flotillin complex
+FBgn0031633	Fnta	GO:0005965	protein farnesyltransferase complex
+FBgn0262743	Fs(2)Ket	GO:0005875	microtubule associated complex
+FBgn0029818	GAA1	GO:0042765	GPI-anchor transamidase complex
+FBgn0027588	GCS2alpha	GO:0017177	glucosidase II complex
+FBgn0027588	GCS2alpha	GO:0005875	microtubule associated complex
+FBgn0032643	GCS2beta	GO:0017177	glucosidase II complex
+FBgn0040322	GNBP2	GO:0000502	proteasome complex
+FBgn0010223	Galphaf	GO:0005834	heterotrimeric G-protein complex
+FBgn0010223	Galphaf	GO:0005834	heterotrimeric G-protein complex
+FBgn0010223	Galphaf	GO:0005834	heterotrimeric G-protein complex
+FBgn0010223	Galphaf	GO:0005834	heterotrimeric G-protein complex
+FBgn0001104	Galphai	GO:0005834	heterotrimeric G-protein complex
+FBgn0001104	Galphai	GO:0005834	heterotrimeric G-protein complex
+FBgn0001104	Galphai	GO:0005834	heterotrimeric G-protein complex
+FBgn0001122	Galphao	GO:0005834	heterotrimeric G-protein complex
+FBgn0001122	Galphao	GO:0005834	heterotrimeric G-protein complex
+FBgn0001122	Galphao	GO:0005834	heterotrimeric G-protein complex
+FBgn0001122	Galphao	GO:0005834	heterotrimeric G-protein complex
+FBgn0004435	Galphaq	GO:0005834	heterotrimeric G-protein complex
+FBgn0004435	Galphaq	GO:0005834	heterotrimeric G-protein complex
+FBgn0004435	Galphaq	GO:0016027	inaD signaling complex
+FBgn0004435	Galphaq	GO:0005834	heterotrimeric G-protein complex
+FBgn0001123	Galphas	GO:0005834	heterotrimeric G-protein complex
+FBgn0001123	Galphas	GO:0005834	heterotrimeric G-protein complex
+FBgn0001123	Galphas	GO:0005834	heterotrimeric G-protein complex
+FBgn0001092	Gapdh2	GO:0005875	microtubule associated complex
+FBgn0031873	Gas41	GO:0000123	histone acetyltransferase complex
+FBgn0001105	Gbeta13F	GO:0005834	heterotrimeric G-protein complex
+FBgn0001105	Gbeta13F	GO:0005834	heterotrimeric G-protein complex
+FBgn0001105	Gbeta13F	GO:0005875	microtubule associated complex
+FBgn0030011	Gbeta5	GO:0005834	heterotrimeric G-protein complex
+FBgn0030011	Gbeta5	GO:0005834	heterotrimeric G-protein complex
+FBgn0004623	Gbeta76C	GO:0005834	heterotrimeric G-protein complex
+FBgn0004623	Gbeta76C	GO:0005834	heterotrimeric G-protein complex
+FBgn0004623	Gbeta76C	GO:0005834	heterotrimeric G-protein complex
+FBgn0086217	Gc70	GO:0000776	kinetochore
+FBgn0040319	Gclc	GO:0017109	glutamate-cysteine ligase complex
+FBgn0040319	Gclc	GO:0017109	glutamate-cysteine ligase complex
+FBgn0046114	Gclm	GO:0017109	glutamate-cysteine ligase complex
+FBgn0046114	Gclm	GO:0017109	glutamate-cysteine ligase complex
+FBgn0004868	Gdi	GO:0005875	microtubule associated complex
+FBgn0010225	Gel	GO:0005884	actin filament
+FBgn0004921	Ggamma1	GO:0005834	heterotrimeric G-protein complex
+FBgn0004921	Ggamma1	GO:0005834	heterotrimeric G-protein complex
+FBgn0004921	Ggamma1	GO:0005834	heterotrimeric G-protein complex
+FBgn0267252	Ggamma30A	GO:0005834	heterotrimeric G-protein complex
+FBgn0001108	Gl	GO:0000776	kinetochore
+FBgn0001108	Gl	GO:0005818	aster
+FBgn0001108	Gl	GO:0000776	kinetochore
+FBgn0004619	GluRIA	GO:0008328	ionotropic glutamate receptor complex
+FBgn0264000	GluRIB	GO:0008328	ionotropic glutamate receptor complex
+FBgn0264000	GluRIB	GO:0008328	ionotropic glutamate receptor complex
+FBgn0004620	GluRIIA	GO:0008328	ionotropic glutamate receptor complex
+FBgn0020429	GluRIIB	GO:0008328	ionotropic glutamate receptor complex
+FBgn0046113	GluRIIC	GO:0008328	ionotropic glutamate receptor complex
+FBgn0028422	GluRIID	GO:0008328	ionotropic glutamate receptor complex
+FBgn0028422	GluRIID	GO:0008328	ionotropic glutamate receptor complex
+FBgn0051201	GluRIIE	GO:0008328	ionotropic glutamate receptor complex
+FBgn0004913	Gnf1	GO:0005663	DNA replication factor C complex
+FBgn0004913	Gnf1	GO:0005663	DNA replication factor C complex
+FBgn0004913	Gnf1	GO:0005663	DNA replication factor C complex
+FBgn0004913	Gnf1	GO:0005875	microtubule associated complex
+FBgn0044871	Gos28	GO:0031201	SNARE complex
+FBgn0266580	Gp210	GO:0044611	nuclear pore inner ring
+FBgn0266580	Gp210	GO:0044615	nuclear pore nuclear basket
+FBgn0266580	Gp210	GO:0070762	nuclear pore transmembrane ring
+FBgn0001128	Gpdh	GO:0009331	glycerol-3-phosphate dehydrogenase complex
+FBgn0022160	Gpo-1	GO:0009331	glycerol-3-phosphate dehydrogenase complex
+FBgn0026430	Grip84	GO:0005875	microtubule associated complex
+FBgn0001612	Grip91	GO:0005875	microtubule associated complex
+FBgn0010391	Gtp-bp	GO:0005785	signal recognition particle receptor complex
+FBgn0038435	Gyc-89Da	GO:0008074	guanylate cyclase complex, soluble
+FBgn0038436	Gyc-89Db	GO:0008074	guanylate cyclase complex, soluble
+FBgn0038295	Gyc88E	GO:0008074	guanylate cyclase complex, soluble
+FBgn0038295	Gyc88E	GO:0008074	guanylate cyclase complex, soluble
+FBgn0038295	Gyc88E	GO:0008074	guanylate cyclase complex, soluble
+FBgn0013972	Gycalpha99B	GO:0008074	guanylate cyclase complex, soluble
+FBgn0013972	Gycalpha99B	GO:0008074	guanylate cyclase complex, soluble
+FBgn0013973	Gycbeta100B	GO:0008074	guanylate cyclase complex, soluble
+FBgn0019981	HatB	GO:0000123	histone acetyltransferase complex
+FBgn0051119	HdacX	GO:0000118	histone deacetylase complex
+FBgn0014189	Hel25E	GO:0005875	microtubule associated complex
+FBgn0011771	Hem	GO:0031209	SCAR complex
+FBgn0031950	Herp	GO:0005875	microtubule associated complex
+FBgn0001199	His3	GO:0035059	RCAF complex
+FBgn0001200	His4	GO:0035059	RCAF complex
+FBgn0037950	HisCl1	GO:0019183	histamine-gated chloride channel complex
+FBgn0037950	HisCl1	GO:0019183	histamine-gated chloride channel complex
+FBgn0037950	HisCl1	GO:0019183	histamine-gated chloride channel complex
+FBgn0263220	Hk	GO:0008076	voltage-gated potassium channel complex
+FBgn0263220	Hk	GO:0008076	voltage-gated potassium channel complex
+FBgn0263220	Hk	GO:0008076	voltage-gated potassium channel complex
+FBgn0263220	Hk	GO:0008076	voltage-gated potassium channel complex
+FBgn0038376	Hmt-1	GO:0043190	ATP-binding cassette (ABC) transporter complex
+FBgn0037382	Hpr1	GO:0000347	THO complex
+FBgn0001216	Hsc70-1	GO:0005875	microtubule associated complex
+FBgn0001218	Hsc70-3	GO:0005875	microtubule associated complex
+FBgn0266599	Hsc70-4	GO:0005875	microtubule associated complex
+FBgn0001220	Hsc70-5	GO:0005875	microtubule associated complex
+FBgn0001224	Hsp23	GO:0005875	microtubule associated complex
+FBgn0001225	Hsp26	GO:0005875	microtubule associated complex
+FBgn0001226	Hsp27	GO:0005875	microtubule associated complex
+FBgn0015245	Hsp60	GO:0005875	microtubule associated complex
+FBgn0001230	Hsp68	GO:0005875	microtubule associated complex
+FBgn0013275	Hsp70Aa	GO:0005875	microtubule associated complex
+FBgn0013276	Hsp70Ab	GO:0005875	microtubule associated complex
+FBgn0013277	Hsp70Ba	GO:0005875	microtubule associated complex
+FBgn0013278	Hsp70Bb	GO:0005875	microtubule associated complex
+FBgn0051354	Hsp70Bbb	GO:0005875	microtubule associated complex
+FBgn0013279	Hsp70Bc	GO:0005875	microtubule associated complex
+FBgn0026417	Hus1-like	GO:0030896	checkpoint clamp complex
+FBgn0013984	InR	GO:0005899	insulin receptor complex
+FBgn0013984	InR	GO:0005899	insulin receptor complex
+FBgn0260991	Incenp	GO:0000776	kinetochore
+FBgn0030945	Ing3	GO:0000123	histone acetyltransferase complex
+FBgn0025582	Int6	GO:0005852	eukaryotic translation initiation factor 3 complex
+FBgn0025582	Int6	GO:0005852	eukaryotic translation initiation factor 3 complex
+FBgn0025582	Int6	GO:0005852	eukaryotic translation initiation factor 3 complex
+FBgn0025582	Int6	GO:0005852	eukaryotic translation initiation factor 3 complex
+FBgn0034964	IntS1	GO:0032039	integrator complex
+FBgn0035462	IntS10	GO:0032039	integrator complex
+FBgn0039691	IntS11	GO:0032039	integrator complex
+FBgn0039459	IntS12	GO:0032039	integrator complex
+FBgn0031314	IntS14	GO:0032039	integrator complex
+FBgn0030858	IntS2	GO:0032039	integrator complex
+FBgn0262117	IntS3	GO:0032039	integrator complex
+FBgn0026679	IntS4	GO:0032039	integrator complex
+FBgn0261383	IntS6	GO:0032039	integrator complex
+FBgn0025830	IntS8	GO:0032039	integrator complex
+FBgn0036570	IntS9	GO:0032039	integrator complex
+FBgn0260874	Ir76a	GO:0043235	receptor complex
+FBgn0036937	Ir76b	GO:0043235	receptor complex
+FBgn0037501	Ir84a	GO:0043235	receptor complex
+FBgn0052704	Ir8a	GO:0043235	receptor complex
+FBgn0011774	Irbp	GO:0043564	Ku70:Ku80 complex
+FBgn0011604	Iswi	GO:0005667	transcription factor complex
+FBgn0034005	ItgaPS4	GO:0008305	integrin complex
+FBgn0034005	ItgaPS4	GO:0008305	integrin complex
+FBgn0034005	ItgaPS4	GO:0008305	integrin complex
+FBgn0034005	ItgaPS4	GO:0008305	integrin complex
+FBgn0034005	ItgaPS4	GO:0008305	integrin complex
+FBgn0034005	ItgaPS4	GO:0008305	integrin complex
+FBgn0034880	ItgaPS5	GO:0008305	integrin complex
+FBgn0034880	ItgaPS5	GO:0008305	integrin complex
+FBgn0034880	ItgaPS5	GO:0008305	integrin complex
+FBgn0034880	ItgaPS5	GO:0008305	integrin complex
+FBgn0034880	ItgaPS5	GO:0008305	integrin complex
+FBgn0034880	ItgaPS5	GO:0008305	integrin complex
+FBgn0010395	Itgbn	GO:0008305	integrin complex
+FBgn0010395	Itgbn	GO:0008305	integrin complex
+FBgn0010395	Itgbn	GO:0008305	integrin complex
+FBgn0010395	Itgbn	GO:0008305	integrin complex
+FBgn0010395	Itgbn	GO:0008305	integrin complex
+FBgn0010395	Itgbn	GO:0008305	integrin complex
+FBgn0267363	JYalpha	GO:0005890	sodium:potassium-exchanging ATPase complex
+FBgn0040309	Jafrac1	GO:0005875	microtubule associated complex
+FBgn0001291	Jra	GO:0005667	transcription factor complex
+FBgn0051363	Jupiter	GO:0005875	microtubule associated complex
+FBgn0051363	Jupiter	GO:0005874	microtubule
+FBgn0033494	KCNQ	GO:0008076	voltage-gated potassium channel complex
+FBgn0031821	KFase	GO:0016272	prefoldin complex
+FBgn0087013	Karybeta3	GO:0005875	microtubule associated complex
+FBgn0037659	Kdm2	GO:0031519	PcG protein complex
+FBgn0001308	Khc	GO:0005875	microtubule associated complex
+FBgn0010235	Klc	GO:0005875	microtubule associated complex
+FBgn0011606	Klp3A	GO:0005818	aster
+FBgn0011606	Klp3A	GO:0005875	microtubule associated complex
+FBgn0011606	Klp3A	GO:0005875	microtubule associated complex
+FBgn0004378	Klp61F	GO:0005875	microtubule associated complex
+FBgn0004378	Klp61F	GO:0005875	microtubule associated complex
+FBgn0004378	Klp61F	GO:0005874	microtubule
+FBgn0004379	Klp67A	GO:0005875	microtubule associated complex
+FBgn0004379	Klp67A	GO:0000776	kinetochore
+FBgn0004379	Klp67A	GO:0005875	microtubule associated complex
+FBgn0004379	Klp67A	GO:0000776	kinetochore
+FBgn0004379	Klp67A	GO:0000776	kinetochore
+FBgn0027259	Kmn1	GO:0031262	Ndc80 complex
+FBgn0027259	Kmn1	GO:0000776	kinetochore
+FBgn0027259	Kmn1	GO:0031617	NMS complex
+FBgn0027259	Kmn1	GO:0000776	kinetochore
+FBgn0027259	Kmn1	GO:0000776	kinetochore
+FBgn0266598	Kmn2	GO:0031262	Ndc80 complex
+FBgn0266598	Kmn2	GO:0000776	kinetochore
+FBgn0041627	Ku80	GO:0017117	single-stranded DNA-dependent ATP-dependent DNA helicase complex
+FBgn0041627	Ku80	GO:0043564	Ku70:Ku80 complex
+FBgn0002525	Lam	GO:0005875	microtubule associated complex
+FBgn0000464	Lar	GO:0005875	microtubule associated complex
+FBgn0030506	Lig4	GO:0032807	DNA ligase IV complex
+FBgn0015754	Lis-1	GO:0000776	kinetochore
+FBgn0015754	Lis-1	GO:0000776	kinetochore
+FBgn0017581	Lk6	GO:0005874	microtubule
+FBgn0027794	Lrpprc2	GO:0035145	exon-exon junction complex
+FBgn0030608	Lsd-2	GO:0005875	microtubule associated complex
+FBgn0002562	Lsp1alpha	GO:0005616	larval serum protein complex
+FBgn0002562	Lsp1alpha	GO:0005616	larval serum protein complex
+FBgn0002563	Lsp1beta	GO:0005616	larval serum protein complex
+FBgn0002564	Lsp1gamma	GO:0005616	larval serum protein complex
+FBgn0002565	Lsp2	GO:0005616	larval serum protein complex
+FBgn0264691	Lst8	GO:0005834	heterotrimeric G-protein complex
+FBgn0037481	MAGE	GO:0030915	Smc5-Smc6 complex
+FBgn0037109	MED1	GO:0016592	mediator complex
+FBgn0037109	MED1	GO:0016592	mediator complex
+FBgn0037109	MED1	GO:0016592	mediator complex
+FBgn0037109	MED1	GO:0016592	mediator complex
+FBgn0036581	MED10	GO:0016592	mediator complex
+FBgn0036581	MED10	GO:0016592	mediator complex
+FBgn0036581	MED10	GO:0016592	mediator complex
+FBgn0036811	MED11	GO:0016592	mediator complex
+FBgn0035145	MED14	GO:0016592	mediator complex
+FBgn0035145	MED14	GO:0016592	mediator complex
+FBgn0035145	MED14	GO:0016592	mediator complex
+FBgn0027592	MED15	GO:0016592	mediator complex
+FBgn0027592	MED15	GO:0016592	mediator complex
+FBgn0034707	MED16	GO:0016592	mediator complex
+FBgn0034707	MED16	GO:0016592	mediator complex
+FBgn0038578	MED17	GO:0016592	mediator complex
+FBgn0038578	MED17	GO:0016592	mediator complex
+FBgn0038578	MED17	GO:0016592	mediator complex
+FBgn0038578	MED17	GO:0016592	mediator complex
+FBgn0026873	MED18	GO:0016592	mediator complex
+FBgn0026873	MED18	GO:0016592	mediator complex
+FBgn0036761	MED19	GO:0016592	mediator complex
+FBgn0036761	MED19	GO:0016592	mediator complex
+FBgn0013531	MED20	GO:0016592	mediator complex
+FBgn0013531	MED20	GO:0016592	mediator complex
+FBgn0040020	MED21	GO:0016592	mediator complex
+FBgn0040020	MED21	GO:0016592	mediator complex
+FBgn0040339	MED22	GO:0016592	mediator complex
+FBgn0034795	MED23	GO:0016592	mediator complex
+FBgn0034795	MED23	GO:0016592	mediator complex
+FBgn0034795	MED23	GO:0016592	mediator complex
+FBgn0035851	MED24	GO:0016592	mediator complex
+FBgn0035851	MED24	GO:0016592	mediator complex
+FBgn0038760	MED25	GO:0016592	mediator complex
+FBgn0038760	MED25	GO:0016592	mediator complex
+FBgn0039923	MED26	GO:0016592	mediator complex
+FBgn0039923	MED26	GO:0016592	mediator complex
+FBgn0037359	MED27	GO:0016592	mediator complex
+FBgn0037359	MED27	GO:0016592	mediator complex
+FBgn0037359	MED27	GO:0016592	mediator complex
+FBgn0039337	MED28	GO:0016592	mediator complex
+FBgn0035149	MED30	GO:0016592	mediator complex
+FBgn0037262	MED31	GO:0016592	mediator complex
+FBgn0037262	MED31	GO:0016592	mediator complex
+FBgn0037262	MED31	GO:0016592	mediator complex
+FBgn0035754	MED4	GO:0016592	mediator complex
+FBgn0035754	MED4	GO:0016592	mediator complex
+FBgn0035754	MED4	GO:0016592	mediator complex
+FBgn0024330	MED6	GO:0016592	mediator complex
+FBgn0024330	MED6	GO:0016592	mediator complex
+FBgn0024330	MED6	GO:0016592	mediator complex
+FBgn0024330	MED6	GO:0016592	mediator complex
+FBgn0024330	MED6	GO:0016592	mediator complex
+FBgn0051390	MED7	GO:0016592	mediator complex
+FBgn0051390	MED7	GO:0016592	mediator complex
+FBgn0051390	MED7	GO:0016592	mediator complex
+FBgn0034503	MED8	GO:0016592	mediator complex
+FBgn0034503	MED8	GO:0016592	mediator complex
+FBgn0034503	MED8	GO:0016592	mediator complex
+FBgn0260401	MED9	GO:0016592	mediator complex
+FBgn0260401	MED9	GO:0016592	mediator complex
+FBgn0027378	MRG15	GO:0000123	histone acetyltransferase complex
+FBgn0027951	MTA1-like	GO:0000118	histone deacetylase complex
+FBgn0011648	Mad	GO:0005667	transcription factor complex
+FBgn0026326	Mad1	GO:0000776	kinetochore
+FBgn0002645	Map205	GO:0005875	microtubule associated complex
+FBgn0002645	Map205	GO:0005875	microtubule associated complex
+FBgn0010342	Map60	GO:0005875	microtubule associated complex
+FBgn0010342	Map60	GO:0005875	microtubule associated complex
+FBgn0015760	Map85	GO:0005875	microtubule associated complex
+FBgn0034282	Mapmodulin	GO:0005875	microtubule associated complex
+FBgn0024956	Mat1	GO:0032806	carboxy-terminal domain protein kinase complex
+FBgn0005536	Mbs	GO:0017023	myosin phosphatase complex
+FBgn0005536	Mbs	GO:0017023	myosin phosphatase complex
+FBgn0005536	Mbs	GO:0017023	myosin phosphatase complex
+FBgn0014861	Mcm2	GO:0042555	MCM complex
+FBgn0024332	Mcm3	GO:0042555	MCM complex
+FBgn0017577	Mcm5	GO:0042555	MCM complex
+FBgn0025815	Mcm6	GO:0042555	MCM complex
+FBgn0020633	Mcm7	GO:0042555	MCM complex
+FBgn0020633	Mcm7	GO:0005875	microtubule associated complex
+FBgn0004513	Mdr65	GO:0043190	ATP-binding cassette (ABC) transporter complex
+FBgn0011655	Med	GO:0005667	transcription factor complex
+FBgn0260856	Membrin	GO:0031201	SNARE complex
+FBgn0264695	Mhc	GO:0016459	myosin complex
+FBgn0026059	Mhcl	GO:0016459	myosin complex
+FBgn0026059	Mhcl	GO:0016459	myosin complex
+FBgn0039250	Mink	GO:0005874	microtubule
+FBgn0032940	Mio	GO:0005667	transcription factor complex
+FBgn0026060	Mipp2	GO:0031931	TORC1 complex
+FBgn0035725	Mis12	GO:0031262	Ndc80 complex
+FBgn0035725	Mis12	GO:0000776	kinetochore
+FBgn0035725	Mis12	GO:0000776	kinetochore
+FBgn0035725	Mis12	GO:0000776	kinetochore
+FBgn0035725	Mis12	GO:0000776	kinetochore
+FBgn0004687	Mlc-c	GO:0016459	myosin complex
+FBgn0004687	Mlc-c	GO:0016459	myosin complex
+FBgn0002772	Mlc1	GO:0016459	myosin complex
+FBgn0002773	Mlc2	GO:0016459	myosin complex
+FBgn0011659	Mlh1	GO:0032300	mismatch repair complex
+FBgn0263241	Mocs1	GO:0019008	molybdopterin synthase complex
+FBgn0039280	Mocs2	GO:0019008	molybdopterin synthase complex
+FBgn0039280	Mocs2	GO:0019008	molybdopterin synthase complex
+FBgn0011661	Moe	GO:0005884	actin filament
+FBgn0031640	Mon1	GO:0035658	Mon1-Ccz1 complex
+FBgn0260660	Mp	GO:0005581	collagen trimer
+FBgn0000063	Mps1	GO:0000776	kinetochore
+FBgn0033341	MrgBP	GO:0043189	H4/H2A histone acetyltransferase complex
+FBgn0263316	Mrp4	GO:0043190	ATP-binding cassette (ABC) transporter complex
+FBgn0261836	Msp300	GO:0008305	integrin complex
+FBgn0261836	Msp300	GO:0034993	LINC complex
+FBgn0261836	Msp300	GO:0005884	actin filament
+FBgn0086915	Mst77F	GO:0005874	microtubule
+FBgn0028479	Mtpalpha	GO:0005875	microtubule associated complex
+FBgn0002914	Myb	GO:0031523	Myb complex
+FBgn0002914	Myb	GO:0031523	Myb complex
+FBgn0002914	Myb	GO:0031523	Myb complex
+FBgn0263705	Myo10A	GO:0016459	myosin complex
+FBgn0040299	Myo28B1	GO:0016459	myosin complex
+FBgn0040299	Myo28B1	GO:0016459	myosin complex
+FBgn0086347	Myo31DF	GO:0016459	myosin complex
+FBgn0086347	Myo31DF	GO:0016459	myosin complex
+FBgn0010246	Myo61F	GO:0016459	myosin complex
+FBgn0010246	Myo61F	GO:0016459	myosin complex
+FBgn0267431	Myo81F	GO:0016459	myosin complex
+FBgn0267431	Myo81F	GO:0016459	myosin complex
+FBgn0039157	Myo95E	GO:0016459	myosin complex
+FBgn0039157	Myo95E	GO:0016459	myosin complex
+FBgn0027553	NELF-B	GO:0017053	transcriptional repressor complex
+FBgn0085434	NaCP60E	GO:0001518	voltage-gated sodium channel complex
+FBgn0086904	Nacalpha	GO:0005854	nascent polypeptide-associated complex
+FBgn0086904	Nacalpha	GO:0005854	nascent polypeptide-associated complex
+FBgn0010352	Nc73EF	GO:0005875	microtubule associated complex
+FBgn0030500	Ndc80	GO:0031262	Ndc80 complex
+FBgn0030500	Ndc80	GO:0000776	kinetochore
+FBgn0030500	Ndc80	GO:0000776	kinetochore
+FBgn0030500	Ndc80	GO:0000776	kinetochore
+FBgn0052177	Ndfip	GO:0000151	ubiquitin ligase complex
+FBgn0038872	Nelf-A	GO:0017053	transcriptional repressor complex
+FBgn0017430	Nelf-E	GO:0017053	transcriptional repressor complex
+FBgn0265416	Neto	GO:0008328	ionotropic glutamate receptor complex
+FBgn0053554	Nipped-A	GO:0000123	histone acetyltransferase complex
+FBgn0053554	Nipped-A	GO:0000123	histone acetyltransferase complex
+FBgn0053554	Nipped-A	GO:0005875	microtubule associated complex
+FBgn0026401	Nipped-B	GO:0008278	cohesin complex
+FBgn0026401	Nipped-B	GO:0008278	cohesin complex
+FBgn0026401	Nipped-B	GO:0032116	SMC loading complex
+FBgn0013305	Nmda1	GO:0017146	N-methyl-D-aspartate selective glutamate receptor complex
+FBgn0010399	Nmdar1	GO:0008328	ionotropic glutamate receptor complex
+FBgn0053513	Nmdar2	GO:0008328	ionotropic glutamate receptor complex
+FBgn0034523	Nnf1a	GO:0031262	Ndc80 complex
+FBgn0034523	Nnf1a	GO:0000776	kinetochore
+FBgn0034523	Nnf1a	GO:0031617	NMS complex
+FBgn0034523	Nnf1a	GO:0000776	kinetochore
+FBgn0051658	Nnf1b	GO:0031262	Ndc80 complex
+FBgn0051658	Nnf1b	GO:0000776	kinetochore
+FBgn0051658	Nnf1b	GO:0000776	kinetochore
+FBgn0051658	Nnf1b	GO:0031617	NMS complex
+FBgn0085436	Not1	GO:0030014	CCR4-NOT complex
+FBgn0260444	Not10	GO:0030014	CCR4-NOT complex
+FBgn0260444	Not10	GO:0030014	CCR4-NOT complex
+FBgn0034963	Not11	GO:0030014	CCR4-NOT complex
+FBgn0033029	Not3	GO:0030014	CCR4-NOT complex
+FBgn0030800	Nprl2	GO:0035859	Seh1-associated complex
+FBgn0036397	Nprl3	GO:0035859	Seh1-associated complex
+FBgn0031848	Nse1	GO:0030915	Smc5-Smc6 complex
+FBgn0031848	Nse1	GO:0030915	Smc5-Smc6 complex
+FBgn0031848	Nse1	GO:0030915	Smc5-Smc6 complex
+FBgn0032251	Nse4	GO:0030915	Smc5-Smc6 complex
+FBgn0266464	Nsf2	GO:0031201	SNARE complex
+FBgn0031886	Nuf2	GO:0031262	Ndc80 complex
+FBgn0031886	Nuf2	GO:0000776	kinetochore
+FBgn0031886	Nuf2	GO:0000776	kinetochore
+FBgn0031886	Nuf2	GO:0000776	kinetochore
+FBgn0031886	Nuf2	GO:0000776	kinetochore
+FBgn0027868	Nup107	GO:0031080	nuclear pore outer ring
+FBgn0027868	Nup107	GO:0000776	kinetochore
+FBgn0039004	Nup133	GO:0031080	nuclear pore outer ring
+FBgn0061200	Nup153	GO:0044613	nuclear pore central transport channel
+FBgn0262647	Nup160	GO:0031080	nuclear pore outer ring
+FBgn0031078	Nup205	GO:0044611	nuclear pore inner ring
+FBgn0010660	Nup214	GO:0005875	microtubule associated complex
+FBgn0039302	Nup358	GO:0005875	microtubule associated complex
+FBgn0039301	Nup37	GO:0031080	nuclear pore outer ring
+FBgn0038609	Nup43	GO:0031080	nuclear pore outer ring
+FBgn0033247	Nup44A	GO:0035859	Seh1-associated complex
+FBgn0034118	Nup62	GO:0044613	nuclear pore central transport channel
+FBgn0034310	Nup75	GO:0031080	nuclear pore outer ring
+FBgn0027537	Nup93-1	GO:0044615	nuclear pore nuclear basket
+FBgn0038274	Nup93-2	GO:0044615	nuclear pore nuclear basket
+FBgn0039120	Nup98-96	GO:0044613	nuclear pore central transport channel
+FBgn0023180	Orc6	GO:0031105	septin complex
+FBgn0023180	Orc6	GO:0000808	origin recognition complex
+FBgn0017561	Ork1	GO:0034705	potassium channel complex
+FBgn0265102	Oseg1	GO:0030991	intraciliary transport particle A
+FBgn0035317	Oseg2	GO:0030990	intraciliary transport particle
+FBgn0035317	Oseg2	GO:0030990	intraciliary transport particle
+FBgn0035264	Oseg4	GO:0030991	intraciliary transport particle A
+FBgn0032891	Oseg5	GO:0030992	intraciliary transport particle B
+FBgn0034452	Oseg6	GO:0030991	intraciliary transport particle A
+FBgn0031829	Osm6	GO:0030990	intraciliary transport particle
+FBgn0031829	Osm6	GO:0030992	intraciliary transport particle B
+FBgn0034277	OstDelta	GO:0008250	oligosaccharyltransferase complex
+FBgn0011336	OstStt3	GO:0008250	oligosaccharyltransferase complex
+FBgn0011336	OstStt3	GO:0008250	oligosaccharyltransferase complex
+FBgn0033352	PAN2	GO:0031251	PAN complex
+FBgn0027580	PCB	GO:0005875	microtubule associated complex
+FBgn0005655	PCNA	GO:0005875	microtubule associated complex
+FBgn0043578	PGRP-SB1	GO:0005875	microtubule associated complex
+FBgn0041197	PH4alpha-RP	GO:0016222	procollagen-proline 4-dioxygenase complex
+FBgn0039776	PH4alphaEFB	GO:0016222	procollagen-proline 4-dioxygenase complex
+FBgn0026190	PH4alphaMP	GO:0016222	procollagen-proline 4-dioxygenase complex
+FBgn0039780	PH4alphaNE1	GO:0016222	procollagen-proline 4-dioxygenase complex
+FBgn0039783	PH4alphaNE2	GO:0016222	procollagen-proline 4-dioxygenase complex
+FBgn0051017	PH4alphaNE3	GO:0016222	procollagen-proline 4-dioxygenase complex
+FBgn0051015	PH4alphaPV	GO:0016222	procollagen-proline 4-dioxygenase complex
+FBgn0051014	PH4alphaSG1	GO:0016222	procollagen-proline 4-dioxygenase complex
+FBgn0039779	PH4alphaSG2	GO:0016222	procollagen-proline 4-dioxygenase complex
+FBgn0265190	PIG-S	GO:0042765	GPI-anchor transamidase complex
+FBgn0044826	Pak3	GO:0031941	filamentous actin
+FBgn0067864	Patj	GO:0005875	microtubule associated complex
+FBgn0264810	Pburs	GO:0031395	bursicon neuropeptide hormone complex
+FBgn0264810	Pburs	GO:0031395	bursicon neuropeptide hormone complex
+FBgn0264962	Pcf11	GO:0005849	mRNA cleavage factor complex
+FBgn0267727	Pen	GO:0005875	microtubule associated complex
+FBgn0004401	Pep	GO:0005875	microtubule associated complex
+FBgn0003071	Pfk	GO:0005945	6-phosphofructokinase complex
+FBgn0004654	Pgd	GO:0031588	AMP-activated protein kinase complex
+FBgn0011754	PhKgamma	GO:0005964	phosphorylase kinase complex
+FBgn0011754	PhKgamma	GO:0005964	phosphorylase kinase complex
+FBgn0020622	Pi3K21B	GO:0005942	phosphatidylinositol 3-kinase complex
+FBgn0020622	Pi3K21B	GO:0005942	phosphatidylinositol 3-kinase complex
+FBgn0020622	Pi3K21B	GO:0005942	phosphatidylinositol 3-kinase complex
+FBgn0032455	Pih1D1	GO:0005875	microtubule associated complex
+FBgn0000273	Pka-C1	GO:0005952	cAMP-dependent protein kinase complex
+FBgn0000274	Pka-C2	GO:0005952	cAMP-dependent protein kinase complex
+FBgn0000489	Pka-C3	GO:0005952	cAMP-dependent protein kinase complex
+FBgn0259243	Pka-R1	GO:0005952	cAMP-dependent protein kinase complex
+FBgn0259243	Pka-R1	GO:0005952	cAMP-dependent protein kinase complex
+FBgn0022382	Pka-R2	GO:0005952	cAMP-dependent protein kinase complex
+FBgn0022382	Pka-R2	GO:0005952	cAMP-dependent protein kinase complex
+FBgn0022382	Pka-R2	GO:0005952	cAMP-dependent protein kinase complex
+FBgn0041195	Pkd2	GO:0034703	cation channel complex
+FBgn0031069	Pmp70	GO:0043190	ATP-binding cassette (ABC) transporter complex
+FBgn0011660	Pms2	GO:0005875	microtubule associated complex
+FBgn0011660	Pms2	GO:0032300	mismatch repair complex
+FBgn0032884	Pomp	GO:0000502	proteasome complex
+FBgn0036239	Pop2	GO:0030014	CCR4-NOT complex
+FBgn0260439	Pp2A-29B	GO:0008287	protein serine/threonine phosphatase complex
+FBgn0260439	Pp2A-29B	GO:0008287	protein serine/threonine phosphatase complex
+FBgn0003149	Prm	GO:0016459	myosin complex
+FBgn0263121	Prosalpha1	GO:0005839	proteasome core complex
+FBgn0263121	Prosalpha1	GO:0019773	proteasome core complex, alpha-subunit complex
+FBgn0263121	Prosalpha1	GO:0000502	proteasome complex
+FBgn0086134	Prosalpha2	GO:0005839	proteasome core complex
+FBgn0086134	Prosalpha2	GO:0019773	proteasome core complex, alpha-subunit complex
+FBgn0086134	Prosalpha2	GO:0000502	proteasome complex
+FBgn0086134	Prosalpha2	GO:0005839	proteasome core complex
+FBgn0261394	Prosalpha3	GO:0005839	proteasome core complex
+FBgn0261394	Prosalpha3	GO:0019773	proteasome core complex, alpha-subunit complex
+FBgn0261394	Prosalpha3	GO:0005875	microtubule associated complex
+FBgn0261394	Prosalpha3	GO:0000502	proteasome complex
+FBgn0261395	Prosalpha3T	GO:0019773	proteasome core complex, alpha-subunit complex
+FBgn0004066	Prosalpha4	GO:0005839	proteasome core complex
+FBgn0004066	Prosalpha4	GO:0019773	proteasome core complex, alpha-subunit complex
+FBgn0004066	Prosalpha4	GO:0005875	microtubule associated complex
+FBgn0004066	Prosalpha4	GO:0000502	proteasome complex
+FBgn0265606	Prosalpha4T1	GO:0019773	proteasome core complex, alpha-subunit complex
+FBgn0017556	Prosalpha4T2	GO:0019773	proteasome core complex, alpha-subunit complex
+FBgn0016697	Prosalpha5	GO:0005839	proteasome core complex
+FBgn0016697	Prosalpha5	GO:0019773	proteasome core complex, alpha-subunit complex
+FBgn0016697	Prosalpha5	GO:0000502	proteasome complex
+FBgn0250843	Prosalpha6	GO:0000502	proteasome complex
+FBgn0250843	Prosalpha6	GO:0019773	proteasome core complex, alpha-subunit complex
+FBgn0250843	Prosalpha6	GO:0005875	microtubule associated complex
+FBgn0250843	Prosalpha6	GO:0000502	proteasome complex
+FBgn0032492	Prosalpha6T	GO:0019773	proteasome core complex, alpha-subunit complex
+FBgn0023175	Prosalpha7	GO:0005839	proteasome core complex
+FBgn0023175	Prosalpha7	GO:0019773	proteasome core complex, alpha-subunit complex
+FBgn0023175	Prosalpha7	GO:0005875	microtubule associated complex
+FBgn0023175	Prosalpha7	GO:0000502	proteasome complex
+FBgn0010590	Prosbeta1	GO:0005839	proteasome core complex
+FBgn0010590	Prosbeta1	GO:0019774	proteasome core complex, beta-subunit complex
+FBgn0010590	Prosbeta1	GO:0000502	proteasome complex
+FBgn0023174	Prosbeta2	GO:0005839	proteasome core complex
+FBgn0023174	Prosbeta2	GO:0019774	proteasome core complex, beta-subunit complex
+FBgn0023174	Prosbeta2	GO:0000502	proteasome complex
+FBgn0029812	Prosbeta2R1	GO:0019774	proteasome core complex, beta-subunit complex
+FBgn0037296	Prosbeta2R2	GO:0005839	proteasome core complex
+FBgn0037296	Prosbeta2R2	GO:0019774	proteasome core complex, beta-subunit complex
+FBgn0026380	Prosbeta3	GO:0005839	proteasome core complex
+FBgn0026380	Prosbeta3	GO:0000502	proteasome complex
+FBgn0032596	Prosbeta4	GO:0005839	proteasome core complex
+FBgn0032596	Prosbeta4	GO:0000502	proteasome complex
+FBgn0031442	Prosbeta4R1	GO:0005839	proteasome core complex
+FBgn0031443	Prosbeta4R2	GO:0005839	proteasome core complex
+FBgn0029134	Prosbeta5	GO:0005839	proteasome core complex
+FBgn0029134	Prosbeta5	GO:0019774	proteasome core complex, beta-subunit complex
+FBgn0029134	Prosbeta5	GO:0000502	proteasome complex
+FBgn0034842	Prosbeta5R1	GO:0005839	proteasome core complex
+FBgn0034842	Prosbeta5R1	GO:0019774	proteasome core complex, beta-subunit complex
+FBgn0051742	Prosbeta5R2	GO:0000502	proteasome complex
+FBgn0051742	Prosbeta5R2	GO:0000502	proteasome complex
+FBgn0051742	Prosbeta5R2	GO:0019774	proteasome core complex, beta-subunit complex
+FBgn0002284	Prosbeta6	GO:0005839	proteasome core complex
+FBgn0002284	Prosbeta6	GO:0000502	proteasome complex
+FBgn0250746	Prosbeta7	GO:0005839	proteasome core complex
+FBgn0250746	Prosbeta7	GO:0000502	proteasome complex
+FBgn0261119	Prp19	GO:0000974	Prp19 complex
+FBgn0261119	Prp19	GO:0005875	microtubule associated complex
+FBgn0019947	Psn	GO:0070765	gamma-secretase complex
+FBgn0020912	Ptx1	GO:0005667	transcription factor complex
+FBgn0261987	Pxt	GO:0005875	microtubule associated complex
+FBgn0036624	RAF2	GO:0031519	PcG protein complex
+FBgn0029133	REG	GO:0008537	proteasome activator complex
+FBgn0021906	RFeSP	GO:0005875	microtubule associated complex
+FBgn0032906	RPA2	GO:0005662	DNA replication factor A complex
+FBgn0266421	RPA3	GO:0005662	DNA replication factor A complex
+FBgn0024941	RSG7	GO:0005834	heterotrimeric G-protein complex
+FBgn0010333	Rac1	GO:0031941	filamentous actin
+FBgn0020618	Rack1	GO:0005875	microtubule associated complex
+FBgn0026778	Rad1	GO:0030896	checkpoint clamp complex
+FBgn0025807	Rad9	GO:0030896	checkpoint clamp complex
+FBgn0020255	Ran	GO:0005875	microtubule associated complex
+FBgn0023510	Rbcn-3B	GO:0005834	heterotrimeric G-protein complex
+FBgn0015799	Rbf	GO:0031523	Myb complex
+FBgn0015799	Rbf	GO:0031523	Myb complex
+FBgn0038390	Rbf2	GO:0031523	Myb complex
+FBgn0038390	Rbf2	GO:0031523	Myb complex
+FBgn0262734	Rbp2	GO:0005875	microtubule associated complex
+FBgn0031047	Rcd-1	GO:0030014	CCR4-NOT complex
+FBgn0026378	Rep	GO:0005968	Rab-protein geranylgeranyltransferase complex
+FBgn0026378	Rep	GO:0005818	aster
+FBgn0026378	Rep	GO:0005968	Rab-protein geranylgeranyltransferase complex
+FBgn0032244	RfC3	GO:0005663	DNA replication factor C complex
+FBgn0032244	RfC3	GO:0005663	DNA replication factor C complex
+FBgn0032244	RfC3	GO:0005875	microtubule associated complex
+FBgn0028700	RfC38	GO:0005663	DNA replication factor C complex
+FBgn0028700	RfC38	GO:0005875	microtubule associated complex
+FBgn0260985	RfC4	GO:0005663	DNA replication factor C complex
+FBgn0260985	RfC4	GO:0005663	DNA replication factor C complex
+FBgn0260985	RfC4	GO:0005663	DNA replication factor C complex
+FBgn0260985	RfC4	GO:0005875	microtubule associated complex
+FBgn0087002	Rfabg	GO:0005875	microtubule associated complex
+FBgn0017550	Rga	GO:0030014	CCR4-NOT complex
+FBgn0035762	Rint1	GO:0070939	Dsl1p complex
+FBgn0003261	Rm62	GO:0005875	microtubule associated complex
+FBgn0015477	Rme-8	GO:0005875	microtubule associated complex
+FBgn0015477	Rme-8	GO:0031201	SNARE complex
+FBgn0011703	RnrL	GO:0005971	ribonucleoside-diphosphate reductase complex
+FBgn0011704	RnrS	GO:0005971	ribonucleoside-diphosphate reductase complex
+FBgn0011704	RnrS	GO:0005971	ribonucleoside-diphosphate reductase complex
+FBgn0010174	RpA-30	GO:0005662	DNA replication factor A complex
+FBgn0010173	RpA-70	GO:0005662	DNA replication factor A complex
+FBgn0010173	RpA-70	GO:0005662	DNA replication factor A complex
+FBgn0010173	RpA-70	GO:0005875	microtubule associated complex
+FBgn0010175	RpA-8	GO:0005662	DNA replication factor A complex
+FBgn0026373	RpII33	GO:0005875	microtubule associated complex
+FBgn0003941	RpL40	GO:0005875	microtubule associated complex
+FBgn0261593	RpS10b	GO:0005875	microtubule associated complex
+FBgn0003942	RpS27A	GO:0005875	microtubule associated complex
+FBgn0002622	RpS3	GO:0005875	microtubule associated complex
+FBgn0038277	RpS5b	GO:0005875	microtubule associated complex
+FBgn0015805	Rpd3	GO:0031523	Myb complex
+FBgn0015805	Rpd3	GO:0017053	transcriptional repressor complex
+FBgn0015805	Rpd3	GO:0017053	transcriptional repressor complex
+FBgn0028695	Rpn1	GO:0008540	proteasome regulatory particle, base subcomplex
+FBgn0028695	Rpn1	GO:0008540	proteasome regulatory particle, base subcomplex
+FBgn0028695	Rpn1	GO:0005838	proteasome regulatory particle
+FBgn0028695	Rpn1	GO:0005838	proteasome regulatory particle
+FBgn0028695	Rpn1	GO:0005838	proteasome regulatory particle
+FBgn0028695	Rpn1	GO:0005838	proteasome regulatory particle
+FBgn0028695	Rpn1	GO:0000502	proteasome complex
+FBgn0015283	Rpn10	GO:0005838	proteasome regulatory particle
+FBgn0015283	Rpn10	GO:0005838	proteasome regulatory particle
+FBgn0015283	Rpn10	GO:0008540	proteasome regulatory particle, base subcomplex
+FBgn0015283	Rpn10	GO:0005838	proteasome regulatory particle
+FBgn0015283	Rpn10	GO:0005838	proteasome regulatory particle
+FBgn0015283	Rpn10	GO:0000502	proteasome complex
+FBgn0028694	Rpn11	GO:0005838	proteasome regulatory particle
+FBgn0028694	Rpn11	GO:0005838	proteasome regulatory particle
+FBgn0028694	Rpn11	GO:0008541	proteasome regulatory particle, lid subcomplex
+FBgn0028694	Rpn11	GO:0005838	proteasome regulatory particle
+FBgn0028694	Rpn11	GO:0005875	microtubule associated complex
+FBgn0028694	Rpn11	GO:0000502	proteasome complex
+FBgn0028694	Rpn11	GO:0005838	proteasome regulatory particle
+FBgn0028693	Rpn12	GO:0008541	proteasome regulatory particle, lid subcomplex
+FBgn0028693	Rpn12	GO:0005838	proteasome regulatory particle
+FBgn0028693	Rpn12	GO:0005838	proteasome regulatory particle
+FBgn0028693	Rpn12	GO:0000502	proteasome complex
+FBgn0028693	Rpn12	GO:0000502	proteasome complex
+FBgn0036465	Rpn12R	GO:0005838	proteasome regulatory particle
+FBgn0036465	Rpn12R	GO:0005838	proteasome regulatory particle
+FBgn0033886	Rpn13	GO:0005838	proteasome regulatory particle
+FBgn0033886	Rpn13	GO:0008541	proteasome regulatory particle, lid subcomplex
+FBgn0033886	Rpn13	GO:0000502	proteasome complex
+FBgn0033886	Rpn13	GO:0000502	proteasome complex
+FBgn0029745	Rpn13R	GO:0008541	proteasome regulatory particle, lid subcomplex
+FBgn0028692	Rpn2	GO:0008540	proteasome regulatory particle, base subcomplex
+FBgn0028692	Rpn2	GO:0005838	proteasome regulatory particle
+FBgn0028692	Rpn2	GO:0005838	proteasome regulatory particle
+FBgn0028692	Rpn2	GO:0008540	proteasome regulatory particle, base subcomplex
+FBgn0028692	Rpn2	GO:0005838	proteasome regulatory particle
+FBgn0028692	Rpn2	GO:0005838	proteasome regulatory particle
+FBgn0028692	Rpn2	GO:0000502	proteasome complex
+FBgn0261396	Rpn3	GO:0008541	proteasome regulatory particle, lid subcomplex
+FBgn0261396	Rpn3	GO:0005838	proteasome regulatory particle
+FBgn0261396	Rpn3	GO:0005838	proteasome regulatory particle
+FBgn0261396	Rpn3	GO:0005838	proteasome regulatory particle
+FBgn0261396	Rpn3	GO:0005838	proteasome regulatory particle
+FBgn0261396	Rpn3	GO:0000502	proteasome complex
+FBgn0028690	Rpn5	GO:0005838	proteasome regulatory particle
+FBgn0028690	Rpn5	GO:0005838	proteasome regulatory particle
+FBgn0028690	Rpn5	GO:0008541	proteasome regulatory particle, lid subcomplex
+FBgn0028690	Rpn5	GO:0005838	proteasome regulatory particle
+FBgn0028690	Rpn5	GO:0005838	proteasome regulatory particle
+FBgn0028690	Rpn5	GO:0000502	proteasome complex
+FBgn0028689	Rpn6	GO:0008541	proteasome regulatory particle, lid subcomplex
+FBgn0028689	Rpn6	GO:0005838	proteasome regulatory particle
+FBgn0028689	Rpn6	GO:0005838	proteasome regulatory particle
+FBgn0028689	Rpn6	GO:0005838	proteasome regulatory particle
+FBgn0028689	Rpn6	GO:0005875	microtubule associated complex
+FBgn0028689	Rpn6	GO:0000502	proteasome complex
+FBgn0028688	Rpn7	GO:0008541	proteasome regulatory particle, lid subcomplex
+FBgn0028688	Rpn7	GO:0005838	proteasome regulatory particle
+FBgn0028688	Rpn7	GO:0005838	proteasome regulatory particle
+FBgn0028688	Rpn7	GO:0008541	proteasome regulatory particle, lid subcomplex
+FBgn0028688	Rpn7	GO:0005838	proteasome regulatory particle
+FBgn0028688	Rpn7	GO:0005838	proteasome regulatory particle
+FBgn0028688	Rpn7	GO:0005838	proteasome regulatory particle
+FBgn0028688	Rpn7	GO:0000502	proteasome complex
+FBgn0002787	Rpn8	GO:0000502	proteasome complex
+FBgn0002787	Rpn8	GO:0008541	proteasome regulatory particle, lid subcomplex
+FBgn0002787	Rpn8	GO:0005838	proteasome regulatory particle
+FBgn0002787	Rpn8	GO:0005838	proteasome regulatory particle
+FBgn0002787	Rpn8	GO:0005838	proteasome regulatory particle
+FBgn0002787	Rpn8	GO:0000502	proteasome complex
+FBgn0028691	Rpn9	GO:0008541	proteasome regulatory particle, lid subcomplex
+FBgn0028691	Rpn9	GO:0008541	proteasome regulatory particle, lid subcomplex
+FBgn0028691	Rpn9	GO:0005838	proteasome regulatory particle
+FBgn0028691	Rpn9	GO:0005838	proteasome regulatory particle
+FBgn0028691	Rpn9	GO:0005838	proteasome regulatory particle
+FBgn0028691	Rpn9	GO:0005838	proteasome regulatory particle
+FBgn0028691	Rpn9	GO:0000502	proteasome complex
+FBgn0028687	Rpt1	GO:0008540	proteasome regulatory particle, base subcomplex
+FBgn0028687	Rpt1	GO:0008540	proteasome regulatory particle, base subcomplex
+FBgn0028687	Rpt1	GO:0005838	proteasome regulatory particle
+FBgn0028687	Rpt1	GO:0005838	proteasome regulatory particle
+FBgn0028687	Rpt1	GO:0005838	proteasome regulatory particle
+FBgn0028687	Rpt1	GO:0005838	proteasome regulatory particle
+FBgn0028687	Rpt1	GO:0008540	proteasome regulatory particle, base subcomplex
+FBgn0015282	Rpt2	GO:0008540	proteasome regulatory particle, base subcomplex
+FBgn0015282	Rpt2	GO:0005838	proteasome regulatory particle
+FBgn0015282	Rpt2	GO:0005838	proteasome regulatory particle
+FBgn0015282	Rpt2	GO:0005838	proteasome regulatory particle
+FBgn0015282	Rpt2	GO:0005838	proteasome regulatory particle
+FBgn0015282	Rpt2	GO:0008540	proteasome regulatory particle, base subcomplex
+FBgn0028686	Rpt3	GO:0008540	proteasome regulatory particle, base subcomplex
+FBgn0028686	Rpt3	GO:0008540	proteasome regulatory particle, base subcomplex
+FBgn0028686	Rpt3	GO:0005838	proteasome regulatory particle
+FBgn0028686	Rpt3	GO:0005838	proteasome regulatory particle
+FBgn0028686	Rpt3	GO:0005838	proteasome regulatory particle
+FBgn0028686	Rpt3	GO:0005838	proteasome regulatory particle
+FBgn0028686	Rpt3	GO:0008540	proteasome regulatory particle, base subcomplex
+FBgn0037742	Rpt3R	GO:0000502	proteasome complex
+FBgn0037742	Rpt3R	GO:0008540	proteasome regulatory particle, base subcomplex
+FBgn0028685	Rpt4	GO:0008540	proteasome regulatory particle, base subcomplex
+FBgn0028685	Rpt4	GO:0008540	proteasome regulatory particle, base subcomplex
+FBgn0028685	Rpt4	GO:0005838	proteasome regulatory particle
+FBgn0028685	Rpt4	GO:0005838	proteasome regulatory particle
+FBgn0028685	Rpt4	GO:0005838	proteasome regulatory particle
+FBgn0028685	Rpt4	GO:0005875	microtubule associated complex
+FBgn0028685	Rpt4	GO:0008540	proteasome regulatory particle, base subcomplex
+FBgn0036224	Rpt4R	GO:0008540	proteasome regulatory particle, base subcomplex
+FBgn0028684	Rpt5	GO:0008540	proteasome regulatory particle, base subcomplex
+FBgn0028684	Rpt5	GO:0008540	proteasome regulatory particle, base subcomplex
+FBgn0028684	Rpt5	GO:0005838	proteasome regulatory particle
+FBgn0028684	Rpt5	GO:0005838	proteasome regulatory particle
+FBgn0028684	Rpt5	GO:0008540	proteasome regulatory particle, base subcomplex
+FBgn0028684	Rpt5	GO:0005838	proteasome regulatory particle
+FBgn0028684	Rpt5	GO:0005838	proteasome regulatory particle
+FBgn0028684	Rpt5	GO:0008540	proteasome regulatory particle, base subcomplex
+FBgn0020369	Rpt6	GO:0005838	proteasome regulatory particle
+FBgn0020369	Rpt6	GO:0005838	proteasome regulatory particle
+FBgn0020369	Rpt6	GO:0008540	proteasome regulatory particle, base subcomplex
+FBgn0020369	Rpt6	GO:0005838	proteasome regulatory particle
+FBgn0020369	Rpt6	GO:0005838	proteasome regulatory particle
+FBgn0020369	Rpt6	GO:0005875	microtubule associated complex
+FBgn0020369	Rpt6	GO:0008540	proteasome regulatory particle, base subcomplex
+FBgn0039788	Rpt6R	GO:0008540	proteasome regulatory particle, base subcomplex
+FBgn0039788	Rpt6R	GO:0005875	microtubule associated complex
+FBgn0260648	Rrp40	GO:0000178	exosome (RNase complex)
+FBgn0030789	Rrp45	GO:0000178	exosome (RNase complex)
+FBgn0011286	RyR	GO:0005875	microtubule associated complex
+FBgn0020616	SA	GO:0008278	cohesin complex
+FBgn0020616	SA	GO:0008278	cohesin complex
+FBgn0041781	SCAR	GO:0031209	SCAR complex
+FBgn0041781	SCAR	GO:0031941	filamentous actin
+FBgn0038303	SIDL	GO:0030008	TRAPP complex
+FBgn0037602	SLIRP2	GO:0035145	exon-exon junction complex
+FBgn0040283	SMC1	GO:0008278	cohesin complex
+FBgn0040283	SMC1	GO:0008278	cohesin complex
+FBgn0040283	SMC1	GO:0008278	cohesin complex
+FBgn0040283	SMC1	GO:0008278	cohesin complex
+FBgn0027783	SMC2	GO:0008278	cohesin complex
+FBgn0027783	SMC2	GO:0000796	condensin complex
+FBgn0027783	SMC2	GO:0000796	condensin complex
+FBgn0027783	SMC2	GO:0000796	condensin complex
+FBgn0027783	SMC2	GO:0005875	microtubule associated complex
+FBgn0027783	SMC2	GO:0000796	condensin complex
+FBgn0015615	SMC3	GO:0008278	cohesin complex
+FBgn0015615	SMC3	GO:0008278	cohesin complex
+FBgn0015615	SMC3	GO:0008280	cohesin core heterodimer
+FBgn0015615	SMC3	GO:0008278	cohesin complex
+FBgn0052438	SMC5	GO:0000796	condensin complex
+FBgn0052438	SMC5	GO:0030915	Smc5-Smc6 complex
+FBgn0036340	SRm160	GO:0035145	exon-exon junction complex
+FBgn0030788	Sap30	GO:0000118	histone deacetylase complex
+FBgn0011020	Sas-4	GO:0045298	tubulin complex
+FBgn0025802	Sbf	GO:0008023	transcription elongation factor complex
+FBgn0003330	Sce	GO:0008278	cohesin complex
+FBgn0032013	Scgalpha	GO:0016012	sarcoglycan complex
+FBgn0032013	Scgalpha	GO:0016012	sarcoglycan complex
+FBgn0032013	Scgalpha	GO:0016012	sarcoglycan complex
+FBgn0038042	Scgbeta	GO:0016012	sarcoglycan complex
+FBgn0038042	Scgbeta	GO:0016012	sarcoglycan complex
+FBgn0025391	Scgdelta	GO:0016012	sarcoglycan complex
+FBgn0025391	Scgdelta	GO:0016012	sarcoglycan complex
+FBgn0025391	Scgdelta	GO:0016012	sarcoglycan complex
+FBgn0025391	Scgdelta	GO:0016012	sarcoglycan complex
+FBgn0014028	SdhB	GO:0005875	microtubule associated complex
+FBgn0266673	Sec10	GO:0000145	exocyst
+FBgn0266673	Sec10	GO:0000145	exocyst
+FBgn0266673	Sec10	GO:0000145	exocyst
+FBgn0266673	Sec10	GO:0000145	exocyst
+FBgn0266673	Sec10	GO:0000145	exocyst
+FBgn0024509	Sec13	GO:0031080	nuclear pore outer ring
+FBgn0024509	Sec13	GO:0035859	Seh1-associated complex
+FBgn0266674	Sec15	GO:0000145	exocyst
+FBgn0266674	Sec15	GO:0000145	exocyst
+FBgn0266674	Sec15	GO:0000145	exocyst
+FBgn0266674	Sec15	GO:0000145	exocyst
+FBgn0266674	Sec15	GO:0000145	exocyst
+FBgn0260855	Sec22	GO:0031201	SNARE complex
+FBgn0266669	Sec3	GO:0000145	exocyst
+FBgn0266669	Sec3	GO:0000145	exocyst
+FBgn0266670	Sec5	GO:0000145	exocyst
+FBgn0266670	Sec5	GO:0000145	exocyst
+FBgn0266670	Sec5	GO:0000145	exocyst
+FBgn0266670	Sec5	GO:0000145	exocyst
+FBgn0266670	Sec5	GO:0000145	exocyst
+FBgn0266671	Sec6	GO:0000145	exocyst
+FBgn0266671	Sec6	GO:0000145	exocyst
+FBgn0266671	Sec6	GO:0000145	exocyst
+FBgn0266671	Sec6	GO:0000145	exocyst
+FBgn0266671	Sec6	GO:0000145	exocyst
+FBgn0035771	Sec63	GO:0005785	signal recognition particle receptor complex
+FBgn0266672	Sec8	GO:0000145	exocyst
+FBgn0266672	Sec8	GO:0000145	exocyst
+FBgn0266672	Sec8	GO:0000145	exocyst
+FBgn0266672	Sec8	GO:0000145	exocyst
+FBgn0266666	Sem1	GO:0000502	proteasome complex
+FBgn0266666	Sem1	GO:0000502	proteasome complex
+FBgn0011710	Sep1	GO:0031105	septin complex
+FBgn0011710	Sep1	GO:0005875	microtubule associated complex
+FBgn0011710	Sep1	GO:0031105	septin complex
+FBgn0011710	Sep1	GO:0031105	septin complex
+FBgn0014029	Sep2	GO:0031105	septin complex
+FBgn0014029	Sep2	GO:0005875	microtubule associated complex
+FBgn0014029	Sep2	GO:0031105	septin complex
+FBgn0014029	Sep2	GO:0031105	septin complex
+FBgn0026361	Sep5	GO:0005875	microtubule associated complex
+FBgn0265101	Sgt1	GO:0000776	kinetochore
+FBgn0265101	Sgt1	GO:0000776	kinetochore
+FBgn0003380	Sh	GO:0008076	voltage-gated potassium channel complex
+FBgn0003380	Sh	GO:0008076	voltage-gated potassium channel complex
+FBgn0003380	Sh	GO:0008076	voltage-gated potassium channel complex
+FBgn0262593	Shab	GO:0008076	voltage-gated potassium channel complex
+FBgn0262593	Shab	GO:0008076	voltage-gated potassium channel complex
+FBgn0005564	Shal	GO:0008076	voltage-gated potassium channel complex
+FBgn0005564	Shal	GO:0008076	voltage-gated potassium channel complex
+FBgn0003386	Shaw	GO:0008076	voltage-gated potassium channel complex
+FBgn0003386	Shaw	GO:0008076	voltage-gated potassium channel complex
+FBgn0085395	Shawl	GO:0008076	voltage-gated potassium channel complex
+FBgn0033935	Sin1	GO:0031932	TORC2 complex
+FBgn0022764	Sin3A	GO:0017053	transcriptional repressor complex
+FBgn0025637	SkpA	GO:0005875	microtubule associated complex
+FBgn0264978	Slh	GO:0031201	SNARE complex
+FBgn0025800	Smox	GO:0005667	transcription factor complex
+FBgn0265523	Smr	GO:0017053	transcriptional repressor complex
+FBgn0029006	Smurf	GO:0000151	ubiquitin ligase complex
+FBgn0266720	Snap24	GO:0031201	SNARE complex
+FBgn0011288	Snap25	GO:0031201	SNARE complex
+FBgn0011288	Snap25	GO:0031201	SNARE complex
+FBgn0011288	Snap25	GO:0031201	SNARE complex
+FBgn0034913	Snap29	GO:0031201	SNARE complex
+FBgn0031534	Snx1	GO:0030905	retromer complex, outer shell
+FBgn0038065	Snx3	GO:0030904	retromer complex
+FBgn0032005	Snx6	GO:0030905	retromer complex, outer shell
+FBgn0040623	Spase12	GO:0005787	signal peptidase complex
+FBgn0040623	Spase12	GO:0005787	signal peptidase complex
+FBgn0039172	Spase22-23	GO:0005787	signal peptidase complex
+FBgn0039172	Spase22-23	GO:0005787	signal peptidase complex
+FBgn0030306	Spase25	GO:0005787	signal peptidase complex
+FBgn0037025	Spc105R	GO:0000940	condensed chromosome outer kinetochore
+FBgn0087021	Spc25	GO:0031262	Ndc80 complex
+FBgn0087021	Spc25	GO:0000776	kinetochore
+FBgn0087021	Spc25	GO:0000776	kinetochore
+FBgn0087021	Spc25	GO:0031262	Ndc80 complex
+FBgn0087021	Spc25	GO:0000776	kinetochore
+FBgn0087021	Spc25	GO:0031262	Ndc80 complex
+FBgn0031549	Spindly	GO:0005874	microtubule
+FBgn0031549	Spindly	GO:0000776	kinetochore
+FBgn0033348	Spt	GO:0031941	filamentous actin
+FBgn0086532	Spt-I	GO:0017059	serine C-palmitoyltransferase complex
+FBgn0037981	Spt3	GO:0000123	histone acetyltransferase complex
+FBgn0037981	Spt3	GO:0000123	histone acetyltransferase complex
+FBgn0040273	Spt5	GO:0008023	transcription elongation factor complex
+FBgn0028982	Spt6	GO:0008023	transcription elongation factor complex
+FBgn0038320	Sra-1	GO:0031209	SCAR complex
+FBgn0011509	SrpRbeta	GO:0005785	signal recognition particle receptor complex
+FBgn0011509	SrpRbeta	GO:0005785	signal recognition particle receptor complex
+FBgn0003510	Sry-alpha	GO:0031941	filamentous actin
+FBgn0011016	SsRbeta	GO:0005875	microtubule associated complex
+FBgn0015300	Ssl	GO:0005956	protein kinase CK2 complex
+FBgn0037202	Ssl1	GO:0000439	core TFIIH complex
+FBgn0037202	Ssl1	GO:0000439	core TFIIH complex
+FBgn0003523	Ste	GO:0005956	protein kinase CK2 complex
+FBgn0044817	Ste12DOR	GO:0005956	protein kinase CK2 complex
+FBgn0044817	Ste12DOR	GO:0005956	protein kinase CK2 complex
+FBgn0053236	Ste:CG33236	GO:0005956	protein kinase CK2 complex
+FBgn0053236	Ste:CG33236	GO:0005956	protein kinase CK2 complex
+FBgn0053237	Ste:CG33237	GO:0005956	protein kinase CK2 complex
+FBgn0053237	Ste:CG33237	GO:0005956	protein kinase CK2 complex
+FBgn0053238	Ste:CG33238	GO:0005956	protein kinase CK2 complex
+FBgn0053238	Ste:CG33238	GO:0005956	protein kinase CK2 complex
+FBgn0053239	Ste:CG33239	GO:0005956	protein kinase CK2 complex
+FBgn0053239	Ste:CG33239	GO:0005956	protein kinase CK2 complex
+FBgn0053240	Ste:CG33240	GO:0005956	protein kinase CK2 complex
+FBgn0053240	Ste:CG33240	GO:0005956	protein kinase CK2 complex
+FBgn0053241	Ste:CG33241	GO:0005956	protein kinase CK2 complex
+FBgn0053241	Ste:CG33241	GO:0005956	protein kinase CK2 complex
+FBgn0053242	Ste:CG33242	GO:0005956	protein kinase CK2 complex
+FBgn0053242	Ste:CG33242	GO:0005956	protein kinase CK2 complex
+FBgn0053243	Ste:CG33243	GO:0005956	protein kinase CK2 complex
+FBgn0053243	Ste:CG33243	GO:0005956	protein kinase CK2 complex
+FBgn0053244	Ste:CG33244	GO:0005956	protein kinase CK2 complex
+FBgn0053244	Ste:CG33244	GO:0005956	protein kinase CK2 complex
+FBgn0053245	Ste:CG33245	GO:0005956	protein kinase CK2 complex
+FBgn0053245	Ste:CG33245	GO:0005956	protein kinase CK2 complex
+FBgn0053246	Ste:CG33246	GO:0005956	protein kinase CK2 complex
+FBgn0053246	Ste:CG33246	GO:0005956	protein kinase CK2 complex
+FBgn0053247	Ste:CG33247	GO:0005956	protein kinase CK2 complex
+FBgn0053247	Ste:CG33247	GO:0005956	protein kinase CK2 complex
+FBgn0259817	SteXh:CG42398	GO:0005956	protein kinase CK2 complex
+FBgn0265045	Strn-Mlck	GO:0005875	microtubule associated complex
+FBgn0004837	Su(H)	GO:0017053	transcriptional repressor complex
+FBgn0003582	Su(Ste)	GO:0005956	protein kinase CK2 complex
+FBgn0014037	Su(Tpl)	GO:0008023	transcription elongation factor complex
+FBgn0005355	Su(fu)	GO:0035301	Hedgehog signaling complex
+FBgn0005355	Su(fu)	GO:0035301	Hedgehog signaling complex
+FBgn0260397	Su(var)3-3	GO:0017053	transcriptional repressor complex
+FBgn0260397	Su(var)3-3	GO:0017053	transcriptional repressor complex
+FBgn0020887	Su(z)12	GO:0035097	histone methyltransferase complex
+FBgn0003660	Syb	GO:0031201	SNARE complex
+FBgn0037130	Syn1	GO:0016013	syntrophin complex
+FBgn0037130	Syn1	GO:0016013	syntrophin complex
+FBgn0037130	Syn1	GO:0016013	syntrophin complex
+FBgn0037130	Syn1	GO:0016013	syntrophin complex
+FBgn0037130	Syn1	GO:0016013	syntrophin complex
+FBgn0034135	Syn2	GO:0016013	syntrophin complex
+FBgn0034135	Syn2	GO:0016013	syntrophin complex
+FBgn0034135	Syn2	GO:0016013	syntrophin complex
+FBgn0034135	Syn2	GO:0016013	syntrophin complex
+FBgn0036341	Syx13	GO:0031201	SNARE complex
+FBgn0036341	Syx13	GO:0031201	SNARE complex
+FBgn0031106	Syx16	GO:0031201	SNARE complex
+FBgn0035540	Syx17	GO:0031201	SNARE complex
+FBgn0039212	Syx18	GO:0031201	SNARE complex
+FBgn0013343	Syx1A	GO:0031201	SNARE complex
+FBgn0013343	Syx1A	GO:0031201	SNARE complex
+FBgn0024980	Syx4	GO:0031201	SNARE complex
+FBgn0011708	Syx5	GO:0031201	SNARE complex
+FBgn0037084	Syx6	GO:0031201	SNARE complex
+FBgn0267849	Syx7	GO:0031201	SNARE complex
+FBgn0036643	Syx8	GO:0031201	SNARE complex
+FBgn0003676	T-cp1	GO:0005832	chaperonin-containing T-complex
+FBgn0003676	T-cp1	GO:0005875	microtubule associated complex
+FBgn0261014	TER94	GO:0000502	proteasome complex
+FBgn0261014	TER94	GO:0005875	microtubule associated complex
+FBgn0010416	TH1	GO:0017053	transcriptional repressor complex
+FBgn0028398	Taf10	GO:0000123	histone acetyltransferase complex
+FBgn0028398	Taf10	GO:0000123	histone acetyltransferase complex
+FBgn0022356	Taf105	GO:0000126	transcription factor TFIIIB complex
+FBgn0030365	Tango4	GO:0000974	Prp19 complex
+FBgn0033902	Tango7	GO:0005852	eukaryotic translation initiation factor 3 complex
+FBgn0033902	Tango7	GO:0005875	microtubule associated complex
+FBgn0033902	Tango7	GO:0043293	apoptosome
+FBgn0003687	Tbp	GO:0000126	transcription factor TFIIIB complex
+FBgn0037632	Tcp-1eta	GO:0005832	chaperonin-containing T-complex
+FBgn0037632	Tcp-1eta	GO:0005875	microtubule associated complex
+FBgn0027329	Tcp-1zeta	GO:0005832	chaperonin-containing T-complex
+FBgn0027329	Tcp-1zeta	GO:0005875	microtubule associated complex
+FBgn0037874	Tctp	GO:0045298	tubulin complex
+FBgn0028902	Tektin-A	GO:0005875	microtubule associated complex
+FBgn0035638	Tektin-C	GO:0005875	microtubule associated complex
+FBgn0004915	TfIIB	GO:0005667	transcription factor complex
+FBgn0004915	TfIIB	GO:0005667	transcription factor complex
+FBgn0033929	Tfb1	GO:0000439	core TFIIH complex
+FBgn0033929	Tfb1	GO:0000439	core TFIIH complex
+FBgn0031309	Tfb4	GO:0000439	core TFIIH complex
+FBgn0031309	Tfb4	GO:0000439	core TFIIH complex
+FBgn0265968	Tfb5	GO:0000439	core TFIIH complex
+FBgn0025352	Thiolase	GO:0005875	microtubule associated complex
+FBgn0027360	Tim10	GO:0005744	mitochondrial inner membrane presequence translocase complex
+FBgn0027360	Tim10	GO:0005744	mitochondrial inner membrane presequence translocase complex
+FBgn0036204	Tim13	GO:0005744	mitochondrial inner membrane presequence translocase complex
+FBgn0036204	Tim13	GO:0005744	mitochondrial inner membrane presequence translocase complex
+FBgn0036204	Tim13	GO:0005744	mitochondrial inner membrane presequence translocase complex
+FBgn0038018	Tim17a1	GO:0005744	mitochondrial inner membrane presequence translocase complex
+FBgn0037307	Tim17a2	GO:0005744	mitochondrial inner membrane presequence translocase complex
+FBgn0037307	Tim17a2	GO:0005744	mitochondrial inner membrane presequence translocase complex
+FBgn0037310	Tim17b1	GO:0005744	mitochondrial inner membrane presequence translocase complex
+FBgn0037310	Tim17b1	GO:0005744	mitochondrial inner membrane presequence translocase complex
+FBgn0020371	Tim17b2	GO:0005744	mitochondrial inner membrane presequence translocase complex
+FBgn0020371	Tim17b2	GO:0005744	mitochondrial inner membrane presequence translocase complex
+FBgn0020371	Tim17b2	GO:0005744	mitochondrial inner membrane presequence translocase complex
+FBgn0027359	Tim8	GO:0005744	mitochondrial inner membrane presequence translocase complex
+FBgn0027359	Tim8	GO:0005744	mitochondrial inner membrane presequence translocase complex
+FBgn0027359	Tim8	GO:0005744	mitochondrial inner membrane presequence translocase complex
+FBgn0027359	Tim8	GO:0005744	mitochondrial inner membrane presequence translocase complex
+FBgn0030480	Tim9a	GO:0005744	mitochondrial inner membrane presequence translocase complex
+FBgn0030480	Tim9a	GO:0005744	mitochondrial inner membrane presequence translocase complex
+FBgn0027358	Tim9b	GO:0005744	mitochondrial inner membrane presequence translocase complex
+FBgn0027358	Tim9b	GO:0005744	mitochondrial inner membrane presequence translocase complex
+FBgn0027358	Tim9b	GO:0005744	mitochondrial inner membrane presequence translocase complex
+FBgn0027358	Tim9b	GO:0005744	mitochondrial inner membrane presequence translocase complex
+FBgn0026080	Tip60	GO:0000123	histone acetyltransferase complex
+FBgn0003721	Tm1	GO:0031941	filamentous actin
+FBgn0036928	Tom20	GO:0005742	mitochondrial outer membrane translocase complex
+FBgn0036928	Tom20	GO:0005742	mitochondrial outer membrane translocase complex
+FBgn0016041	Tom40	GO:0005742	mitochondrial outer membrane translocase complex
+FBgn0016041	Tom40	GO:0005742	mitochondrial outer membrane translocase complex
+FBgn0033357	Tom7	GO:0005742	mitochondrial outer membrane translocase complex
+FBgn0032397	Tom70	GO:0005742	mitochondrial outer membrane translocase complex
+FBgn0032397	Tom70	GO:0005742	mitochondrial outer membrane translocase complex
+FBgn0004924	Top1	GO:0005875	microtubule associated complex
+FBgn0004924	Top1	GO:0031298	replication fork protection complex
+FBgn0010287	Trf	GO:0005667	transcription factor complex
+FBgn0261793	Trf2	GO:0005667	transcription factor complex
+FBgn0015834	Trip1	GO:0005852	eukaryotic translation initiation factor 3 complex
+FBgn0015834	Trip1	GO:0005852	eukaryotic translation initiation factor 3 complex
+FBgn0015834	Trip1	GO:0005852	eukaryotic translation initiation factor 3 complex
+FBgn0015834	Trip1	GO:0005875	microtubule associated complex
+FBgn0035934	TrpA1	GO:0034703	cation channel complex
+FBgn0032593	Trpgamma	GO:0034703	cation channel complex
+FBgn0032593	Trpgamma	GO:0034704	calcium channel complex
+FBgn0265194	Trpm	GO:0034703	cation channel complex
+FBgn0262516	Trpml	GO:0034703	cation channel complex
+FBgn0266724	Trs20	GO:0030008	TRAPP complex
+FBgn0266724	Trs20	GO:0030008	TRAPP complex
+FBgn0260861	Trs23	GO:0030008	TRAPP complex
+FBgn0260861	Trs23	GO:0030008	TRAPP complex
+FBgn0266723	Trs31	GO:0030008	TRAPP complex
+FBgn0266723	Trs31	GO:0030008	TRAPP complex
+FBgn0266722	Trs33	GO:0030008	TRAPP complex
+FBgn0266722	Trs33	GO:0030008	TRAPP complex
+FBgn0020653	Trxr-1	GO:0005875	microtubule associated complex
+FBgn0026317	Tsc1	GO:0033596	TSC1-TSC2 complex
+FBgn0035121	Tudor-SN	GO:0005875	microtubule associated complex
+FBgn0038271	UQCR-C1	GO:0017087	mitochondrial processing peptidase complex
+FBgn0038271	UQCR-C1	GO:0005875	microtubule associated complex
+FBgn0250814	UQCR-C2	GO:0005875	microtubule associated complex
+FBgn0029113	Uba2	GO:0031510	SUMO activating enzyme complex
+FBgn0086558	Ubi-p5E	GO:0005875	microtubule associated complex
+FBgn0003943	Ubi-p63E	GO:0005875	microtubule associated complex
+FBgn0030809	Ubr1	GO:0000151	ubiquitin ligase complex
+FBgn0010288	Uch	GO:0005875	microtubule associated complex
+FBgn0011327	Uch-L5	GO:0005838	proteasome regulatory particle
+FBgn0011327	Uch-L5	GO:0005838	proteasome regulatory particle
+FBgn0011327	Uch-L5	GO:0000502	proteasome complex
+FBgn0030370	Uch-L5R	GO:0005838	proteasome regulatory particle
+FBgn0036136	Ufd1-like	GO:0000502	proteasome complex
+FBgn0030354	Upf1	GO:0035145	exon-exon junction complex
+FBgn0035965	Use1	GO:0031201	SNARE complex
+FBgn0032216	Usp14	GO:0005875	microtubule associated complex
+FBgn0266186	Vamp7	GO:0031201	SNARE complex
+FBgn0266186	Vamp7	GO:0031201	SNARE complex
+FBgn0261241	Vps16A	GO:0030897	HOPS complex
+FBgn0261241	Vps16A	GO:0033263	CORVET complex
+FBgn0261241	Vps16A	GO:0030897	HOPS complex
+FBgn0261241	Vps16A	GO:0030897	HOPS complex
+FBgn0039702	Vps16B	GO:0030897	HOPS complex
+FBgn0039702	Vps16B	GO:0030897	HOPS complex
+FBgn0039702	Vps16B	GO:0033263	CORVET complex
+FBgn0014411	Vps26	GO:0030906	retromer complex, inner shell
+FBgn0031310	Vps29	GO:0030906	retromer complex, inner shell
+FBgn0039335	Vps33B	GO:0030897	HOPS complex
+FBgn0039335	Vps33B	GO:0030897	HOPS complex
+FBgn0039335	Vps33B	GO:0033263	CORVET complex
+FBgn0034708	Vps35	GO:0030906	retromer complex, inner shell
+FBgn0038593	Vps39	GO:0030897	HOPS complex
+FBgn0027605	Vps4	GO:1990621	Vps4-Vta1 complex
+FBgn0260862	Vti1	GO:0031201	SNARE complex
+FBgn0032030	Wdr82	GO:0035097	histone methyltransferase complex
+FBgn0011737	Wee1	GO:0005875	microtubule associated complex
+FBgn0261850	Xpd	GO:0000439	core TFIIH complex
+FBgn0261850	Xpd	GO:0000439	core TFIIH complex
+FBgn0260858	Ykt6	GO:0031201	SNARE complex
+FBgn0004045	Yp1	GO:0005875	microtubule associated complex
+FBgn0005391	Yp2	GO:0005875	microtubule associated complex
+FBgn0004047	Yp3	GO:0005875	microtubule associated complex
+FBgn0019912	Ypf1a	GO:0043564	Ku70:Ku80 complex
+FBgn0004643	Zw10	GO:0000776	kinetochore
+FBgn0004643	Zw10	GO:0000940	condensed chromosome outer kinetochore
+FBgn0004643	Zw10	GO:0000776	kinetochore
+FBgn0004643	Zw10	GO:1990423	RZZ complex
+FBgn0004643	Zw10	GO:0070939	Dsl1p complex
+FBgn0004643	Zw10	GO:0000776	kinetochore
+FBgn0061476	Zwilch	GO:1990423	RZZ complex
+FBgn0061476	Zwilch	GO:0000776	kinetochore
+FBgn0061476	Zwilch	GO:0000776	kinetochore
+FBgn0000014	abd-A	GO:0005667	transcription factor complex
+FBgn0000014	abd-A	GO:0005667	transcription factor complex
+FBgn0000022	ac	GO:0005667	transcription factor complex
+FBgn0013746	alien	GO:0008180	COP9 signalosome
+FBgn0013746	alien	GO:0008180	COP9 signalosome
+FBgn0013746	alien	GO:0008180	COP9 signalosome
+FBgn0013746	alien	GO:0008180	COP9 signalosome
+FBgn0013746	alien	GO:0008180	COP9 signalosome
+FBgn0010215	alpha-Cat	GO:0016342	catenin complex
+FBgn0010215	alpha-Cat	GO:0016342	catenin complex
+FBgn0030007	alpha-PheRS	GO:0009328	phenylalanine-tRNA ligase complex
+FBgn0250791	alphaSnap	GO:0031201	SNARE complex
+FBgn0087040	alphaTub67C	GO:0045298	tubulin complex
+FBgn0087040	alphaTub67C	GO:0005874	microtubule
+FBgn0087040	alphaTub67C	GO:0005874	microtubule
+FBgn0087040	alphaTub67C	GO:0005874	microtubule
+FBgn0003884	alphaTub84B	GO:0045298	tubulin complex
+FBgn0003884	alphaTub84B	GO:0005874	microtubule
+FBgn0003884	alphaTub84B	GO:0005874	microtubule
+FBgn0003885	alphaTub84D	GO:0005874	microtubule
+FBgn0003885	alphaTub84D	GO:0045298	tubulin complex
+FBgn0003885	alphaTub84D	GO:0005874	microtubule
+FBgn0003885	alphaTub84D	GO:0005874	microtubule
+FBgn0003885	alphaTub84D	GO:0005874	microtubule
+FBgn0003886	alphaTub85E	GO:0005874	microtubule
+FBgn0003886	alphaTub85E	GO:0045298	tubulin complex
+FBgn0003886	alphaTub85E	GO:0005874	microtubule
+FBgn0003886	alphaTub85E	GO:0005874	microtubule
+FBgn0004372	aly	GO:0017053	transcriptional repressor complex
+FBgn0031458	aph-1	GO:0070765	gamma-secretase complex
+FBgn0000117	arm	GO:0016342	catenin complex
+FBgn0000117	arm	GO:0016342	catenin complex
+FBgn0000117	arm	GO:0016342	catenin complex
+FBgn0000117	arm	GO:0005667	transcription factor complex
+FBgn0000117	arm	GO:0030877	beta-catenin destruction complex
+FBgn0000117	arm	GO:0016342	catenin complex
+FBgn0029094	asf1	GO:0035059	RCAF complex
+FBgn0029094	asf1	GO:0035059	RCAF complex
+FBgn0029094	asf1	GO:0017053	transcriptional repressor complex
+FBgn0000140	asp	GO:0005875	microtubule associated complex
+FBgn0000140	asp	GO:0005875	microtubule associated complex
+FBgn0000140	asp	GO:0005875	microtubule associated complex
+FBgn0020407	asun	GO:0032039	integrator complex
+FBgn0000146	aub	GO:0005875	microtubule associated complex
+FBgn0024227	aurB	GO:0000776	kinetochore
+FBgn0024227	aurB	GO:0000776	kinetochore
+FBgn0032104	aust	GO:0000776	kinetochore
+FBgn0000150	awd	GO:0005874	microtubule
+FBgn0000150	awd	GO:0005874	microtubule
+FBgn0000150	awd	GO:0005875	microtubule associated complex
+FBgn0011300	babo	GO:0048179	activin receptor complex
+FBgn0011300	babo	GO:0048179	activin receptor complex
+FBgn0014127	barr	GO:0000796	condensin complex
+FBgn0014127	barr	GO:0000796	condensin complex
+FBgn0014127	barr	GO:0000796	condensin complex
+FBgn0014127	barr	GO:0000796	condensin complex
+FBgn0014127	barr	GO:0000796	condensin complex
+FBgn0014127	barr	GO:0000796	condensin complex
+FBgn0014127	barr	GO:0000796	condensin complex
+FBgn0263231	bel	GO:0005875	microtubule associated complex
+FBgn0039175	beta-PheRS	GO:0009328	phenylalanine-tRNA ligase complex
+FBgn0003887	betaTub56D	GO:0005874	microtubule
+FBgn0003887	betaTub56D	GO:0005874	microtubule
+FBgn0003887	betaTub56D	GO:0005874	microtubule
+FBgn0003888	betaTub60D	GO:0045298	tubulin complex
+FBgn0003888	betaTub60D	GO:0005874	microtubule
+FBgn0003888	betaTub60D	GO:0005874	microtubule
+FBgn0003888	betaTub60D	GO:0005874	microtubule
+FBgn0003888	betaTub60D	GO:0005874	microtubule
+FBgn0003889	betaTub85D	GO:0045298	tubulin complex
+FBgn0003889	betaTub85D	GO:0005874	microtubule
+FBgn0003889	betaTub85D	GO:0005874	microtubule
+FBgn0003889	betaTub85D	GO:0005874	microtubule
+FBgn0003889	betaTub85D	GO:0005874	microtubule
+FBgn0003890	betaTub97EF	GO:0005874	microtubule
+FBgn0003890	betaTub97EF	GO:0005874	microtubule
+FBgn0003890	betaTub97EF	GO:0005874	microtubule
+FBgn0028970	betaggt-II	GO:0005968	Rab-protein geranylgeranyltransferase complex
+FBgn0000181	bic	GO:0005854	nascent polypeptide-associated complex
+FBgn0000181	bic	GO:0005854	nascent polypeptide-associated complex
+FBgn0000181	bic	GO:0005875	microtubule associated complex
+FBgn0045759	bin	GO:0005667	transcription factor complex
+FBgn0004133	blow	GO:0002102	podosome
+FBgn0038387	blp	GO:0005744	mitochondrial inner membrane presequence translocase complex
+FBgn0011211	blw	GO:0005875	microtubule associated complex
+FBgn0004389	bnk	GO:0005884	actin filament
+FBgn0004389	bnk	GO:0005884	actin filament
+FBgn0032105	borr	GO:0000776	kinetochore
+FBgn0261787	bru	GO:0030008	TRAPP complex
+FBgn0032679	bsf	GO:0034518	RNA cap binding complex
+FBgn0023096	btv	GO:0005875	microtubule associated complex
+FBgn0045862	btz	GO:0035145	exon-exon junction complex
+FBgn0000241	bw	GO:0043190	ATP-binding cassette (ABC) transporter complex
+FBgn0028525	c(2)M	GO:0008278	cohesin complex
+FBgn0263111	cac	GO:0005891	voltage-gated calcium channel complex
+FBgn0263111	cac	GO:0005891	voltage-gated calcium channel complex
+FBgn0263111	cac	GO:0005891	voltage-gated calcium channel complex
+FBgn0263111	cac	GO:0005891	voltage-gated calcium channel complex
+FBgn0038478	cal1	GO:0000776	kinetochore
+FBgn0000256	capu	GO:0005884	actin filament
+FBgn0000257	car	GO:0030897	HOPS complex
+FBgn0000257	car	GO:0033263	CORVET complex
+FBgn0000257	car	GO:0030897	HOPS complex
+FBgn0000257	car	GO:0030897	HOPS complex
+FBgn0029093	cathD	GO:0005875	microtubule associated complex
+FBgn0033842	cbc	GO:0005849	mRNA cleavage factor complex
+FBgn0033842	cbc	GO:0000214	tRNA-intron endonuclease complex
+FBgn0030657	cerv	GO:0030915	Smc5-Smc6 complex
+FBgn0021760	chb	GO:0005875	microtubule associated complex
+FBgn0021760	chb	GO:0000776	kinetochore
+FBgn0014141	cher	GO:0005884	actin filament
+FBgn0004859	ci	GO:0035301	Hedgehog signaling complex
+FBgn0004859	ci	GO:0035301	Hedgehog signaling complex
+FBgn0040477	cid	GO:0000776	kinetochore
+FBgn0040477	cid	GO:0000776	kinetochore
+FBgn0000317	ck	GO:0016459	myosin complex
+FBgn0000317	ck	GO:0031941	filamentous actin
+FBgn0034087	clu	GO:0005852	eukaryotic translation initiation factor 3 complex
+FBgn0040232	cmet	GO:0000776	kinetochore
+FBgn0040232	cmet	GO:0000776	kinetochore
+FBgn0040232	cmet	GO:0000940	condensed chromosome outer kinetochore
+FBgn0040232	cmet	GO:0005875	microtubule associated complex
+FBgn0013765	cnn	GO:0016459	myosin complex
+FBgn0013765	cnn	GO:0005875	microtubule associated complex
+FBgn0000352	cos	GO:0005875	microtubule associated complex
+FBgn0000352	cos	GO:0035301	Hedgehog signaling complex
+FBgn0000352	cos	GO:0035301	Hedgehog signaling complex
+FBgn0034577	cpa	GO:0008290	F-actin capping protein complex
+FBgn0034577	cpa	GO:0005875	microtubule associated complex
+FBgn0034577	cpa	GO:0008290	F-actin capping protein complex
+FBgn0011570	cpb	GO:0008290	F-actin capping protein complex
+FBgn0011570	cpb	GO:0008290	F-actin capping protein complex
+FBgn0011570	cpb	GO:0008290	F-actin capping protein complex
+FBgn0014143	croc	GO:0005667	transcription factor complex
+FBgn0000384	cta	GO:0005834	heterotrimeric G-protein complex
+FBgn0000384	cta	GO:0005834	heterotrimeric G-protein complex
+FBgn0000384	cta	GO:0005834	heterotrimeric G-protein complex
+FBgn0000384	cta	GO:0005834	heterotrimeric G-protein complex
+FBgn0261808	cu	GO:0030014	CCR4-NOT complex
+FBgn0000392	cup	GO:0005875	microtubule associated complex
+FBgn0023094	cyc	GO:0005667	transcription factor complex
+FBgn0028382	cyp33	GO:0000974	Prp19 complex
+FBgn0262029	d	GO:0016459	myosin complex
+FBgn0262029	d	GO:0016459	myosin complex
+FBgn0262029	d	GO:0016459	myosin complex
+FBgn0267821	da	GO:0005667	transcription factor complex
+FBgn0036038	defl	GO:0032039	integrator complex
+FBgn0032390	dgt2	GO:0005875	microtubule associated complex
+FBgn0034569	dgt3	GO:0005875	microtubule associated complex
+FBgn0026085	dgt4	GO:0005875	microtubule associated complex
+FBgn0033740	dgt5	GO:0005875	microtubule associated complex
+FBgn0039638	dgt6	GO:0005875	microtubule associated complex
+FBgn0011202	dia	GO:0005884	actin filament
+FBgn0261397	didum	GO:0016459	myosin complex
+FBgn0261397	didum	GO:0016459	myosin complex
+FBgn0261397	didum	GO:0016459	myosin complex
+FBgn0261397	didum	GO:0016459	myosin complex
+FBgn0030891	dik	GO:0000123	histone acetyltransferase complex
+FBgn0030891	dik	GO:0000123	histone acetyltransferase complex
+FBgn0030891	dik	GO:0000123	histone acetyltransferase complex
+FBgn0020306	dom	GO:0000123	histone acetyltransferase complex
+FBgn0000482	dor	GO:0030897	HOPS complex
+FBgn0000482	dor	GO:0033263	CORVET complex
+FBgn0000482	dor	GO:0030897	HOPS complex
+FBgn0000482	dor	GO:0030897	HOPS complex
+FBgn0015929	dpa	GO:0042555	MCM complex
+FBgn0032198	eEF1delta	GO:0005853	eukaryotic translation elongation factor 1 complex
+FBgn0032198	eEF1delta	GO:0005853	eukaryotic translation elongation factor 1 complex
+FBgn0032198	eEF1delta	GO:0005853	eukaryotic translation elongation factor 1 complex
+FBgn0032198	eEF1delta	GO:0005875	microtubule associated complex
+FBgn0261609	eIF-2alpha	GO:0005850	eukaryotic translation initiation factor 2 complex
+FBgn0261609	eIF-2alpha	GO:0005850	eukaryotic translation initiation factor 2 complex
+FBgn0261609	eIF-2alpha	GO:0005850	eukaryotic translation initiation factor 2 complex
+FBgn0261609	eIF-2alpha	GO:0005850	eukaryotic translation initiation factor 2 complex
+FBgn0261609	eIF-2alpha	GO:0005851	eukaryotic translation initiation factor 2B complex
+FBgn0261609	eIF-2alpha	GO:0005875	microtubule associated complex
+FBgn0004926	eIF-2beta	GO:0005850	eukaryotic translation initiation factor 2 complex
+FBgn0004926	eIF-2beta	GO:0005850	eukaryotic translation initiation factor 2 complex
+FBgn0004926	eIF-2beta	GO:0005875	microtubule associated complex
+FBgn0022023	eIF-3p40	GO:0005852	eukaryotic translation initiation factor 3 complex
+FBgn0022023	eIF-3p40	GO:0005852	eukaryotic translation initiation factor 3 complex
+FBgn0040227	eIF-3p66	GO:0005852	eukaryotic translation initiation factor 3 complex
+FBgn0040227	eIF-3p66	GO:0005852	eukaryotic translation initiation factor 3 complex
+FBgn0040227	eIF-3p66	GO:0005852	eukaryotic translation initiation factor 3 complex
+FBgn0015218	eIF-4E	GO:0016281	eukaryotic translation initiation factor 4F complex
+FBgn0015218	eIF-4E	GO:0016281	eukaryotic translation initiation factor 4F complex
+FBgn0015218	eIF-4E	GO:0016281	eukaryotic translation initiation factor 4F complex
+FBgn0015218	eIF-4E	GO:0016281	eukaryotic translation initiation factor 4F complex
+FBgn0015218	eIF-4E	GO:0016281	eukaryotic translation initiation factor 4F complex
+FBgn0015218	eIF-4E	GO:0005875	microtubule associated complex
+FBgn0001942	eIF-4a	GO:0016281	eukaryotic translation initiation factor 4F complex
+FBgn0001942	eIF-4a	GO:0016281	eukaryotic translation initiation factor 4F complex
+FBgn0001942	eIF-4a	GO:0005875	microtubule associated complex
+FBgn0039726	eIF2B-alpha	GO:0005851	eukaryotic translation initiation factor 2B complex
+FBgn0039726	eIF2B-alpha	GO:0005851	eukaryotic translation initiation factor 2B complex
+FBgn0039726	eIF2B-alpha	GO:0005851	eukaryotic translation initiation factor 2B complex
+FBgn0024996	eIF2B-beta	GO:0005851	eukaryotic translation initiation factor 2B complex
+FBgn0024996	eIF2B-beta	GO:0005851	eukaryotic translation initiation factor 2B complex
+FBgn0024996	eIF2B-beta	GO:0005851	eukaryotic translation initiation factor 2B complex
+FBgn0024996	eIF2B-beta	GO:0005851	eukaryotic translation initiation factor 2B complex
+FBgn0034858	eIF2B-delta	GO:0005851	eukaryotic translation initiation factor 2B complex
+FBgn0034858	eIF2B-delta	GO:0005851	eukaryotic translation initiation factor 2B complex
+FBgn0034858	eIF2B-delta	GO:0005851	eukaryotic translation initiation factor 2B complex
+FBgn0034858	eIF2B-delta	GO:0005851	eukaryotic translation initiation factor 2B complex
+FBgn0023512	eIF2B-epsilon	GO:0005851	eukaryotic translation initiation factor 2B complex
+FBgn0023512	eIF2B-epsilon	GO:0005851	eukaryotic translation initiation factor 2B complex
+FBgn0034029	eIF2B-gamma	GO:0005851	eukaryotic translation initiation factor 2B complex
+FBgn0034029	eIF2B-gamma	GO:0005851	eukaryotic translation initiation factor 2B complex
+FBgn0034029	eIF2B-gamma	GO:0005851	eukaryotic translation initiation factor 2B complex
+FBgn0034029	eIF2B-gamma	GO:0005851	eukaryotic translation initiation factor 2B complex
+FBgn0037249	eIF3-S10	GO:0005852	eukaryotic translation initiation factor 3 complex
+FBgn0037249	eIF3-S10	GO:0005852	eukaryotic translation initiation factor 3 complex
+FBgn0037249	eIF3-S10	GO:0005852	eukaryotic translation initiation factor 3 complex
+FBgn0034258	eIF3-S8	GO:0005852	eukaryotic translation initiation factor 3 complex
+FBgn0034258	eIF3-S8	GO:0005852	eukaryotic translation initiation factor 3 complex
+FBgn0034237	eIF3-S9	GO:0005852	eukaryotic translation initiation factor 3 complex
+FBgn0034237	eIF3-S9	GO:0005852	eukaryotic translation initiation factor 3 complex
+FBgn0029629	eIF3ga	GO:0005852	eukaryotic translation initiation factor 3 complex
+FBgn0029629	eIF3ga	GO:0005852	eukaryotic translation initiation factor 3 complex
+FBgn0038796	eIF3gb	GO:0005852	eukaryotic translation initiation factor 3 complex
+FBgn0038796	eIF3gb	GO:0005852	eukaryotic translation initiation factor 3 complex
+FBgn0037573	eIF4AIII	GO:0016281	eukaryotic translation initiation factor 4F complex
+FBgn0037573	eIF4AIII	GO:0016281	eukaryotic translation initiation factor 4F complex
+FBgn0265089	eIF4E-3	GO:0016281	eukaryotic translation initiation factor 4F complex
+FBgn0265089	eIF4E-3	GO:0016281	eukaryotic translation initiation factor 4F complex
+FBgn0035709	eIF4E-4	GO:0016281	eukaryotic translation initiation factor 4F complex
+FBgn0035709	eIF4E-4	GO:0016281	eukaryotic translation initiation factor 4F complex
+FBgn0035709	eIF4E-4	GO:0016281	eukaryotic translation initiation factor 4F complex
+FBgn0035823	eIF4E-5	GO:0016281	eukaryotic translation initiation factor 4F complex
+FBgn0035823	eIF4E-5	GO:0016281	eukaryotic translation initiation factor 4F complex
+FBgn0039622	eIF4E-6	GO:0016281	eukaryotic translation initiation factor 4F complex
+FBgn0040368	eIF4E-7	GO:0016281	eukaryotic translation initiation factor 4F complex
+FBgn0040368	eIF4E-7	GO:0016281	eukaryotic translation initiation factor 4F complex
+FBgn0023213	eIF4G	GO:0016281	eukaryotic translation initiation factor 4F complex
+FBgn0023213	eIF4G	GO:0016281	eukaryotic translation initiation factor 4F complex
+FBgn0260634	eIF4G2	GO:0016281	eukaryotic translation initiation factor 4F complex
+FBgn0036974	eRF1	GO:0018444	translation release factor complex
+FBgn0000535	eag	GO:0008076	voltage-gated potassium channel complex
+FBgn0000535	eag	GO:0008076	voltage-gated potassium channel complex
+FBgn0000535	eag	GO:0008076	voltage-gated potassium channel complex
+FBgn0263933	ebi	GO:0017053	transcriptional repressor complex
+FBgn0263933	ebi	GO:0017053	transcriptional repressor complex
+FBgn0011217	eff	GO:0005875	microtubule associated complex
+FBgn0034975	enok	GO:0000123	histone acetyltransferase complex
+FBgn0027496	epsilonCOP	GO:0005875	microtubule associated complex
+FBgn0000588	esc	GO:0035097	histone methyltransferase complex
+FBgn0000611	exd	GO:0005667	transcription factor complex
+FBgn0000611	exd	GO:0005667	transcription factor complex
+FBgn0000611	exd	GO:0005667	transcription factor complex
+FBgn0005558	ey	GO:0005667	transcription factor complex
+FBgn0000625	eyg	GO:0005667	transcription factor complex
+FBgn0262111	f	GO:0031941	filamentous actin
+FBgn0037913	fabp	GO:0005875	microtubule associated complex
+FBgn0033859	fand	GO:0000974	Prp19 complex
+FBgn0039937	fd102C	GO:0005667	transcription factor complex
+FBgn0031086	fd19B	GO:0005667	transcription factor complex
+FBgn0264954	fd3F	GO:0005667	transcription factor complex
+FBgn0004896	fd59A	GO:0005667	transcription factor complex
+FBgn0004895	fd64A	GO:0005667	transcription factor complex
+FBgn0036134	fd68A	GO:0005667	transcription factor complex
+FBgn0004897	fd96Ca	GO:0005667	transcription factor complex
+FBgn0004898	fd96Cb	GO:0005667	transcription factor complex
+FBgn0000659	fkh	GO:0005667	transcription factor complex
+FBgn0038197	foxo	GO:0005667	transcription factor complex
+FBgn0001079	fu	GO:0035301	Hedgehog signaling complex
+FBgn0001079	fu	GO:0035301	Hedgehog signaling complex
+FBgn0259108	futsch	GO:0005875	microtubule associated complex
+FBgn0259108	futsch	GO:0005875	microtubule associated complex
+FBgn0259108	futsch	GO:0005875	microtubule associated complex
+FBgn0259108	futsch	GO:0005875	microtubule associated complex
+FBgn0259108	futsch	GO:0005874	microtubule
+FBgn0024689	fws	GO:0017119	Golgi transport complex
+FBgn0001086	fzy	GO:0000776	kinetochore
+FBgn0001086	fzy	GO:0000776	kinetochore
+FBgn0028552	gammaSnap1	GO:0031201	SNARE complex
+FBgn0266721	gammaSnap2	GO:0031201	SNARE complex
+FBgn0260639	gammaTub23C	GO:0005874	microtubule
+FBgn0260639	gammaTub23C	GO:0045298	tubulin complex
+FBgn0260639	gammaTub23C	GO:0005874	microtubule
+FBgn0260639	gammaTub23C	GO:0005874	microtubule
+FBgn0260639	gammaTub23C	GO:0000930	gamma-tubulin complex
+FBgn0260639	gammaTub23C	GO:0000930	gamma-tubulin complex
+FBgn0260639	gammaTub23C	GO:0005874	microtubule
+FBgn0010097	gammaTub37C	GO:0005874	microtubule
+FBgn0010097	gammaTub37C	GO:0005874	microtubule
+FBgn0010097	gammaTub37C	GO:0045298	tubulin complex
+FBgn0010097	gammaTub37C	GO:0005874	microtubule
+FBgn0010097	gammaTub37C	GO:0005874	microtubule
+FBgn0010097	gammaTub37C	GO:0005875	microtubule associated complex
+FBgn0261703	gce	GO:0005667	transcription factor complex
+FBgn0266124	ghi	GO:0017059	serine C-palmitoyltransferase complex
+FBgn0005198	gig	GO:0033596	TSC1-TSC2 complex
+FBgn0005198	gig	GO:0033596	TSC1-TSC2 complex
+FBgn0015391	glu	GO:0000796	condensin complex
+FBgn0015391	glu	GO:0000796	condensin complex
+FBgn0015391	glu	GO:0000796	condensin complex
+FBgn0015391	glu	GO:0000796	condensin complex
+FBgn0015391	glu	GO:0000796	condensin complex
+FBgn0015391	glu	GO:0000796	condensin complex
+FBgn0015391	glu	GO:0000796	condensin complex
+FBgn0015391	glu	GO:0000796	condensin complex
+FBgn0015391	glu	GO:0000796	condensin complex
+FBgn0001148	gsb	GO:0005667	transcription factor complex
+FBgn0001147	gsb-n	GO:0005667	transcription factor complex
+FBgn0029082	hbs	GO:0070765	gamma-secretase complex
+FBgn0263395	hppy	GO:0031931	TORC1 complex
+FBgn0263395	hppy	GO:0031931	TORC1 complex
+FBgn0263395	hppy	GO:0031931	TORC1 complex
+FBgn0001235	hth	GO:0005667	transcription factor complex
+FBgn0001235	hth	GO:0005667	transcription factor complex
+FBgn0263391	hts	GO:0005884	actin filament
+FBgn0086693	iav	GO:0034703	cation channel complex
+FBgn0029079	icln	GO:0034715	pICln-Sm protein complex
+FBgn0001250	if	GO:0008305	integrin complex
+FBgn0001250	if	GO:0008305	integrin complex
+FBgn0001250	if	GO:0008305	integrin complex
+FBgn0001250	if	GO:0008305	integrin complex
+FBgn0001250	if	GO:0008305	integrin complex
+FBgn0086657	ik2	GO:0008385	IkappaB kinase complex
+FBgn0004784	inaC	GO:0016027	inaD signaling complex
+FBgn0004784	inaC	GO:0016027	inaD signaling complex
+FBgn0001263	inaD	GO:0016027	inaD signaling complex
+FBgn0001263	inaD	GO:0016027	inaD signaling complex
+FBgn0001263	inaD	GO:0016027	inaD signaling complex
+FBgn0001263	inaD	GO:0016027	inaD signaling complex
+FBgn0001263	inaD	GO:0016027	inaD signaling complex
+FBgn0001263	inaD	GO:0016027	inaD signaling complex
+FBgn0001263	inaD	GO:0016027	inaD signaling complex
+FBgn0259918	inaF-B	GO:0016027	inaD signaling complex
+FBgn0259918	inaF-B	GO:0016027	inaD signaling complex
+FBgn0024222	ird5	GO:0008385	IkappaB kinase complex
+FBgn0024222	ird5	GO:0008385	IkappaB kinase complex
+FBgn0024222	ird5	GO:0008385	IkappaB kinase complex
+FBgn0024222	ird5	GO:0008385	IkappaB kinase complex
+FBgn0001276	ix	GO:0016592	mediator complex
+FBgn0001276	ix	GO:0016592	mediator complex
+FBgn0011225	jar	GO:0005875	microtubule associated complex
+FBgn0011225	jar	GO:0016459	myosin complex
+FBgn0011225	jar	GO:0031941	filamentous actin
+FBgn0011225	jar	GO:0016459	myosin complex
+FBgn0266282	jnj	GO:0030915	Smc5-Smc6 complex
+FBgn0032129	jp	GO:0030314	junctional membrane complex
+FBgn0015396	jumu	GO:0005667	transcription factor complex
+FBgn0037375	kat-60L1	GO:0005875	microtubule associated complex
+FBgn0037375	kat-60L1	GO:0005874	microtubule
+FBgn0001297	kay	GO:0005667	transcription factor complex
+FBgn0261955	kdn	GO:0005875	microtubule associated complex
+FBgn0041205	key	GO:0008385	IkappaB kinase complex
+FBgn0041205	key	GO:0008385	IkappaB kinase complex
+FBgn0266557	kis	GO:0005875	microtubule associated complex
+FBgn0001313	kl-2	GO:0005875	microtubule associated complex
+FBgn0267432	kl-3	GO:0005875	microtubule associated complex
+FBgn0267433	kl-5	GO:0005875	microtubule associated complex
+FBgn0267433	kl-5	GO:0005875	microtubule associated complex
+FBgn0265003	koi	GO:0034993	LINC complex
+FBgn0001324	kto	GO:0016592	mediator complex
+FBgn0001324	kto	GO:0016592	mediator complex
+FBgn0001324	kto	GO:0016592	mediator complex
+FBgn0001324	kto	GO:0016592	mediator complex
+FBgn0027291	l(1)G0156	GO:0005875	microtubule associated complex
+FBgn0028336	l(1)G0255	GO:0045239	tricarboxylic acid cycle enzyme complex
+FBgn0028327	l(1)G0320	GO:0005785	signal recognition particle receptor complex
+FBgn0028325	l(1)G0334	GO:0045254	pyruvate dehydrogenase complex
+FBgn0028325	l(1)G0334	GO:0045254	pyruvate dehydrogenase complex
+FBgn0002561	l(1)sc	GO:0005667	transcription factor complex
+FBgn0010549	l(2)03659	GO:0043190	ATP-binding cassette (ABC) transporter complex
+FBgn0259982	l(2)35Cc	GO:0016272	prefoldin complex
+FBgn0002031	l(2)37Cc	GO:0005875	microtubule associated complex
+FBgn0086447	l(2)37Cg	GO:0005875	microtubule associated complex
+FBgn0263852	l(2)k12914	GO:0008250	oligosaccharyltransferase complex
+FBgn0010741	l(3)01239	GO:0016272	prefoldin complex
+FBgn0010741	l(3)01239	GO:0016272	prefoldin complex
+FBgn0260655	l(3)76BDm	GO:0030008	TRAPP complex
+FBgn0002441	l(3)mbt	GO:0031523	Myb complex
+FBgn0029800	lin-52	GO:0031523	Myb complex
+FBgn0250903	lmgA	GO:0000151	ubiquitin ligase complex
+FBgn0022238	lolal	GO:0031519	PcG protein complex
+FBgn0002566	lt	GO:0030897	HOPS complex
+FBgn0002566	lt	GO:0030897	HOPS complex
+FBgn0029688	lva	GO:0005875	microtubule associated complex
+FBgn0010602	lwr	GO:0000940	condensed chromosome outer kinetochore
+FBgn0030692	mRpS30	GO:0005875	microtubule associated complex
+FBgn0035640	mad2	GO:0000776	kinetochore
+FBgn0035640	mad2	GO:0000776	kinetochore
+FBgn0035640	mad2	GO:0005875	microtubule associated complex
+FBgn0035640	mad2	GO:0000776	kinetochore
+FBgn0035640	mad2	GO:0000776	kinetochore
+FBgn0002736	mago	GO:0035145	exon-exon junction complex
+FBgn0004419	me31B	GO:0005875	microtubule associated complex
+FBgn0004456	mew	GO:0008305	integrin complex
+FBgn0004456	mew	GO:0008305	integrin complex
+FBgn0004456	mew	GO:0008305	integrin complex
+FBgn0004456	mew	GO:0008305	integrin complex
+FBgn0004456	mew	GO:0008305	integrin complex
+FBgn0035473	mge	GO:0005742	mitochondrial outer membrane translocase complex
+FBgn0035473	mge	GO:0005742	mitochondrial outer membrane translocase complex
+FBgn0264694	mgr	GO:0016272	prefoldin complex
+FBgn0031399	mio	GO:0035859	Seh1-associated complex
+FBgn0033846	mip120	GO:0031523	Myb complex
+FBgn0033846	mip120	GO:0031523	Myb complex
+FBgn0023509	mip130	GO:0031523	Myb complex
+FBgn0023509	mip130	GO:0017053	transcriptional repressor complex
+FBgn0023509	mip130	GO:0031523	Myb complex
+FBgn0034430	mip40	GO:0031523	Myb complex
+FBgn0034430	mip40	GO:0017053	transcriptional repressor complex
+FBgn0034430	mip40	GO:0031523	Myb complex
+FBgn0034430	mip40	GO:0031523	Myb complex
+FBgn0021776	mira	GO:0005818	aster
+FBgn0014340	mof	GO:0005667	transcription factor complex
+FBgn0002791	mr	GO:0000151	ubiquitin ligase complex
+FBgn0261109	mrn	GO:0000439	core TFIIH complex
+FBgn0261109	mrn	GO:0000439	core TFIIH complex
+FBgn0035209	msd1	GO:0005875	microtubule associated complex
+FBgn0035210	msd5	GO:0005875	microtubule associated complex
+FBgn0027948	msps	GO:0005875	microtubule associated complex
+FBgn0027948	msps	GO:0005875	microtubule associated complex
+FBgn0027948	msps	GO:0005875	microtubule associated complex
+FBgn0013678	mt:Cyt-b	GO:0045275	respiratory chain complex III
+FBgn0002873	mud	GO:0005875	microtubule associated complex
+FBgn0002909	mus312	GO:0033557	Slx1-Slx4 complex
+FBgn0031637	mxt	GO:0034518	RNA cap binding complex
+FBgn0004657	mys	GO:0008305	integrin complex
+FBgn0004657	mys	GO:0008305	integrin complex
+FBgn0004657	mys	GO:0008305	integrin complex
+FBgn0004657	mys	GO:0008305	integrin complex
+FBgn0004657	mys	GO:0008305	integrin complex
+FBgn0004657	mys	GO:0008305	integrin complex
+FBgn0013342	nSyb	GO:0031201	SNARE complex
+FBgn0013342	nSyb	GO:0031201	SNARE complex
+FBgn0036414	nan	GO:0034703	cation channel complex
+FBgn0261530	nbs	GO:0030870	Mre11 complex
+FBgn0039234	nct	GO:0070765	gamma-secretase complex
+FBgn0261617	nej	GO:0000123	histone acetyltransferase complex
+FBgn0002938	ninaC	GO:0016027	inaD signaling complex
+FBgn0002938	ninaC	GO:0016459	myosin complex
+FBgn0002938	ninaC	GO:0016027	inaD signaling complex
+FBgn0002938	ninaC	GO:0016459	myosin complex
+FBgn0002938	ninaC	GO:0005875	microtubule associated complex
+FBgn0002940	ninaE	GO:0016027	inaD signaling complex
+FBgn0002940	ninaE	GO:0016027	inaD signaling complex
+FBgn0002940	ninaE	GO:0016027	inaD signaling complex
+FBgn0016919	nompB	GO:0030990	intraciliary transport particle
+FBgn0016919	nompB	GO:0030992	intraciliary transport particle B
+FBgn0016920	nompC	GO:0034703	cation channel complex
+FBgn0262738	norpA	GO:0016027	inaD signaling complex
+FBgn0262738	norpA	GO:0016027	inaD signaling complex
+FBgn0015776	nrv1	GO:0005890	sodium:potassium-exchanging ATPase complex
+FBgn0015776	nrv1	GO:0005890	sodium:potassium-exchanging ATPase complex
+FBgn0015776	nrv1	GO:0005890	sodium:potassium-exchanging ATPase complex
+FBgn0015777	nrv2	GO:0005890	sodium:potassium-exchanging ATPase complex
+FBgn0015777	nrv2	GO:0005890	sodium:potassium-exchanging ATPase complex
+FBgn0032946	nrv3	GO:0005890	sodium:potassium-exchanging ATPase complex
+FBgn0032946	nrv3	GO:0005890	sodium:potassium-exchanging ATPase complex
+FBgn0032946	nrv3	GO:0005890	sodium:potassium-exchanging ATPase complex
+FBgn0021768	nudC	GO:0005875	microtubule associated complex
+FBgn0036059	nudE	GO:0000776	kinetochore
+FBgn0013718	nuf	GO:0005875	microtubule associated complex
+FBgn0004143	nullo	GO:0005884	actin filament
+FBgn0038168	omd	GO:0032039	integrator complex
+FBgn0003009	ord	GO:0008278	cohesin complex
+FBgn0003011	ort	GO:0019183	histamine-gated chloride channel complex
+FBgn0003011	ort	GO:0019183	histamine-gated chloride channel complex
+FBgn0003011	ort	GO:0019183	histamine-gated chloride channel complex
+FBgn0003011	ort	GO:0019183	histamine-gated chloride channel complex
+FBgn0265297	pAbp	GO:0005875	microtubule associated complex
+FBgn0060296	pain	GO:0034704	calcium channel complex
+FBgn0085432	pan	GO:0005667	transcription factor complex
+FBgn0085432	pan	GO:0005875	microtubule associated complex
+FBgn0085432	pan	GO:0005667	transcription factor complex
+FBgn0264255	para	GO:0001518	voltage-gated sodium channel complex
+FBgn0260012	pds5	GO:0008278	cohesin complex
+FBgn0053198	pen-2	GO:0070765	gamma-secretase complex
+FBgn0013725	phyl	GO:0000151	ubiquitin ligase complex
+FBgn0086706	pix	GO:0005852	eukaryotic translation initiation factor 3 complex
+FBgn0013726	pnut	GO:0031105	septin complex
+FBgn0013726	pnut	GO:0005875	microtubule associated complex
+FBgn0013726	pnut	GO:0031105	septin complex
+FBgn0013726	pnut	GO:0031105	septin complex
+FBgn0029903	pod1	GO:0005884	actin filament
+FBgn0003124	polo	GO:0000940	condensed chromosome outer kinetochore
+FBgn0003124	polo	GO:0000776	kinetochore
+FBgn0003124	polo	GO:0000776	kinetochore
+FBgn0003124	polo	GO:0000776	kinetochore
+FBgn0003124	polo	GO:0005874	microtubule
+FBgn0003124	polo	GO:0000776	kinetochore
+FBgn0003124	polo	GO:0000940	condensed chromosome outer kinetochore
+FBgn0040078	pont	GO:0005875	microtubule associated complex
+FBgn0004363	porin	GO:0005875	microtubule associated complex
+FBgn0003145	prd	GO:0005667	transcription factor complex
+FBgn0004595	pros	GO:0005875	microtubule associated complex
+FBgn0263102	psq	GO:0031519	PcG protein complex
+FBgn0003169	put	GO:0048179	activin receptor complex
+FBgn0035113	pyx	GO:0034703	cation channel complex
+FBgn0036730	qjt	GO:0030915	Smc5-Smc6 complex
+FBgn0003187	qua	GO:0005884	actin filament
+FBgn0260499	qvr	GO:0008076	voltage-gated potassium channel complex
+FBgn0003257	r-l	GO:0005875	microtubule associated complex
+FBgn0034728	rad50	GO:0030870	Mre11 complex
+FBgn0037620	ranshi	GO:0035145	exon-exon junction complex
+FBgn0037620	ranshi	GO:0035145	exon-exon junction complex
+FBgn0029840	raptor	GO:0031931	TORC1 complex
+FBgn0261549	rdgA	GO:0005875	microtubule associated complex
+FBgn0040075	rept	GO:0000123	histone acetyltransferase complex
+FBgn0040075	rept	GO:0005875	microtubule associated complex
+FBgn0031006	rictor	GO:0031932	TORC2 complex
+FBgn0024196	robl	GO:0005875	microtubule associated complex
+FBgn0024196	robl	GO:0005875	microtubule associated complex
+FBgn0003268	rod	GO:0000776	kinetochore
+FBgn0003268	rod	GO:0000940	condensed chromosome outer kinetochore
+FBgn0003268	rod	GO:0000776	kinetochore
+FBgn0003268	rod	GO:1990423	RZZ complex
+FBgn0003268	rod	GO:0000776	kinetochore
+FBgn0003268	rod	GO:0000776	kinetochore
+FBgn0003268	rod	GO:0000776	kinetochore
+FBgn0003268	rod	GO:0000776	kinetochore
+FBgn0011706	rpr	GO:0000502	proteasome complex
+FBgn0003308	ry	GO:0005875	microtubule associated complex
+FBgn0024188	san	GO:0008280	cohesin core heterodimer
+FBgn0003317	sax	GO:0043235	receptor complex
+FBgn0004170	sc	GO:0005667	transcription factor complex
+FBgn0003326	sca	GO:0005577	fibrinogen complex
+FBgn0003328	scb	GO:0008305	integrin complex
+FBgn0003328	scb	GO:0008305	integrin complex
+FBgn0003328	scb	GO:0008305	integrin complex
+FBgn0003328	scb	GO:0008305	integrin complex
+FBgn0003328	scb	GO:0008305	integrin complex
+FBgn0003328	scb	GO:0008305	integrin complex
+FBgn0003328	scb	GO:0008305	integrin complex
+FBgn0003328	scb	GO:0008305	integrin complex
+FBgn0021765	scu	GO:0005875	microtubule associated complex
+FBgn0003353	sei	GO:0008076	voltage-gated potassium channel complex
+FBgn0003353	sei	GO:0008076	voltage-gated potassium channel complex
+FBgn0003391	shg	GO:0016342	catenin complex
+FBgn0003392	shi	GO:0005875	microtubule associated complex
+FBgn0013733	shot	GO:0005874	microtubule
+FBgn0013733	shot	GO:0005874	microtubule
+FBgn0004666	sim	GO:0005667	transcription factor complex
+FBgn0003410	sina	GO:0000151	ubiquitin ligase complex
+FBgn0037643	skap	GO:0005875	microtubule associated complex
+FBgn0003415	skd	GO:0016592	mediator complex
+FBgn0003415	skd	GO:0016592	mediator complex
+FBgn0003415	skd	GO:0016592	mediator complex
+FBgn0003415	skd	GO:0016592	mediator complex
+FBgn0037810	sle	GO:0005875	microtubule associated complex
+FBgn0267841	slmb	GO:0000151	ubiquitin ligase complex
+FBgn0003429	slo	GO:0008076	voltage-gated potassium channel complex
+FBgn0003430	slp1	GO:0005667	transcription factor complex
+FBgn0004567	slp2	GO:0005667	transcription factor complex
+FBgn0086906	sls	GO:0005875	microtubule associated complex
+FBgn0037263	slx1	GO:0033557	Slx1-Slx4 complex
+FBgn0037263	slx1	GO:0033557	Slx1-Slx4 complex
+FBgn0264922	smt3	GO:0000940	condensed chromosome outer kinetochore
+FBgn0003447	sn	GO:0031941	filamentous actin
+FBgn0030242	sofe	GO:0005834	heterotrimeric G-protein complex
+FBgn0028683	spt4	GO:0008023	transcription elongation factor complex
+FBgn0003514	sqh	GO:0031941	filamentous actin
+FBgn0003515	st	GO:0043190	ATP-binding cassette (ABC) transporter complex
+FBgn0003517	sta	GO:0005875	microtubule associated complex
+FBgn0266521	stai	GO:0005875	microtubule associated complex
+FBgn0266521	stai	GO:0005875	microtubule associated complex
+FBgn0266521	stai	GO:0005875	microtubule associated complex
+FBgn0003520	stau	GO:0005875	microtubule associated complex
+FBgn0261041	stj	GO:0005891	voltage-gated calcium channel complex
+FBgn0003545	sub	GO:0005875	microtubule associated complex
+FBgn0003654	sw	GO:0005875	microtubule associated complex
+FBgn0026620	tacc	GO:0005875	microtubule associated complex
+FBgn0266579	tau	GO:0005875	microtubule associated complex
+FBgn0266579	tau	GO:0005875	microtubule associated complex
+FBgn0266579	tau	GO:0005875	microtubule associated complex
+FBgn0266579	tau	GO:0005875	microtubule associated complex
+FBgn0027296	temp	GO:0005968	Rab-protein geranylgeranyltransferase complex
+FBgn0027296	temp	GO:0005968	Rab-protein geranylgeranyltransferase complex
+FBgn0037569	tex	GO:0005875	microtubule associated complex
+FBgn0264075	tgo	GO:0005667	transcription factor complex
+FBgn0031390	tho2	GO:0000347	THO complex
+FBgn0034939	thoc5	GO:0000347	THO complex
+FBgn0036263	thoc6	GO:0000347	THO complex
+FBgn0035110	thoc7	GO:0000347	THO complex
+FBgn0261575	tobi	GO:0017177	glucosidase II complex
+FBgn0036285	toe	GO:0005667	transcription factor complex
+FBgn0037828	tomboy20	GO:0005742	mitochondrial outer membrane translocase complex
+FBgn0037828	tomboy20	GO:0005742	mitochondrial outer membrane translocase complex
+FBgn0033074	tomboy40	GO:0005742	mitochondrial outer membrane translocase complex
+FBgn0033074	tomboy40	GO:0005742	mitochondrial outer membrane translocase complex
+FBgn0041775	tral	GO:0005875	microtubule associated complex
+FBgn0003861	trp	GO:0034703	cation channel complex
+FBgn0003861	trp	GO:0016027	inaD signaling complex
+FBgn0003861	trp	GO:0016027	inaD signaling complex
+FBgn0005614	trpl	GO:0034703	cation channel complex
+FBgn0005614	trpl	GO:0034703	cation channel complex
+FBgn0005614	trpl	GO:0016027	inaD signaling complex
+FBgn0003862	trx	GO:0035097	histone methyltransferase complex
+FBgn0003862	trx	GO:0008023	transcription elongation factor complex
+FBgn0003862	trx	GO:0005875	microtubule associated complex
+FBgn0011726	tsr	GO:0005875	microtubule associated complex
+FBgn0033378	tsu	GO:0035145	exon-exon junction complex
+FBgn0003870	ttk	GO:0017053	transcriptional repressor complex
+FBgn0035124	ttm2	GO:0005744	mitochondrial inner membrane presequence translocase complex
+FBgn0032971	ttm3	GO:0005744	mitochondrial inner membrane presequence translocase complex
+FBgn0250874	ttm50	GO:0005744	mitochondrial inner membrane presequence translocase complex
+FBgn0011725	twin	GO:0030014	CCR4-NOT complex
+FBgn0011725	twin	GO:0030014	CCR4-NOT complex
+FBgn0262801	twr	GO:0005787	signal peptidase complex
+FBgn0004889	tws	GO:0005875	microtubule associated complex
+FBgn0267002	unc-104	GO:0005875	microtubule associated complex
+FBgn0039536	unc80	GO:0034703	cation channel complex
+FBgn0004169	up	GO:0005861	troponin complex
+FBgn0004169	up	GO:0005861	troponin complex
+FBgn0264848	vih	GO:0000151	ubiquitin ligase complex
+FBgn0016075	vkg	GO:0005581	collagen trimer
+FBgn0016075	vkg	GO:0005581	collagen trimer
+FBgn0260987	vtd	GO:0008278	cohesin complex
+FBgn0260987	vtd	GO:0008278	cohesin complex
+FBgn0260987	vtd	GO:0008278	cohesin complex
+FBgn0260987	vtd	GO:0008278	cohesin complex
+FBgn0260987	vtd	GO:0008278	cohesin complex
+FBgn0003996	w	GO:0043190	ATP-binding cassette (ABC) transporter complex
+FBgn0035120	wac	GO:0005875	microtubule associated complex
+FBgn0033692	wash	GO:0005667	transcription factor complex
+FBgn0033692	wash	GO:0071203	WASH complex
+FBgn0033692	wash	GO:0031941	filamentous actin
+FBgn0040066	wds	GO:0005875	microtubule associated complex
+FBgn0039003	wfs1	GO:0017109	glutamate-cysteine ligase complex
+FBgn0034876	wmd	GO:0005875	microtubule associated complex
+FBgn0260005	wtrw	GO:0034703	cation channel complex
+FBgn0004028	wupA	GO:0005861	troponin complex
+FBgn0004028	wupA	GO:0005861	troponin complex
+FBgn0004028	wupA	GO:0005861	troponin complex
+FBgn0005596	yem	GO:0000776	kinetochore
+FBgn0040064	yip2	GO:0005875	microtubule associated complex
+FBgn0040063	yip3	GO:0005839	proteasome core complex
+FBgn0265434	zip	GO:0016459	myosin complex

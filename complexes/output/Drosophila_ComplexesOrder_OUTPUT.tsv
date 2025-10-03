@@ -1,0 +1,201 @@
+GO:0005875 microtubule associated complex	358	30	0,08	
+GO:0043190 ATP-binding cassette (ABC) transporter complex	43	0	0	
+GO:0005850 eukaryotic translation initiation factor 2 complex	8	0	0	
+GO:0031588 AMP-activated protein kinase complex	2	1	0,50	
+GO:0030119 AP-type membrane coat adaptor complex	1	0	0	
+GO:0017101 aminoacyl-tRNA synthetase multienzyme complex	3	0	0	
+GO:0031209 SCAR complex	4	1	0,25	
+GO:0005884 actin filament	31	0	0	
+GO:0005852 eukaryotic translation initiation factor 3 complex	37	4	0,11	
+GO:0031510 SUMO activating enzyme complex	2	0	0	
+GO:0030877 beta-catenin destruction complex	3	0	0	
+GO:0016592 mediator complex	80	3	0,04	
+GO:0005885 Arp2/3 protein complex	20	0	0	
+GO:0035097 histone methyltransferase complex	7	2	0,29	
+GO:0034273 ATG1/UKL1 signaling complex	10	0	0	
+GO:0034274 Atg12-Atg5-Atg16 complex	3	0	0	
+GO:0005890 sodium:potassium-exchanging ATPase complex	16	1	0,06	
+GO:0031201 SNARE complex	39	0	0	
+GO:0034464 BBSome	6	0	0	
+GO:0000974 Prp19 complex	9	1	0,11	
+GO:0030008 TRAPP complex	15	0	0	
+GO:0000126 transcription factor TFIIIB complex	4	0	0	
+GO:0005667 transcription factor complex	62	2	0,03	
+GO:0005677 chromatin silencing complex	4	0	0	
+GO:0000776 kinetochore	82	4	0,05	
+GO:0000940 condensed chromosome outer kinetochore	9	1	0,11	
+GO:0031395 bursicon neuropeptide hormone complex	4	0	0	
+GO:0005954 calcium- and calmodulin-dependent protein kinase complex	2	0	0	
+GO:0033263 CORVET complex	7	0	0	
+GO:0016272 prefoldin complex	16	1	0,06	
+GO:0000151 ubiquitin ligase complex	15	0	0	
+GO:0042765 GPI-anchor transamidase complex	4	0	0	
+GO:0005851 eukaryotic translation initiation factor 2B complex	19	0	0	
+GO:0031251 PAN complex	2	0	0	
+GO:0005744 mitochondrial inner membrane presequence translocase complex	35	0	0	
+GO:0072546 ER membrane protein complex	2	0	0	
+GO:0016222 procollagen-proline 4-dioxygenase complex	18	0	0	
+GO:0045254 pyruvate dehydrogenase complex	5	0	0	
+GO:0000502 proteasome complex	48	11	0,23	
+GO:0005968 Rab-protein geranylgeranyltransferase complex	8	0	0	
+GO:0035859 Seh1-associated complex	8	0	0	
+GO:0071203 WASH complex	4	0	0	
+GO:0019008 molybdopterin synthase complex	5	0	0	
+GO:0034457 Mpp10 complex	1	0	0	
+GO:0071986 Ragulator complex	4	1	0,25	
+GO:0030992 intraciliary transport particle B	9	0	0	
+GO:0005874 microtubule	58	4	0,07	
+GO:0036038 TCTN-B9D complex	1	0	0	
+GO:0016459 myosin complex	36	0	0	
+GO:0005965 protein farnesyltransferase complex	3	0	0	
+GO:0017086 3-methyl-2-oxobutanoate dehydrogenase (lipoamide) complex	4	0	0	
+GO:0005834 heterotrimeric G-protein complex	42	1	0,02	
+GO:0016010 dystrophin-associated glycoprotein complex	10	0	0	
+GO:0017119 Golgi transport complex	5	0	0	
+GO:0009331 glycerol-3-phosphate dehydrogenase complex	8	0	0	
+GO:0017146 N-methyl-D-aspartate selective glutamate receptor complex	3	0	0	
+GO:0019773 proteasome core complex, alpha-subunit complex	12	1	0,08	
+GO:0034455 t-UTP complex	1	0	0	
+GO:0042721 mitochondrial inner membrane protein insertion complex	1	0	0	
+GO:0000214 tRNA-intron endonuclease complex	3	0	0	
+GO:0045239 tricarboxylic acid cycle enzyme complex	4	0	0	
+GO:0030897 HOPS complex	18	0	0	
+GO:0030990 intraciliary transport particle	5	0	0	
+GO:0017177 glucosidase II complex	5	0	0	
+GO:0008250 oligosaccharyltransferase complex	6	0	0	
+GO:0008076 voltage-gated potassium channel complex	25	0	0	
+GO:0042555 MCM complex	7	0	0	
+GO:0005849 mRNA cleavage factor complex	5	0	0	
+GO:0000796 condensin complex	36	0	0	
+GO:0017122 protein N-acetylglucosaminyltransferase complex	2	0	0	
+GO:0005956 protein kinase CK2 complex	40	1	0,03	
+GO:0030906 retromer complex, inner shell	4	0	0	
+GO:0032116 SMC loading complex	2	0	0	
+GO:0017071 intracellular cyclic nucleotide activated cation channel complex	8	0	0	
+GO:0030915 Smc5-Smc6 complex	11	0	0	
+GO:0005854 nascent polypeptide-associated complex	5	0	0	
+GO:0009368 endopeptidase Clp complex	1	0	0	
+GO:0005832 chaperonin-containing T-complex	10	1	0,10	
+GO:0017090 meprin A complex	4	0	0	
+GO:0030991 intraciliary transport particle A	4	0	0	
+GO:0044613 nuclear pore central transport channel	4	0	0	
+GO:0070545 PeBoW complex	1	0	0	
+GO:0033588 Elongator holoenzyme complex	1	0	0	
+GO:0008023 transcription elongation factor complex	12	3	0,25	
+GO:0001405 presequence translocase-associated import motor	1	0	0	
+GO:0005964 phosphorylase kinase complex	4	0	0	
+GO:1990621 Vps4-Vta1 complex	2	0	0	
+GO:0005616 larval serum protein complex	7	0	0	
+GO:0005663 DNA replication factor C complex	10	0	0	
+GO:0044611 nuclear pore inner ring	3	0	0	
+GO:0005838 proteasome regulatory particle	71	10	0,14	
+GO:0072669 tRNA-splicing ligase complex	1	0	0	
+GO:0008180 COP9 signalosome	38	6	0,16	
+GO:0005891 voltage-gated calcium channel complex	16	0	0	
+GO:0033186 CAF-1 complex	1	0	0	
+GO:0031523 Myb complex	24	4	0,17	
+GO:0035658 Mon1-Ccz1 complex	2	0	0	
+GO:0016533 cyclin-dependent protein kinase 5 holoenzyme complex	2	0	0	
+GO:0032806 carboxy-terminal domain protein kinase complex	3	0	0	
+GO:0005581 collagen trimer	4	0	0	
+GO:0071439 clathrin complex	2	0	0	
+GO:0097361 CIA complex	1	0	0	
+GO:0017053 transcriptional repressor complex	20	1	0,05	
+GO:0005658 alpha DNA polymerase:primase complex	17	0	0	
+GO:0043293 apoptosome	3	0	0	
+GO:0044614 nuclear pore cytoplasmic filaments	1	0	0	
+GO:0016011 dystroglycan complex	4	0	0	
+GO:0016014 dystrobrevin complex	2	0	0	
+GO:0000123 histone acetyltransferase complex	19	1	0,05	
+GO:0005853 eukaryotic translation elongation factor 1 complex	13	1	0,08	
+GO:0031941 filamentous actin	13	0	0	
+GO:0043564 Ku70:Ku80 complex	4	0	0	
+GO:0000015 phosphopyruvate hydratase complex	1	0	0	
+GO:0005952 cAMP-dependent protein kinase complex	9	0	0	
+GO:0000145 exocyst	33	0	0	
+GO:0005835 fatty acid synthase complex	1	0	0	
+GO:0016027 inaD signaling complex	23	0	0	
+GO:0043240 Fanconi anaemia nuclear complex	1	0	0	
+GO:0016600 flotillin complex	4	1	0,25	
+GO:0017109 glutamate-cysteine ligase complex	5	0	0	
+GO:0005818 aster	4	0	0	
+GO:0008328 ionotropic glutamate receptor complex	12	0	0	
+GO:0044615 nuclear pore nuclear basket	3	0	0	
+GO:0070762 nuclear pore transmembrane ring	1	0	0	
+GO:0005785 signal recognition particle receptor complex	5	0	0	
+GO:0008074 guanylate cyclase complex, soluble	8	0	0	
+GO:0000118 histone deacetylase complex	3	0	0	
+GO:0035059 RCAF complex	4	0	0	
+GO:0019183 histamine-gated chloride channel complex	7	0	0	
+GO:0000347 THO complex	5	0	0	
+GO:0030896 checkpoint clamp complex	3	0	0	
+GO:0005899 insulin receptor complex	2	0	0	
+GO:0032039 integrator complex	14	0	0	
+GO:0043235 receptor complex	5	1	0,20	
+GO:0008305 integrin complex	43	0	0	
+GO:0031519 PcG protein complex	4	0	0	
+GO:0031262 Ndc80 complex	10	0	0	
+GO:0031617 NMS complex	3	0	0	
+GO:0017117 single-stranded DNA-dependent ATP-dependent DNA helicase complex	1	0	0	
+GO:0032807 DNA ligase IV complex	1	0	0	
+GO:0035145 exon-exon junction complex	9	0	0	
+GO:0017023 myosin phosphatase complex	3	0	0	
+GO:0031931 TORC1 complex	5	2	0,40	
+GO:0032300 mismatch repair complex	2	0	0	
+GO:0043189 H4/H2A histone acetyltransferase complex	1	0	0	
+GO:0034993 LINC complex	2	0	0	
+GO:0001518 voltage-gated sodium channel complex	2	0	0	
+GO:0008278 cohesin complex	21	0	0	
+GO:0030014 CCR4-NOT complex	11	3	0,27	
+GO:0031080 nuclear pore outer ring	7	0	0	
+GO:0031105 septin complex	10	0	0	
+GO:0000808 origin recognition complex	1	0	0	
+GO:0034705 potassium channel complex	1	0	0	
+GO:0005945 6-phosphofructokinase complex	1	0	0	
+GO:0005942 phosphatidylinositol 3-kinase complex	3	0	0	
+GO:0034703 cation channel complex	14	0	0	
+GO:0008287 protein serine/threonine phosphatase complex	2	0	0	
+GO:0005839 proteasome core complex	19	6	0,32	
+GO:0019774 proteasome core complex, beta-subunit complex	7	3	0,43	
+GO:0070765 gamma-secretase complex	5	0	0	
+GO:0008537 proteasome activator complex	1	0	0	
+GO:0005662 DNA replication factor A complex	6	1	0,17	
+GO:0070939 Dsl1p complex	2	0	0	
+GO:0005971 ribonucleoside-diphosphate reductase complex	3	0	0	
+GO:0008540 proteasome regulatory particle, base subcomplex	25	6	0,24	
+GO:0008541 proteasome regulatory particle, lid subcomplex	12	4	0,33	
+GO:0000178 exosome (RNase complex)	2	0	0	
+GO:0008280 cohesin core heterodimer	2	1	0,50	
+GO:0045298 tubulin complex	10	3	0,30	
+GO:0016012 sarcoglycan complex	9	0	0	
+GO:0031932 TORC2 complex	2	0	0	
+GO:0030905 retromer complex, outer shell	2	0	0	
+GO:0030904 retromer complex	1	0	0	
+GO:0005787 signal peptidase complex	6	0	0	
+GO:0017059 serine C-palmitoyltransferase complex	2	0	0	
+GO:0000439 core TFIIH complex	11	0	0	
+GO:0035301 Hedgehog signaling complex	8	1	0,13	
+GO:0016013 syntrophin complex	9	0	0	
+GO:0005742 mitochondrial outer membrane translocase complex	13	0	0	
+GO:0031298 replication fork protection complex	1	0	0	
+GO:0034704 calcium channel complex	2	0	0	
+GO:0033596 TSC1-TSC2 complex	3	1	0,33	
+GO:0017087 mitochondrial processing peptidase complex	1	0	0	
+GO:1990423 RZZ complex	3	0	0	
+GO:0016342 catenin complex	7	0	0	
+GO:0009328 phenylalanine-tRNA ligase complex	2	0	0	
+GO:0048179 activin receptor complex	3	0	0	
+GO:0002102 podosome	1	0	0	
+GO:0034518 RNA cap binding complex	2	0	0	
+GO:0008290 F-actin capping protein complex	5	0	0	
+GO:0016281 eukaryotic translation initiation factor 4F complex	22	3	0,14	
+GO:0018444 translation release factor complex	1	0	0	
+GO:0000930 gamma-tubulin complex	2	0	0	
+GO:0034715 pICln-Sm protein complex	1	0	0	
+GO:0008385 IkappaB kinase complex	7	0	0	
+GO:0030314 junctional membrane complex	1	0	0	
+GO:0045275 respiratory chain complex III	1	0	0	
+GO:0033557 Slx1-Slx4 complex	3	0	0	
+GO:0030870 Mre11 complex	2	0	0	
+GO:0005577 fibrinogen complex	1	0	0	
+GO:0005861 troponin complex	5	0	0	

@@ -1,0 +1,891 @@
+SPAC13G6.05c	trs33	GO:0030008	TRAPP complex
+SPAC24B11.11c	sid2	GO:0034973	Sid2-Mob1 complex
+SPAC16C9.04c	mot2	GO:0030015	CCR4-NOT core complex
+SPAC806.08c	mod21	GO:0000930	gamma-tubulin complex
+SPAC12G12.13c	cid14	GO:0031499	TRAMP complex
+SPAC12G12.01c	SPAC12G12.01c	GO:0035859	Seh1-associated complex
+SPAC630.03	arp3	GO:0005885	Arp2/3 protein complex
+SPAC630.13c	tsc2	GO:0033596	TSC1-TSC2 complex
+SPAC1751.03	SPAC1751.03	GO:0005852	eukaryotic translation initiation factor 3 complex
+SPAC31A2.04c	pre1	GO:0019774	proteasome core complex, beta-subunit complex
+SPAC31A2.05c	mis4	GO:0032116	SMC loading complex
+SPAC31A2.15c	dcc1	GO:0031390	Ctf18 RFC-like complex
+SPAC13C5.01c	pre9	GO:0019773	proteasome core complex, alpha-subunit complex
+SPAC20G4.01	caf16	GO:0030015	CCR4-NOT core complex
+SPAC23E2.02	lsd2	GO:0033193	Lsd1/2 complex
+SPAC24H6.02c	tim15	GO:0005744	mitochondrial inner membrane presequence translocase complex
+SPAC227.05	gim3	GO:0016272	prefoldin complex
+SPAC227.10	gim4	GO:0016272	prefoldin complex
+SPAC2F7.04	pmc2	GO:0016592	mediator complex
+SPAC3H8.05c	mms1	GO:0000151	ubiquitin ligase complex
+SPAC3H8.06	aur1	GO:0070916	inositol phosphoceramide synthase complex
+SPAC3H8.07c	pac10	GO:0016272	prefoldin complex
+SPAC3H8.09c	nab3	GO:0035649	Nrd1 complex
+SPAC1D4.04	cct2	GO:0005832	chaperonin-containing T-complex
+SPAC1D4.12	rad15	GO:0000439	core TFIIH complex
+SPAC1D4.14	tho2	GO:0000347	THO complex
+SPAC22F3.13	tsc1	GO:0033596	TSC1-TSC2 complex
+SPAC22F3.10c	gcs1	GO:0017109	glutamate-cysteine ligase complex
+SPAC1296.01c	SPAC1296.01c	GO:0031501	mannosyltransferase complex
+SPAPJ696.01c	vps17	GO:0030904	retromer complex
+SPAPJ696.01c	vps17	GO:0030904	retromer complex
+SPAC22G7.04	pan2	GO:0031251	PAN complex
+SPAC16C9.04c	mot2	GO:0030014	CCR4-NOT complex
+SPAC2G11.12	rqh1	GO:0031422	RecQ helicase-Topo III complex
+SPAC23G3.11	rpn6	GO:0008541	proteasome regulatory particle, lid subcomplex
+SPAC1687.03c	rfc4	GO:0031390	Ctf18 RFC-like complex
+SPAC1687.03c	rfc4	GO:0031391	Elg1 RFC-like complex
+SPAC1687.03c	rfc4	GO:0031389	Rad17 RFC-like complex
+SPAC1687.13c	csn5	GO:0008180	COP9 signalosome
+SPAC1687.18c	ssl3	GO:0032116	SMC loading complex
+SPAC664.15	caf4	GO:0030015	CCR4-NOT core complex
+SPAC222.08c	sno1	GO:1903600	glutaminase complex
+SPAC222.09	seb1	GO:0035649	Nrd1 complex
+SPAC222.16c	csn3	GO:0008180	COP9 signalosome
+SPAC821.05	tif38	GO:0008180	COP9 signalosome
+SPAC821.06	spn2	GO:0031105	septin complex
+SPAC821.08c	slp1	GO:0033597	mitotic checkpoint complex
+SPAC139.06	hat1	GO:0000123	histone acetyltransferase complex
+SPAC30D11.08c	phf2	GO:0033193	Lsd1/2 complex
+SPAC56F8.11	spc3	GO:0005787	signal peptidase complex
+SPAC22A12.03c	csn4	GO:0008180	COP9 signalosome
+SPAC4C5.04	rad31	GO:0031510	SUMO activating enzyme complex
+SPAC1420.02c	cct5	GO:0005832	chaperonin-containing T-complex
+SPAC1420.03	rpn501	GO:0008541	proteasome regulatory particle, lid subcomplex
+SPAPB17E12.04c	csn2	GO:0008180	COP9 signalosome
+SPAPB17E12.07c	sen2	GO:0000214	tRNA-intron endonuclease complex
+SPAPB17E12.11	ost3	GO:0008250	oligosaccharyltransferase complex
+SPAC1565.05	utp8	GO:0034455	t-UTP complex
+SPAC1565.08	cdc48	GO:0034098	VCP-NPL4-UFD1 AAA ATPase complex
+SPAC1565.08	cdc48	GO:0036266	Cdc48p-Npl4p-Vms1p AAA ATPase complex
+SPAC1565.08	cdc48	GO:1990112	RQC complex
+SPAC6F12.07	tom20	GO:0005742	mitochondrial outer membrane translocase complex
+SPAC6F12.08c	exo84	GO:0000145	exocyst
+SPAC6F12.16c	mtr4	GO:0031499	TRAMP complex
+SPAC6F12.17	rna14	GO:0005849	mRNA cleavage factor complex
+SPAC19E9.03	pas1	GO:0000307	cyclin-dependent protein kinase holoenzyme complex
+SPAC57A10.11c	tim40	GO:0042721	mitochondrial inner membrane protein insertion complex
+SPAC20G8.06	not1	GO:0030015	CCR4-NOT core complex
+SPAC3A12.13c	hcr1	GO:0005852	eukaryotic translation initiation factor 3 complex
+SPAC3A12.15	vps53	GO:0000938	GARP complex
+SPAC3A12.16c	tim17	GO:0005744	mitochondrial inner membrane presequence translocase complex
+SPAC9.05	fml1	GO:0071821	FANCM-MHF complex
+SPAC5D6.05	med18	GO:0016592	mediator complex
+SPAC57A7.11	mip1	GO:0031931	TORC1 complex
+SPAC57A7.11	mip1	GO:0031931	TORC1 complex
+SPBC28F2.08c	hrd3	GO:0000151	ubiquitin ligase complex
+SPAC167.04	pam17	GO:0001405	presequence translocase-associated import motor
+SPAC167.02	ptb1	GO:0005968	Rab-protein geranylgeranyltransferase complex
+SPAC167.09	SPAC167.09	GO:0031501	mannosyltransferase complex
+SPAC23H4.17c	srb10	GO:0016592	mediator complex
+SPAC23H4.07c	srp102	GO:0005785	signal recognition particle receptor complex
+SPAP27G11.02	SPAP27G11.02	GO:0031942	i-AAA complex
+SPAP27G11.07c	bud32	GO:0000408	EKC/KEOPS complex
+SPAP27G11.15	slx1	GO:0033557	Slx1-Slx4 complex
+SPAC343.04c	SPAC343.04c	GO:0034657	GID complex
+SPAC343.11c	msc1	GO:0000118	histone deacetylase complex
+SPAC343.13	pet112	GO:0030956	glutamyl-tRNA(Gln) amidotransferase complex
+SPAC343.14c	SPAC343.14c	GO:0005851	eukaryotic translation initiation factor 2B complex
+SPAC824.05	vps16	GO:0033263	CORVET complex
+SPAC824.06	tim14	GO:0001405	presequence translocase-associated import motor
+SPAC664.07c	rad9	GO:0030896	checkpoint clamp complex
+SPAC664.11	ssc1	GO:0001405	presequence translocase-associated import motor
+SPAC664.15	caf4	GO:0030014	CCR4-NOT complex
+SPAC17A5.06	ptr8	GO:0000439	core TFIIH complex
+SPAC1002.11	gaa1	GO:0042765	GPI-anchor transamidase complex
+SPAC1002.15c	med6	GO:0016592	mediator complex
+SPAPB1A10.03	nxt1	GO:0042272	nuclear RNA export factor complex
+SPAPB1A10.14	pof15	GO:0000151	ubiquitin ligase complex
+SPAC3H1.12c	snt2	GO:0048189	Lid2 complex
+SPAC3H1.14	SPAC3H1.14	GO:0034657	GID complex
+SPAC9G1.15c	mzt1	GO:0000930	gamma-tubulin complex
+SPAC9G1.11c	spn4	GO:0031105	septin complex
+SPAC17H9.02	mtl1	GO:0031499	TRAMP complex
+SPAC17H9.03c	rdl1	GO:0097196	Shu complex
+SPAC17H9.09c	ras1	GO:0071521	Cdc42 GTPase complex
+SPAC17H9.16	tom22	GO:0005742	mitochondrial outer membrane translocase complex
+SPAC17H9.17c	mdm10	GO:0032865	ERMES complex
+SPAC17H9.17c	mdm10	GO:0001401	mitochondrial sorting and assembly machinery complex
+SPAC607.05	rpn9	GO:0008541	proteasome regulatory particle, lid subcomplex
+SPAC631.01c	acp2	GO:0008290	F-actin capping protein complex
+SPAC631.01c	acp2	GO:0005884	actin filament
+SPAC20H4.01	utp5	GO:0034455	t-UTP complex
+SPAC23C11.11	cka1	GO:0031931	TORC1 complex
+SPAC23C11.11	cka1	GO:0031932	TORC2 complex
+SPAC23C11.11	cka1	GO:0005956	protein kinase CK2 complex
+SPAC23C11.11	cka1	GO:0034456	UTP-C complex
+SPAC13F5.06c	sec10	GO:0000145	exocyst
+SPAC1783.03	fta2	GO:0031511	Mis6-Sim4 complex
+SPAC13D6.04c	btb3	GO:0000151	ubiquitin ligase complex
+SPAC4G9.02	rnh201	GO:0032299	ribonuclease H2 complex
+SPAC4G9.04c	pcf11	GO:0005849	mRNA cleavage factor complex
+SPAC4G9.13c	vps26	GO:0030904	retromer complex
+SPAC4G9.13c	vps26	GO:0030904	retromer complex
+SPAC6C3.08	nas6	GO:0005838	proteasome regulatory particle
+SPAC17G8.15	wip1	GO:0000776	kinetochore
+SPAC17G8.04c	arc5	GO:0005885	Arp2/3 protein complex
+SPAC17G8.05	med20	GO:0016592	mediator complex
+SPAC22H10.05c	SPAC22H10.05c	GO:0005849	mRNA cleavage factor complex
+SPAC22H10.07	scd2	GO:0071521	Cdc42 GTPase complex
+SPAC15F9.02	seh1	GO:0031080	nuclear pore outer ring
+SPAC15F9.02	seh1	GO:0035859	Seh1-associated complex
+SPAC6B12.18	gon7	GO:0000408	EKC/KEOPS complex
+SPAC6B12.10c	spp1	GO:0005658	alpha DNA polymerase:primase complex
+SPAC6B12.12	tom70	GO:0005742	mitochondrial outer membrane translocase complex
+SPAC32A11.04c	tif212	GO:0005850	eukaryotic translation initiation factor 2 complex
+SPAC23H3.03c	npr2	GO:0035859	Seh1-associated complex
+SPAC23H3.03c	npr2	GO:1990130	Iml1 complex
+SPAC23H3.08c	bub3	GO:0033597	mitotic checkpoint complex
+SPAC23H3.13c	gpa2	GO:0005834	heterotrimeric G-protein complex
+SPAC25H1.07	emc1	GO:0072546	ER membrane protein complex
+SPAC4A8.11c	fas2	GO:0005835	fatty acid synthase complex
+SPAC4A8.13c	pts1	GO:0019774	proteasome core complex, beta-subunit complex
+SPAC823.12	vps11	GO:0033263	CORVET complex
+SPAC7D4.15c	ost4	GO:0008250	oligosaccharyltransferase complex
+SPAC4F8.11	SPAC4F8.11	GO:0035859	Seh1-associated complex
+SPAC644.10	med11	GO:0016592	mediator complex
+SPAC644.10	med11	GO:0016592	mediator complex
+SPAC644.16	SPAC644.16	GO:0005849	mRNA cleavage factor complex
+SPAC644.18c	bet3	GO:0030008	TRAPP complex
+SPAC6F6.02c	pof5	GO:0000151	ubiquitin ligase complex
+SPAC6F6.05	ost2	GO:0008250	oligosaccharyltransferase complex
+SPAC6F6.09	eaf6	GO:0043189	H4/H2A histone acetyltransferase complex
+SPAC6F6.10c	arc2	GO:0005885	Arp2/3 protein complex
+SPAC1805.04	nup132	GO:0031080	nuclear pore outer ring
+SPAC1B2.05	mcm5	GO:0042555	MCM complex
+SPAC3F10.07c	erf4	GO:0031211	endoplasmic reticulum palmitoyltransferase complex
+SPACUNK4.16c	SPACUNK4.16c	GO:0005946	alpha,alpha-trehalose-phosphate synthase complex (UDP-forming)
+SPAC31G5.13	rpn11	GO:0008541	proteasome regulatory particle, lid subcomplex
+SPAC31G5.13	rpn11	GO:0008541	proteasome regulatory particle, lid subcomplex
+SPAC589.02c	med13	GO:0016592	mediator complex
+SPAC589.04	SPAC589.04	GO:0001401	mitochondrial sorting and assembly machinery complex
+SPAC688.02c	mis14	GO:0031617	NMS complex
+SPAC688.06c	slx4	GO:0033557	Slx1-Slx4 complex
+SPAC688.08	srb8	GO:0016592	mediator complex
+SPAC3G9.16c	bet5	GO:0030008	TRAPP complex
+SPAC3G9.12	peg1	GO:0005875	microtubule associated complex
+SPAC3G9.09c	tif211	GO:0005850	eukaryotic translation initiation factor 2 complex
+SPAC3G9.06	frs2	GO:0009328	phenylalanine-tRNA ligase complex
+SPAC1486.05	nup189	GO:0031080	nuclear pore outer ring
+SPAC6G10.04c	pre5	GO:0019773	proteasome core complex, alpha-subunit complex
+SPAC6G10.05c	trs120	GO:0030008	TRAPP complex
+SPAC6G9.06c	pcp1	GO:0000930	gamma-tubulin complex
+SPAC6G9.07c	arc4	GO:0005885	Arp2/3 protein complex
+SPAC6G9.10c	sen1	GO:0035649	Nrd1 complex
+SPAC26A3.03c	rmi1	GO:0031422	RecQ helicase-Topo III complex
+SPAC26A3.15c	nsp1	GO:0044613	nuclear pore central transport channel
+SPAC26A3.15c	nsp1	GO:0044615	nuclear pore nuclear basket
+SPAC959.02	sec17	GO:0031201	SNARE complex
+SPAC959.10	sen15	GO:0000214	tRNA-intron endonuclease complex
+SPAC3H5.06c	pol1	GO:0005658	alpha DNA polymerase:primase complex
+SPAC3H5.06c	pol1	GO:0005658	alpha DNA polymerase:primase complex
+SPAC3H5.06c	pol1	GO:0005658	alpha DNA polymerase:primase complex
+SPAC3A11.14c	pkl1	GO:0005875	microtubule associated complex
+SPAC3A11.13	gim1	GO:0016272	prefoldin complex
+SPAC3A11.12c	rpt5	GO:0008540	proteasome regulatory particle, base subcomplex
+SPAC3A11.08	pcu4	GO:0008180	COP9 signalosome
+SPAC3A11.05c	kms1	GO:0034993	LINC complex
+SPAC16E8.09	scd1	GO:0071521	Cdc42 GTPase complex
+SPAC16E8.11c	tfb1	GO:0000439	core TFIIH complex
+SPAC16E8.15	tif45	GO:0016281	eukaryotic translation initiation factor 4F complex
+SPAC16E8.17c	SPAC16E8.17c	GO:0042709	succinate-CoA ligase complex
+SPAC1B1.04c	pan3	GO:0031251	PAN complex
+SPAC17A2.06c	vps8	GO:0033263	CORVET complex
+SPAC17G6.09	sec62	GO:0031207	Sec62/Sec63 complex
+SPAC17G6.14c	uap56	GO:0000346	transcription export complex
+SPAC17G6.17	pof8	GO:0000151	ubiquitin ligase complex
+SPAC1142.01	rqc1	GO:1990112	RQC complex
+SPAC1142.03c	swi2	GO:0034974	Swi5-Swi2 complex
+SPAC1142.06	get3	GO:0043529	GET complex
+SPAC8C9.15c	tif225	GO:0005851	eukaryotic translation initiation factor 2B complex
+SPAC15E1.06	vps29	GO:0030904	retromer complex
+SPAC15E1.06	vps29	GO:0030904	retromer complex
+SPAP4C9.02	emc5	GO:0072546	ER membrane protein complex
+SPAC1556.01c	rad50	GO:0030870	Mre11 complex
+SPAC1F12.09	gpi17	GO:0042765	GPI-anchor transamidase complex
+SPAC4H3.13	pcc1	GO:0000408	EKC/KEOPS complex
+SPAC1071.04c	spc2	GO:0005787	signal peptidase complex
+SPAC926.09c	fas1	GO:0005835	fatty acid synthase complex
+SPAC323.02c	pup2	GO:0019773	proteasome core complex, alpha-subunit complex
+SPAC2F3.02	SPAC2F3.02	GO:0031207	Sec62/Sec63 complex
+SPAC2F3.10	vps54	GO:0000938	GARP complex
+SPAC27E2.10c	rfc3	GO:0031390	Ctf18 RFC-like complex
+SPAC27E2.10c	rfc3	GO:0031391	Elg1 RFC-like complex
+SPAC27E2.10c	rfc3	GO:0031389	Rad17 RFC-like complex
+SPAC19G12.12	dlp1	GO:0032476	decaprenyl diphosphate synthase complex
+SPAC23A1.05	SPAC23A1.05	GO:0017059	serine C-palmitoyltransferase complex
+SPAC23A1.10	tef102	GO:0005853	eukaryotic translation elongation factor 1 complex
+SPAC23A1.12c	frs1	GO:0009328	phenylalanine-tRNA ligase complex
+SPAC26H5.03	pcf2	GO:0033186	CAF-1 complex
+SPAC26H5.04	SPAC26H5.04	GO:0034657	GID complex
+SPAC26H5.13c	kei1	GO:0070916	inositol phosphoceramide synthase complex
+SPAC25B8.14	mal2	GO:0031511	Mis6-Sim4 complex
+SPAC1F7.05	cdc22	GO:0005971	ribonucleoside-diphosphate reductase complex
+SPAC21E11.06	tif224	GO:0005851	eukaryotic translation initiation factor 2B complex
+SPAC21E11.08	lcb2	GO:0017059	serine C-palmitoyltransferase complex
+SPAC27F1.04c	nuf2	GO:0031617	NMS complex
+SPAC27F1.07	ost1	GO:0008250	oligosaccharyltransferase complex
+SPAC23D3.02	rfc2	GO:0031390	Ctf18 RFC-like complex
+SPAC23D3.02	rfc2	GO:0031391	Elg1 RFC-like complex
+SPAC23D3.02	rfc2	GO:0031389	Rad17 RFC-like complex
+SPAC23D3.06c	nup146	GO:0044613	nuclear pore central transport channel
+SPAC23D3.06c	nup146	GO:0044614	nuclear pore cytoplasmic filaments
+SPAC23D3.07	pup1	GO:0019774	proteasome core complex, beta-subunit complex
+SPAC29E6.01	pof11	GO:0000151	ubiquitin ligase complex
+SPAC29E6.04	nnf1	GO:0031617	NMS complex
+SPAC29E6.08	tbp1	GO:0000126	transcription factor TFIIIB complex
+SPAC17C9.06	sam50	GO:0001401	mitochondrial sorting and assembly machinery complex
+SPAC17C9.05c	pmc3	GO:0016592	mediator complex
+SPAC17C9.03	tif471	GO:0016281	eukaryotic translation initiation factor 4F complex
+SPAC1851.03	ckb1	GO:0034456	UTP-C complex
+SPAC1851.03	ckb1	GO:0005956	protein kinase CK2 complex
+SPAC1851.03	ckb1	GO:0005956	protein kinase CK2 complex
+SPAC1851.04c	ric1	GO:0032045	guanyl-nucleotide exchange factor complex
+SPAC27D7.03c	mei2	GO:0034064	Tor2-Mei2-Ste11 complex
+SPAC637.10c	rpn10	GO:0008540	proteasome regulatory particle, base subcomplex
+SPAC12B10.07	acp1	GO:0008290	F-actin capping protein complex
+SPAC12B10.07	acp1	GO:0005884	actin filament
+SPAC12B10.12c	rhp41	GO:0000109	nucleotide-excision repair complex
+SPAC12B10.13	SPAC12B10.13	GO:0034657	GID complex
+SPAC12B10.15c	SPAC12B10.15c	GO:0032299	ribonuclease H2 complex
+SPAC30C2.04	asc1	GO:0017102	methionyl glutamyl tRNA synthetase complex
+SPAC144.14	klp8	GO:0071341	medial cortical node
+SPAC144.15c	cog1	GO:0017119	Golgi transport complex
+SPAC1834.01	sup45	GO:0018444	translation release factor complex
+SPAC458.03	tel2	GO:0031931	TORC1 complex
+SPAC458.03	tel2	GO:0031932	TORC2 complex
+SPAC458.03	tel2	GO:0070209	ASTRA complex
+SPAC458.05	pik3	GO:0005942	phosphatidylinositol 3-kinase complex
+SPAPYUG7.02c	sin1	GO:0031932	TORC2 complex
+SPAC11H11.05c	fta6	GO:0031511	Mis6-Sim4 complex
+SPAC11H11.06	arp2	GO:0005885	Arp2/3 protein complex
+SPAC22F8.05	SPAC22F8.05	GO:0005946	alpha,alpha-trehalose-phosphate synthase complex (UDP-forming)
+SPAC22F8.06	pam1	GO:0019774	proteasome core complex, beta-subunit complex
+SPAC20G4.01	caf16	GO:0030014	CCR4-NOT complex
+SPAC20G4.04c	hus1	GO:0030896	checkpoint clamp complex
+SPAC4F10.10c	mnn9	GO:0000136	alpha-1,6-mannosyltransferase complex
+SPAC4F10.11	spn1	GO:0031105	septin complex
+SPAC4F10.12	fta1	GO:0031511	Mis6-Sim4 complex
+SPAC4F10.14c	btf3	GO:0005854	nascent polypeptide-associated complex
+SPAPB8E5.02c	rpn502	GO:0008541	proteasome regulatory particle, lid subcomplex
+SPAPB8E5.09	rvb1	GO:0070209	ASTRA complex
+SPAC1B3.05	not3	GO:0030015	CCR4-NOT core complex
+SPAC1B3.13	nan1	GO:0034455	t-UTP complex
+SPAC1952.01	gab1	GO:0042765	GPI-anchor transamidase complex
+SPAC1952.07	rad1	GO:0030896	checkpoint clamp complex
+SPAC1952.12c	csn71	GO:0008180	COP9 signalosome
+SPAC890.02c	alp7	GO:0070850	TACC/TOG complex
+SPAC890.04c	SPAC890.04c	GO:0070545	PeBoW complex
+SPAC1006.02	asa1	GO:0070209	ASTRA complex
+SPAC1006.05c	och1	GO:0000136	alpha-1,6-mannosyltransferase complex
+SPAC1006.07	SPAC1006.07	GO:0016281	eukaryotic translation initiation factor 4F complex
+SPAC29A4.20	elp3	GO:0033588	Elongator holoenzyme complex
+SPAC29A4.08c	prp19	GO:0000151	ubiquitin ligase complex
+SPAC29A4.07	srb6	GO:0016592	mediator complex
+SPAC19D5.11c	ctf8	GO:0031390	Ctf18 RFC-like complex
+SPAC11E3.05	sea3	GO:0035859	Seh1-associated complex
+SPAC11E3.08c	nse6	GO:0030915	Smc5-Smc6 complex
+SPAP8A3.05	ski7	GO:0000178	exosome (RNase complex)
+SPAC4D7.09	tif223	GO:0005851	eukaryotic translation initiation factor 2B complex
+SPAC3G6.09c	tps2	GO:0005946	alpha,alpha-trehalose-phosphate synthase complex (UDP-forming)
+SPAC3G6.10c	vps51	GO:0000938	GARP complex
+SPAC29B12.06c	rcd1	GO:0030014	CCR4-NOT complex
+SPBC660.13c	ssb1	GO:0005662	DNA replication factor A complex
+SPBC660.15	SPBC660.15	GO:0005849	mRNA cleavage factor complex
+SPBC1271.02	stt3	GO:0008250	oligosaccharyltransferase complex
+SPBC1271.01c	pof13	GO:0000151	ubiquitin ligase complex
+SPBC106.06	cct4	GO:0005832	chaperonin-containing T-complex
+SPBC106.12c	SPBC106.12c	GO:0000347	THO complex
+SPBC106.13	SPBC106.13	GO:0034657	GID complex
+SPBC106.16	pre6	GO:0019773	proteasome core complex, alpha-subunit complex
+SPBC106.20	exo70	GO:0000145	exocyst
+SPBC582.07c	rpn7	GO:0008541	proteasome regulatory particle, lid subcomplex
+SPBC428.01c	nup107	GO:0031080	nuclear pore outer ring
+SPBC947.08c	hip4	GO:0000417	HIR complex
+SPBC31F10.14c	hip3	GO:0000417	HIR complex
+SPBC31F10.13c	hip1	GO:0000417	HIR complex
+SPBC15D4.03	slm9	GO:0000417	HIR complex
+SPBC428.13c	mob1	GO:0034973	Sid2-Mob1 complex
+SPBC428.19c	utp15	GO:0034455	t-UTP complex
+SPBC902.02c	ctf18	GO:0031390	Ctf18 RFC-like complex
+SPBC1685.03	sec11	GO:0005787	signal peptidase complex
+SPBC649.03	rhp14	GO:0000109	nucleotide-excision repair complex
+SPBC839.15c	tef103	GO:0005853	eukaryotic translation elongation factor 1 complex
+SPBC947.12	kms2	GO:0034993	LINC complex
+SPBC947.11c	elg1	GO:0031391	Elg1 RFC-like complex
+SPBPJ4664.01	dps1	GO:0032476	decaprenyl diphosphate synthase complex
+SPBC119.01	rpn3	GO:0008541	proteasome regulatory particle, lid subcomplex
+SPBC119.07	ppk19	GO:0005942	phosphatidylinositol 3-kinase complex
+SPBC577.10	pre4	GO:0019774	proteasome core complex, beta-subunit complex
+SPBC36.08c	cog2	GO:0017119	Golgi transport complex
+SPBC36.07	elp1	GO:0033588	Elongator holoenzyme complex
+SPBC713.10	tim16	GO:0001405	presequence translocase-associated import motor
+SPBC216.06c	swi1	GO:0031298	replication fork protection complex
+SPBC216.07c	tor2	GO:0031931	TORC1 complex
+SPBC216.07c	tor2	GO:0031931	TORC1 complex
+SPBC216.07c	tor2	GO:0034064	Tor2-Mei2-Ste11 complex
+SPBC646.03	her2	GO:0030956	glutamyl-tRNA(Gln) amidotransferase complex
+SPBC646.11	cct6	GO:0005832	chaperonin-containing T-complex
+SPBC646.16	scl1	GO:0019773	proteasome core complex, alpha-subunit complex
+SPBP35G2.06c	nup131	GO:0031080	nuclear pore outer ring
+SPBP35G2.07	ilv1	GO:0005948	acetolactate synthase complex
+SPBP35G2.08c	air1	GO:0031499	TRAMP complex
+SPBC146.01	med15	GO:0016592	mediator complex
+SPBC146.09c	lsd1	GO:0033193	Lsd1/2 complex
+SPBC337.05c	cct8	GO:0005832	chaperonin-containing T-complex
+SPBC1734.04	anp1	GO:0000136	alpha-1,6-mannosyltransferase complex
+SPBC1734.07c	trs8502	GO:0030008	TRAPP complex
+SPBC1709.08	cft1	GO:0005849	mRNA cleavage factor complex
+SPBC1709.15c	cft2	GO:0005849	mRNA cleavage factor complex
+SPBC1709.18	tif452	GO:0016281	eukaryotic translation initiation factor 4F complex
+SPBC409.04c	mis12	GO:0031617	NMS complex
+SPBC409.03	swi5	GO:0034974	Swi5-Swi2 complex
+SPBC409.05	skp1	GO:0043291	RAVE complex
+SPBC409.09c	mis13	GO:0031617	NMS complex
+SPBC409.19c	SPBC409.19c	GO:0001401	mitochondrial sorting and assembly machinery complex
+SPBC409.21	sec66	GO:0031207	Sec62/Sec63 complex
+SPBC4.04c	mcm2	GO:0042555	MCM complex
+SPBC4.07c	rpt2	GO:0008540	proteasome regulatory particle, base subcomplex
+SPBC651.10	nse5	GO:0030915	Smc5-Smc6 complex
+SPBC3D6.07	gpi3	GO:0000506	glycosylphosphatidylinositol-N-acetylglucosaminyltransferase (GPI-GnT) complex
+SPBC30B4.07c	tfb4	GO:0000439	core TFIIH complex
+SPBC27B12.01c	mmm1	GO:0032865	ERMES complex
+SPBC27B12.10c	tom7	GO:0005742	mitochondrial outer membrane translocase complex
+SPBC27B12.13	tom40	GO:0005742	mitochondrial outer membrane translocase complex
+SPBC17A3.01c	tim50	GO:0005744	mitochondrial inner membrane presequence translocase complex
+SPBC32H8.07	git5	GO:0005834	heterotrimeric G-protein complex
+SPBC32H8.10	cdk9	GO:0070693	P-TEFb-cap methyltransferase complex
+SPBC32H8.12c	act1	GO:0005884	actin filament
+SPBC11B10.03	cog8	GO:0017119	Golgi transport complex
+SPBC11B10.06	sws1	GO:0097196	Shu complex
+SPBC11B10.09	cdc2	GO:0000307	cyclin-dependent protein kinase holoenzyme complex
+SPBC83.07	jmj3	GO:0048189	Lid2 complex
+SPBC83.08	rvb2	GO:0070209	ASTRA complex
+SPBC83.14c	rfc5	GO:0031390	Ctf18 RFC-like complex
+SPBC83.14c	rfc5	GO:0031391	Elg1 RFC-like complex
+SPBC83.14c	rfc5	GO:0031389	Rad17 RFC-like complex
+SPBC28F2.06c	mdm12	GO:0032865	ERMES complex
+SPBC21B10.05c	pop3	GO:0031931	TORC1 complex
+SPBC21B10.05c	pop3	GO:0031931	TORC1 complex
+SPBC21B10.05c	pop3	GO:0031932	TORC2 complex
+SPBC19C2.09	sre1	GO:0032936	SREBP-SCAP complex
+SPBC19C2.11c	mdm34	GO:0032865	ERMES complex
+SPBC19C2.13c	ctu2	GO:0002144	cytosolic tRNA wobble base thiouridylase complex
+SPBC1D7.04	mlo3	GO:0000346	transcription export complex
+SPBC1D7.01	gim6	GO:0016272	prefoldin complex
+SPBC11G11.04	trs20	GO:0030008	TRAPP complex
+SPBC18H10.19	vps38	GO:0005942	phosphatidylinositol 3-kinase complex
+SPBC3H7.12	rav2	GO:0043291	RAVE complex
+SPBC3H7.11	abp140	GO:0005884	actin filament
+SPBC3H7.10	elp6	GO:0033588	Elongator holoenzyme complex
+SPBC3H7.09	erf2	GO:0031211	endoplasmic reticulum palmitoyltransferase complex
+SPBC3H7.06c	pof9	GO:0000151	ubiquitin ligase complex
+SPBP16F5.03c	tra1	GO:0070209	ASTRA complex
+SPBP16F5.04	ubc7	GO:0000151	ubiquitin ligase complex
+SPBC1A4.08c	cct3	GO:0005832	chaperonin-containing T-complex
+SPBC1A4.10c	pmc1	GO:0016592	mediator complex
+SPBP23A10.08	alp5	GO:0043189	H4/H2A histone acetyltransferase complex
+SPBP23A10.15c	qcr1	GO:0017087	mitochondrial processing peptidase complex
+SPBP23A10.16	sdh4	GO:0042721	mitochondrial inner membrane protein insertion complex
+SPBC29A3.03c	SPBC29A3.03c	GO:0034657	GID complex
+SPBC18E5.02c	SPBC18E5.02c	GO:0017059	serine C-palmitoyltransferase complex
+SPBC18E5.05c	elp5	GO:0033588	Elongator holoenzyme complex
+SPBC18E5.12c	mas2	GO:0017087	mitochondrial processing peptidase complex
+SPBC23G7.12c	rpt6	GO:0008540	proteasome regulatory particle, base subcomplex
+SPBC1711.03	aim27	GO:0072546	ER membrane protein complex
+SPBC1711.10c	npl4	GO:0034098	VCP-NPL4-UFD1 AAA ATPase complex
+SPBC1711.10c	npl4	GO:0036266	Cdc48p-Npl4p-Vms1p AAA ATPase complex
+SPBC1711.10c	npl4	GO:1990112	RQC complex
+SPBC17G9.04c	nup85	GO:0031080	nuclear pore outer ring
+SPBC17G9.09	tif213	GO:0005850	eukaryotic translation initiation factor 2 complex
+SPBC14C8.02	tim44	GO:0001405	presequence translocase-associated import motor
+SPBC14C8.04	ilv6	GO:0005948	acetolactate synthase complex
+SPBC14C8.06	arc1	GO:0005885	Arp2/3 protein complex
+SPBC15C4.01c	oca3	GO:0072546	ER membrane protein complex
+SPBC16H5.03c	fub2	GO:0031510	SUMO activating enzyme complex
+SPBC16H5.02	pfk1	GO:0005945	6-phosphofructokinase complex
+SPBC12D12.01	sad1	GO:0034993	LINC complex
+SPBC12D12.03	cct1	GO:0005832	chaperonin-containing T-complex
+SPBC12D12.06	srb11	GO:0016592	mediator complex
+SPBC24C6.06	gpa1	GO:0005834	heterotrimeric G-protein complex
+SPBC19G7.14c	cog5	GO:0017119	Golgi transport complex
+SPBC19G7.19	tom5	GO:0005742	mitochondrial outer membrane translocase complex
+SPBC19G7.16	iws1	GO:0008023	transcription elongation factor complex
+SPBC36B7.03	sec63	GO:0031207	Sec62/Sec63 complex
+SPBP18G5.03	toc1	GO:0031931	TORC1 complex
+SPBC1921.03c	mex67	GO:0042272	nuclear RNA export factor complex
+SPBC21D10.09c	rkr1	GO:1990112	RQC complex
+SPBC12C2.02c	ste20	GO:0031932	TORC2 complex
+SPBC29A10.04	psm1	GO:0008280	cohesin core heterodimer
+SPBC29A10.10c	dbl8	GO:0035649	Nrd1 complex
+SPBC2G5.02c	ckb2	GO:0034456	UTP-C complex
+SPBC2G5.02c	ckb2	GO:0005956	protein kinase CK2 complex
+SPBC2G5.02c	ckb2	GO:0005956	protein kinase CK2 complex
+SPBC2G5.03	ctu1	GO:0002144	cytosolic tRNA wobble base thiouridylase complex
+SPBC25B2.06c	btb2	GO:0000151	ubiquitin ligase complex
+SPBC25B2.11	pof2	GO:0000151	ubiquitin ligase complex
+SPBC6B1.09c	nbs1	GO:0030870	Mre11 complex
+SPBC4F6.13c	erb1	GO:0070545	PeBoW complex
+SPBC336.08	spc24	GO:0031617	NMS complex
+SPBC336.11	vps52	GO:0000938	GARP complex
+SPBC336.13c	SPBC336.13c	GO:0042720	mitochondrial inner membrane peptidase complex
+SPBC336.14c	ppk26	GO:0031251	PAN complex
+SPBC32F12.02	rec14	GO:0055087	Ski complex
+SPBC32F12.15	tfb5	GO:0000439	core TFIIH complex
+SPBC19C7.07c	sen34	GO:0000214	tRNA-intron endonuclease complex
+SPBP19A11.03c	mts4	GO:0008540	proteasome regulatory particle, base subcomplex
+SPBP19A11.06	lid2	GO:0048189	Lid2 complex
+SPBC1703.06	pof10	GO:0000151	ubiquitin ligase complex
+SPBC1703.15c	vps33	GO:0033263	CORVET complex
+SPBC2D10.07c	SPBC2D10.07c	GO:0042720	mitochondrial inner membrane peptidase complex
+SPBC2D10.16	mhf1	GO:0071821	FANCM-MHF complex
+SPBC13E7.10c	brf1	GO:0000126	transcription factor TFIIIB complex
+SPBC30D10.11	gpi1	GO:0000506	glycosylphosphatidylinositol-N-acetylglucosaminyltransferase (GPI-GnT) complex
+SPBC30D10.10c	tor1	GO:0031932	TORC2 complex
+SPBC30D10.10c	tor1	GO:0031932	TORC2 complex
+SPBC30D10.04	swi3	GO:0031298	replication fork protection complex
+SPBC1778.08c	arc3	GO:0005885	Arp2/3 protein complex
+SPBC4C3.10c	pre3	GO:0019774	proteasome core complex, beta-subunit complex
+SPBC4C3.07	eif6	GO:0005852	eukaryotic translation initiation factor 3 complex
+SPBC776.08c	utp22	GO:0034456	UTP-C complex
+SPBC776.10c	cog6	GO:0017119	Golgi transport complex
+SPBC776.17	rrp7	GO:0034456	UTP-C complex
+SPBC21.04	med8	GO:0016592	mediator complex
+SPBC21.04	med8	GO:0016592	mediator complex
+SPBC25H2.12c	cct7	GO:0005832	chaperonin-containing T-complex
+SPBC25H2.05	egd2	GO:0005854	nascent polypeptide-associated complex
+SPBC25H2.04c	tim22	GO:0042721	mitochondrial inner membrane protein insertion complex
+SPBC20F10.04c	nse4	GO:0030915	Smc5-Smc6 complex
+SPBC20F10.06	mad2	GO:0033597	mitotic checkpoint complex
+SPBC20F10.10	psl1	GO:0000307	cyclin-dependent protein kinase holoenzyme complex
+SPBC17D11.01	nep1	GO:0008180	COP9 signalosome
+SPBC17D11.06	spp2	GO:0005658	alpha DNA polymerase:primase complex
+SPBC17D11.07c	rpn2	GO:0008540	proteasome regulatory particle, base subcomplex
+SPBC11C11.03	ndc80	GO:0031617	NMS complex
+SPBC13A2.02	nup82	GO:0044614	nuclear pore cytoplasmic filaments
+SPBC13A2.02	nup82	GO:0044612	nuclear pore linkers
+SPBC1718.05	trs31	GO:0030008	TRAPP complex
+SPBC1105.06	pmc4	GO:0016592	mediator complex
+SPBC1105.07c	SPBC1105.07c	GO:0000346	transcription export complex
+SPBC1105.10	rav1	GO:0043291	RAVE complex
+SPBC887.22	new19	GO:0005787	signal peptidase complex
+SPBC16D10.03	pgp2	GO:0000408	EKC/KEOPS complex
+SPBP8B7.12c	fta3	GO:0031511	Mis6-Sim4 complex
+SPBC19F5.02c	utp4	GO:0034455	t-UTP complex
+SPBC19F5.05c	ppp1	GO:0070545	PeBoW complex
+SPBC25D12.03c	mcm7	GO:0042555	MCM complex
+SPBC25D12.04	suc22	GO:0005971	ribonucleoside-diphosphate reductase complex
+SPBC13G1.08c	ash2	GO:0048189	Lid2 complex
+SPBC13G1.13	tfb2	GO:0000439	core TFIIH complex
+SPBC31F10.04c	srb4	GO:0016592	mediator complex
+SPBC31F10.09c	nut2	GO:0016592	mediator complex
+SPBC31F10.14c	hip3	GO:0000417	HIR complex
+SPBC23E6.04c	utp10	GO:0034455	t-UTP complex
+SPBC23E6.07c	rfc1	GO:0031390	Ctf18 RFC-like complex
+SPBC23E6.07c	rfc1	GO:0031391	Elg1 RFC-like complex
+SPBC23E6.07c	rfc1	GO:0031389	Rad17 RFC-like complex
+SPBC23E6.08	sat1	GO:0032045	guanyl-nucleotide exchange factor complex
+SPBC211.04c	mcm6	GO:0042555	MCM complex
+SPBC211.06	gfh1	GO:0000930	gamma-tubulin complex
+SPBC1604.19c	trs8501	GO:0030008	TRAPP complex
+SPBC1604.17c	tti2	GO:0070209	ASTRA complex
+SPBC1604.15	gpi16	GO:0042765	GPI-anchor transamidase complex
+SPBC1604.10	srb7	GO:0016592	mediator complex
+SPBC26H8.04c	iml1	GO:1990130	Iml1 complex
+SPBC26H8.04c	iml1	GO:0035859	Seh1-associated complex
+SPBC32C12.02	ste11	GO:0034064	Tor2-Mei2-Ste11 complex
+SPBC3B9.03	srp101	GO:0005785	signal recognition particle receptor complex
+SPBC3B9.12	trs23	GO:0030008	TRAPP complex
+SPBC3B9.15c	scp1	GO:0032936	SREBP-SCAP complex
+SPBC3B9.16c	nup120	GO:0031080	nuclear pore outer ring
+SPBC3B9.19	mge1	GO:0001405	presequence translocase-associated import motor
+SPBC215.03c	csn1	GO:0008180	COP9 signalosome
+SPBC215.02	bob1	GO:0016272	prefoldin complex
+SPBC215.04	git11	GO:0005834	heterotrimeric G-protein complex
+SPBC215.08c	arg4	GO:0005951	carbamoyl-phosphate synthase complex
+SPBC215.15	sec13	GO:0035859	Seh1-associated complex
+SPBC1347.04	tim54	GO:0042721	mitochondrial inner membrane protein insertion complex
+SPBC1347.08c	SPBC1347.08c	GO:0032299	ribonuclease H2 complex
+SPBC1347.08c	SPBC1347.08c	GO:0032299	ribonuclease H2 complex
+SPBC56F2.09c	arg5	GO:0005951	carbamoyl-phosphate synthase complex
+SPBC56F2.01	pof12	GO:0000151	ubiquitin ligase complex
+SPBC14F5.02	trs65	GO:0030008	TRAPP complex
+SPBC14F5.08	med7	GO:0016592	mediator complex
+SPBC342.04	rpn1301	GO:0008541	proteasome regulatory particle, lid subcomplex
+SPBC16G5.01	rpn12	GO:0008541	proteasome regulatory particle, lid subcomplex
+SPBC16A3.09c	ufd1	GO:0034098	VCP-NPL4-UFD1 AAA ATPase complex
+SPBC16A3.09c	ufd1	GO:1990112	RQC complex
+SPBC16A3.01	spn3	GO:0031105	septin complex
+SPBC543.03c	pku80	GO:0043564	Ku70:Ku80 complex
+SPBC543.04	npr3	GO:0035859	Seh1-associated complex
+SPBC543.04	npr3	GO:1990130	Iml1 complex
+SPBC543.09	yta12	GO:0005745	m-AAA complex
+SPBC543.10	get1	GO:0043529	GET complex
+SPBC16C6.07c	rpt1	GO:0008540	proteasome regulatory particle, base subcomplex
+SPBC1539.05	cog3	GO:0017119	Golgi transport complex
+SPBC1539.09c	trp1	GO:0005950	anthranilate synthase complex
+SPBC1289.01c	chr4	GO:0000148	1,3-beta-D-glucan synthase complex
+SPBC1289.09	tim21	GO:0005744	mitochondrial inner membrane presequence translocase complex
+SPCC613.09	sen54	GO:0000214	tRNA-intron endonuclease complex
+SPCC330.01c	rhp16	GO:0000109	nucleotide-excision repair complex
+SPCC330.02	rhp7	GO:0000109	nucleotide-excision repair complex
+SPCC330.10	pcm1	GO:0070693	P-TEFb-cap methyltransferase complex
+SPCC330.11	btb1	GO:0000151	ubiquitin ligase complex
+SPCC320.04c	gem1	GO:0032865	ERMES complex
+SPCC1235.06	sif1	GO:0043529	GET complex
+SPCC1235.07	fta7	GO:0031511	Mis6-Sim4 complex
+SPCC1235.07	fta7	GO:0000776	kinetochore
+SPCC1235.10c	sec6	GO:0000145	exocyst
+SPCC794.09c	tef101	GO:0005853	eukaryotic translation elongation factor 1 complex
+SPCC553.09c	spb70	GO:0005658	alpha DNA polymerase:primase complex
+SPCC553.06	swp1	GO:0008250	oligosaccharyltransferase complex
+SPCC1682.02c	mcm3	GO:0042555	MCM complex
+SPCC1682.07	ssl1	GO:0000439	core TFIIH complex
+SPCC1682.10	rpn8	GO:0008541	proteasome regulatory particle, lid subcomplex
+SPCC1682.16	rpt4	GO:0008540	proteasome regulatory particle, base subcomplex
+SPCC306.05c	ins1	GO:0032936	SREBP-SCAP complex
+SPCC4G3.19	alp16	GO:0000930	gamma-tubulin complex
+SPCC4G3.15c	not2	GO:0030015	CCR4-NOT core complex
+SPCC4G3.10c	rhp42	GO:0000109	nucleotide-excision repair complex
+SPCC4G3.07c	phf1	GO:0033193	Lsd1/2 complex
+SPCC4G3.05c	mus81	GO:0048476	Holliday junction resolvase complex
+SPCC364.05	vps3	GO:0033263	CORVET complex
+SPCC970.09	sec8	GO:0000145	exocyst
+SPCC970.01	rad16	GO:0000109	nucleotide-excision repair complex
+SPCP31B10.03c	med31	GO:0016592	mediator complex
+SPCP31B10.03c	med31	GO:0016592	mediator complex
+SPCC1183.01	sec15	GO:0000145	exocyst
+SPCC31H12.08c	ccr4	GO:0030015	CCR4-NOT core complex
+SPCPJ732.01	vps5	GO:0030904	retromer complex
+SPCPJ732.01	vps5	GO:0030904	retromer complex
+SPCC18B5.10c	SPCC18B5.10c	GO:0000346	transcription export complex
+SPCC1020.11c	ecm6	GO:0072546	ER membrane protein complex
+SPCC1020.09	gnr1	GO:0005834	heterotrimeric G-protein complex
+SPCC1020.02	spc7	GO:0031617	NMS complex
+SPCC1393.04	fta4	GO:0031511	Mis6-Sim4 complex
+SPCC63.12c	pup3	GO:0019774	proteasome core complex, beta-subunit complex
+SPCC16A11.09c	tim23	GO:0005744	mitochondrial inner membrane presequence translocase complex
+SPCC16A11.16c	rpn1302	GO:0008541	proteasome regulatory particle, lid subcomplex
+SPCC16A11.17	mcm4	GO:0042555	MCM complex
+SPCC24B10.11c	mft1	GO:0000347	THO complex
+SPCC24B10.12	cgi121	GO:0000408	EKC/KEOPS complex
+SPCC24B10.14c	xlf1	GO:0032807	DNA ligase IV complex
+SPCC1795.04c	pre10	GO:0019773	proteasome core complex, alpha-subunit complex
+SPCC1795.01c	mad3	GO:0033597	mitotic checkpoint complex
+SPCC895.06	elp2	GO:0033588	Elongator holoenzyme complex
+SPCC895.07	alp14	GO:0070850	TACC/TOG complex
+SPCC825.02	gbs1	GO:0017177	glucosidase II complex
+SPCC1259.12c	vid30	GO:0034657	GID complex
+SPCC4B3.08	lsg1	GO:0032806	carboxy-terminal domain protein kinase complex
+SPCP25A2.03	SPCP25A2.03	GO:0000347	THO complex
+SPCC550.03c	SPCC550.03c	GO:0055087	Ski complex
+SPCC550.04c	gpi2	GO:0000506	glycosylphosphatidylinositol-N-acetylglucosaminyltransferase (GPI-GnT) complex
+SPCC550.13	dfp1	GO:0031431	Dbf4-dependent protein kinase complex
+SPCC23B6.05c	ssb3	GO:0005662	DNA replication factor A complex
+SPCC132.01c	mtr1	GO:1990112	RQC complex
+SPCC338.16	pof3	GO:0000151	ubiquitin ligase complex
+SPCC338.15	wbp1	GO:0008250	oligosaccharyltransferase complex
+SPCC338.13	cog4	GO:0017119	Golgi transport complex
+SPCC1281.03c	emc4	GO:0072546	ER membrane protein complex
+SPCC622.10c	sec5	GO:0000145	exocyst
+SPCC622.13c	tti1	GO:0070209	ASTRA complex
+SPCC11E10.02c	gpi8	GO:0042765	GPI-anchor transamidase complex
+SPCC11E10.06c	elp4	GO:0033588	Elongator holoenzyme complex
+SPCC11E10.07c	SPCC11E10.07c	GO:0005851	eukaryotic translation initiation factor 2B complex
+SPCC188.04c	spc25	GO:0031617	NMS complex
+SPCC584.01c	SPCC584.01c	GO:0009337	sulfite reductase complex (NADPH)
+SPCC584.04	sup35	GO:0018444	translation release factor complex
+SPCC1753.01c	ssb2	GO:0005662	DNA replication factor A complex
+SPCC162.12	tco89	GO:0031931	TORC1 complex
+SPCC777.08c	bit61	GO:0031932	TORC2 complex
+SPCC777.11	gtf1	GO:0030956	glutamyl-tRNA(Gln) amidotransferase complex
+SPCC777.13	vps35	GO:0030904	retromer complex
+SPCC777.13	vps35	GO:0030904	retromer complex
+SPCC663.12	cid12	GO:0031379	RNA-directed RNA polymerase complex
+SPCC1450.04	tef5	GO:0005853	eukaryotic translation elongation factor 1 complex
+SPCC1450.05c	rox3	GO:0016592	mediator complex
+SPCC1442.05c	mic26	GO:0061617	MICOS complex
+SPCC1442.06	pre8	GO:0019773	proteasome core complex, alpha-subunit complex
+SPCC1442.09	trp3	GO:0005950	anthranilate synthase complex
+SPCC285.14	trs130	GO:0030008	TRAPP complex
+SPCC1223.03c	gut2	GO:0009331	glycerol-3-phosphate dehydrogenase complex
+SPCC737.06c	gcs2	GO:0017109	glutamate-cysteine ligase complex
+SPCC737.07c	SPCC737.07c	GO:0005658	alpha DNA polymerase:primase complex
+SPCC18.04	pof6	GO:0000151	ubiquitin ligase complex
+SPCC18.06c	caf1	GO:0030015	CCR4-NOT core complex
+SPCC18.19c	ost5	GO:0008250	oligosaccharyltransferase complex
+SPCC18.11c	sdc1	GO:0048189	Lid2 complex
+SPCC4F11.04c	imt2	GO:0031501	mannosyltransferase complex
+SPCC1739.03	hrr1	GO:0031379	RNA-directed RNA polymerase complex
+SPCC576.10c	rpt3	GO:0008540	proteasome regulatory particle, base subcomplex
+SPCC576.12c	mhf2	GO:0071821	FANCM-MHF complex
+SPCC126.02c	pku70	GO:0043564	Ku70:Ku80 complex
+SPCC126.13c	SPCC126.13c	GO:0000118	histone deacetylase complex
+SPCC1620.05	SPCC1620.05	GO:0005968	Rab-protein geranylgeranyltransferase complex
+SPCC1620.08	SPCC1620.08	GO:0042709	succinate-CoA ligase complex
+SPCC1919.03c	amk2	GO:0031588	AMP-activated protein kinase complex
+SPCC1919.05	SPCC1919.05	GO:0055087	Ski complex
+SPCC1919.14c	bdp1	GO:0000126	transcription factor TFIIIB complex
+SPCC790.02	pep3	GO:0033263	CORVET complex
+SPCC965.04c	yme1	GO:0031942	i-AAA complex
+SPCC1827.08c	pof7	GO:0000151	ubiquitin ligase complex
+SPCC1827.04	vms1	GO:0036266	Cdc48p-Npl4p-Vms1p AAA ATPase complex
+SPAC57A10.02	cdr2	GO:0071341	medial cortical node
+SPAC644.06c	cdr1	GO:0071341	medial cortical node
+SPAC23H4.11c	cnl2	GO:0000776	kinetochore
+SPBC1A4.05	blt1	GO:0071341	medial cortical node
+SPCC18B5.03	wee1	GO:0071341	medial cortical node
+SPCC4B3.15	mid1	GO:0071341	medial cortical node
+SPAC23H4.11c	cnl2	GO:0000776	kinetochore
+SPBC32F12.16	gem7	GO:0032797	SMN complex
+SPBC27B12.13	tom40	GO:0046930	pore complex
+SPAC17G6.04c	cpp1	GO:0005965	protein farnesyltransferase complex
+SPAC23C11.03	mpp1	GO:0034457	Mpp10 complex
+SPAC24C9.07c	bgs2	GO:0000148	1,3-beta-D-glucan synthase complex
+SPAC6B12.10c	spp1	GO:1990077	primosome complex
+SPAC6F6.01	cch1	GO:0005891	voltage-gated calcium channel complex
+SPAC10F6.09c	psm3	GO:0008280	cohesin core heterodimer
+SPAPB1A10.04c	cwp1	GO:0005953	CAAX-protein geranylgeranyltransferase complex
+SPAPB1A10.04c	cwp1	GO:0005965	protein farnesyltransferase complex
+SPBC19C7.11	SPBC19C7.11	GO:0034707	chloride channel complex
+SPCC1840.02c	bgs4	GO:0000148	1,3-beta-D-glucan synthase complex
+SPBC17D11.06	spp2	GO:1990077	primosome complex
+SPBC2D10.14c	myo51	GO:0016459	myosin complex
+SPBC887.02	SPBC887.02	GO:0034707	chloride channel complex
+SPCC1620.05	SPCC1620.05	GO:0005968	Rab-protein geranylgeranyltransferase complex
+SPCC1919.10c	myo52	GO:0016459	myosin complex
+SPCC18.18c	fum1	GO:0045239	tricarboxylic acid cycle enzyme complex
+SPBC215.05	gpd1	GO:0009331	glycerol-3-phosphate dehydrogenase complex
+SPBC32F12.04	gtb1	GO:0000930	gamma-tubulin complex
+SPBC32F12.04	gtb1	GO:0005874	microtubule
+SPAC2E1P5.04c	cwg2	GO:0005953	CAAX-protein geranylgeranyltransferase complex
+SPAC2E1P5.04c	cwg2	GO:0005953	CAAX-protein geranylgeranyltransferase complex
+SPBC1815.01	eno101	GO:0000015	phosphopyruvate hydratase complex
+SPAC167.02	ptb1	GO:0005968	Rab-protein geranylgeranyltransferase complex
+SPAC23C11.16	plo1	GO:0000776	kinetochore
+SPAC14C4.13	rad17	GO:0031389	Rad17 RFC-like complex
+SPAC19G12.02c	pms1	GO:0032300	mismatch repair complex
+SPAC3A12.11c	cwf2	GO:0000974	Prp19 complex
+SPAC23D3.04c	gpd2	GO:0009331	glycerol-3-phosphate dehydrogenase complex
+SPAC1F7.07c	fip1	GO:0033573	high-affinity iron permease complex
+SPBC19G7.05c	bgs1	GO:0000148	1,3-beta-D-glucan synthase complex
+SPBPB21E7.01c	eno102	GO:0000015	phosphopyruvate hydratase complex
+SPAC20H4.10	ufd2	GO:0000151	ubiquitin ligase complex
+SPAC19B12.03	bgs3	GO:0000148	1,3-beta-D-glucan synthase complex
+SPAC1635.01	SPAC1635.01	GO:0046930	pore complex
+SPBC1703.04	mlh1	GO:0032300	mismatch repair complex
+SPAC806.02c	SPAC806.02c	GO:0097361	CIA complex
+SPBC409.13	rib4	GO:0009349	riboflavin synthase complex
+SPBC409.09c	mis13	GO:0000444	MIS12/MIND type complex
+SPAC8E11.07c	alp31	GO:0005874	microtubule
+SPBC1105.17	cnp1	GO:0000776	kinetochore
+SPAC3G9.01	nsk1	GO:0044816	Nsk1-Dlc1 complex
+SPAC1805.08	dlc1	GO:0044816	Nsk1-Dlc1 complex
+SPCC74.03c	ssp2	GO:0031588	AMP-activated protein kinase complex
+SPAC1556.08c	cbs2	GO:0031588	AMP-activated protein kinase complex
+SPCC1919.03c	amk2	GO:0031588	AMP-activated protein kinase complex
+SPBC16H5.11c	skb1	GO:0071521	Cdc42 GTPase complex
+SPAC110.03	cdc42	GO:0071521	Cdc42 GTPase complex
+SPBC1604.14c	shk1	GO:0071521	Cdc42 GTPase complex
+SPBC776.12c	hsk1	GO:0031431	Dbf4-dependent protein kinase complex
+SPCC550.13	dfp1	GO:0031431	Dbf4-dependent protein kinase complex
+SPAC1783.05	hrp1	GO:0016592	mediator complex
+SPBC146.01	med15	GO:0016592	mediator complex
+SPAP27G11.04c	tad3	GO:0052718	tRNA-specific adenosine-34 deaminase complex
+SPBC16D10.10	tad2	GO:0052718	tRNA-specific adenosine-34 deaminase complex
+SPBC776.12c	hsk1	GO:0031431	Dbf4-dependent protein kinase complex
+SPCC550.13	dfp1	GO:0031431	Dbf4-dependent protein kinase complex
+SPBC16G5.12c	top3	GO:0031422	RecQ helicase-Topo III complex
+SPBC29A10.03c	pcf1	GO:0033186	CAF-1 complex
+SPAC25H1.06	pcf3	GO:0033186	CAF-1 complex
+SPAC26H5.03	pcf2	GO:0033186	CAF-1 complex
+SPCC645.04	nse3	GO:0030915	Smc5-Smc6 complex
+SPAC14C4.02c	smc5	GO:0030915	Smc5-Smc6 complex
+SPAC16A10.06c	nse2	GO:0030915	Smc5-Smc6 complex
+SPCC550.05	nse1	GO:0030915	Smc5-Smc6 complex
+SPCC5E4.06	smc6	GO:0030915	Smc5-Smc6 complex
+SPCC645.04	nse3	GO:0030915	Smc5-Smc6 complex
+SPAC12B10.10	nod1	GO:0071341	medial cortical node
+SPAC31A2.16	gef2	GO:0071341	medial cortical node
+SPAC1556.08c	cbs2	GO:0031588	AMP-activated protein kinase complex
+SPAC1556.08c	cbs2	GO:0031588	AMP-activated protein kinase complex
+SPAC1556.08c	cbs2	GO:0031588	AMP-activated protein kinase complex
+SPAC22H10.04	ppa3	GO:0090443	FAR/SIN/STRIPAK complex
+SPAC2C4.10c	csc4	GO:0090443	FAR/SIN/STRIPAK complex
+SPAP8A3.09c	paa1	GO:0090443	FAR/SIN/STRIPAK complex
+SPBC1773.01	far8	GO:0090443	FAR/SIN/STRIPAK complex
+SPBC27B12.04c	far11	GO:0090443	FAR/SIN/STRIPAK complex
+SPBC3H7.13	far10	GO:0090443	FAR/SIN/STRIPAK complex
+SPAC821.05	tif38	GO:0005852	eukaryotic translation initiation factor 3 complex
+SPAC3F10.04	gsa1	GO:0036087	glutathione synthase complex
+SPAC23H3.08c	bub3	GO:1990298	bub1-bub3 complex
+SPCC1322.12c	bub1	GO:1990298	bub1-bub3 complex
+SPBC409.07c	wis1	GO:1990315	Mcs4 RR-MAPKKK complex
+SPAC1006.09	win1	GO:1990315	Mcs4 RR-MAPKKK complex
+SPBC887.10	mcs4	GO:1990315	Mcs4 RR-MAPKKK complex
+SPBC32H8.10	cdk9	GO:0000307	cyclin-dependent protein kinase holoenzyme complex
+SPBC32F12.06	pch1	GO:0000307	cyclin-dependent protein kinase holoenzyme complex
+SPAC13C5.07	mre11	GO:0030870	Mre11 complex
+SPBC6B1.09c	nbs1	GO:0030870	Mre11 complex
+SPBC16H5.02	pfk1	GO:0005945	6-phosphofructokinase complex
+SPAPB17E12.06	sos7	GO:0031617	NMS complex
+SPAPB17E12.06	sos7	GO:0031617	NMS complex
+SPAPB17E12.06	sos7	GO:0031617	NMS complex
+SPBC211.04c	mcm6	GO:0097373	MCM core complex
+SPCC16A11.17	mcm4	GO:0097373	MCM core complex
+SPBC6B1.04	mde4	GO:0033551	monopolin complex
+SPAC11E3.03	csm1	GO:0033551	monopolin complex
+SPCC4G3.18	rix1	GO:0097344	Rix1 complex
+SPAC13G7.08c	crb3	GO:0097344	Rix1 complex
+SPCC1393.06c	ipi1	GO:0097344	Rix1 complex
+SPBC211.04c	mcm6	GO:0097373	MCM core complex
+SPBC25D12.03c	mcm7	GO:0097373	MCM core complex
+SPCC16A11.17	mcm4	GO:0097373	MCM core complex
+SPAC6G9.16c	xrc4	GO:0032807	DNA ligase IV complex
+SPCC1183.05c	lig4	GO:0032807	DNA ligase IV complex
+SPAC17G8.12	sec3	GO:0000145	exocyst
+SPAC17G8.12	sec3	GO:0000145	exocyst
+SPAC17G8.12	sec3	GO:0000145	exocyst
+SPBC106.10	pka1	GO:0005952	cAMP-dependent protein kinase complex
+SPAC8C9.03	cgs1	GO:0005952	cAMP-dependent protein kinase complex
+SPAC637.10c	rpn10	GO:0008540	proteasome regulatory particle, base subcomplex
+SPAC27F1.02c	cdc8	GO:0005884	actin filament
+SPAC1A6.07	sle1	GO:0036286	eisosome filament
+SPCC736.15	pil1	GO:0036286	eisosome filament
+SPAC23H4.17c	srb10	GO:0016592	mediator complex
+SPAC644.12	cdc5	GO:0000974	Prp19 complex
+SPAC29A4.08c	prp19	GO:0000974	Prp19 complex
+SPAC2C4.03c	smd2	GO:0000974	Prp19 complex
+SPAC3A12.11c	cwf2	GO:0000974	Prp19 complex
+SPAC4F8.12c	spp42	GO:0000974	Prp19 complex
+SPBC211.02c	cwf3	GO:0000974	Prp19 complex
+SPBC215.12	cwf10	GO:0000974	Prp19 complex
+SPBC28F2.04c	cwf7	GO:0000974	Prp19 complex
+SPBC31F10.11c	cwf4	GO:0000974	Prp19 complex
+SPBP22H7.07	prp5	GO:0000974	Prp19 complex
+SPCC550.02c	cwf5	GO:0000974	Prp19 complex
+SPAC4D7.05	sum1	GO:0005852	eukaryotic translation initiation factor 3 complex
+SPBC11B10.09	cdc2	GO:0000307	cyclin-dependent protein kinase holoenzyme complex
+SPBC1734.14c	suc1	GO:0000307	cyclin-dependent protein kinase holoenzyme complex
+SPBC211.04c	mcm6	GO:0097373	MCM core complex
+SPBC25D12.03c	mcm7	GO:0097373	MCM core complex
+SPCC16A11.17	mcm4	GO:0097373	MCM core complex
+SPAC14C4.02c	smc5	GO:0030915	Smc5-Smc6 complex
+SPCC5E4.06	smc6	GO:0030915	Smc5-Smc6 complex
+SPBC32F12.06	pch1	GO:0000307	cyclin-dependent protein kinase holoenzyme complex
+SPAC16A10.05c	dad1	GO:0000776	kinetochore
+SPAC821.03c	slf1	GO:1990463	lateral cortical node
+SPBC16H5.11c	skb1	GO:1990463	lateral cortical node
+SPAC3G6.02	rpn15	GO:0008541	proteasome regulatory particle, lid subcomplex
+SPAC1687.20c	mis6	GO:0031511	Mis6-Sim4 complex
+SPAC11H11.05c	fta6	GO:0031511	Mis6-Sim4 complex
+SPAC1783.03	fta2	GO:0031511	Mis6-Sim4 complex
+SPAC23H4.11c	cnl2	GO:0031511	Mis6-Sim4 complex
+SPAC25B8.14	mal2	GO:0031511	Mis6-Sim4 complex
+SPAC4F10.12	fta1	GO:0031511	Mis6-Sim4 complex
+SPBC18E5.03c	sim4	GO:0031511	Mis6-Sim4 complex
+SPBC21.01	mis17	GO:0031511	Mis6-Sim4 complex
+SPBP22H7.09c	mis15	GO:0031511	Mis6-Sim4 complex
+SPBP8B7.12c	fta3	GO:0031511	Mis6-Sim4 complex
+SPCC1235.07	fta7	GO:0031511	Mis6-Sim4 complex
+SPCC1393.04	fta4	GO:0031511	Mis6-Sim4 complex
+SPAC4F8.13c	rng2	GO:0071341	medial cortical node
+SPAP8A3.08	cdc4	GO:0071341	medial cortical node
+SPBC14C8.01c	cut2	GO:1990520	separase-securin complex
+SPCC5E4.04	cut1	GO:1990520	separase-securin complex
+SPBC146.07	prp2	GO:0089701	U2AF
+SPAP8A3.06	uaf2	GO:0089701	U2AF
+SPBC1773.01	far8	GO:0090443	FAR/SIN/STRIPAK complex
+SPBC27B12.04c	far11	GO:0090443	FAR/SIN/STRIPAK complex
+SPBC3H7.13	far10	GO:0090443	FAR/SIN/STRIPAK complex
+SPBC800.05c	atb2	GO:0005874	microtubule
+SPBC776.12c	hsk1	GO:0031431	Dbf4-dependent protein kinase complex
+SPAC11E3.03	csm1	GO:0000776	kinetochore
+SPAC11E3.03	csm1	GO:0000776	kinetochore
+SPAC11E3.03	csm1	GO:0000776	kinetochore
+SPAC4F10.12	fta1	GO:0000776	kinetochore
+SPBC800.13	cnp20	GO:0000776	kinetochore
+SPBC1778.08c	arc3	GO:0005885	Arp2/3 protein complex
+SPBC409.05	skp1	GO:0017117	single-stranded DNA-dependent ATP-dependent DNA helicase complex
+SPBC336.01	fbh1	GO:0017117	single-stranded DNA-dependent ATP-dependent DNA helicase complex
+SPBC26H8.10	dis3	GO:0000178	exosome (RNase complex)
+SPAC1F3.01	rrp6	GO:0000178	exosome (RNase complex)
+SPAC22A12.12c	rrp40	GO:0000178	exosome (RNase complex)
+SPAC2F7.14c	rrp4	GO:0000178	exosome (RNase complex)
+SPAC3G9.10c	rrp41	GO:0000178	exosome (RNase complex)
+SPBC115.01c	rrp46	GO:0000178	exosome (RNase complex)
+SPBC16G5.10	rrp42	GO:0000178	exosome (RNase complex)
+SPBC17D1.03c	rrp43	GO:0000178	exosome (RNase complex)
+SPBC211.08c	mtr3	GO:0000178	exosome (RNase complex)
+SPCC1739.07	cti1	GO:0000178	exosome (RNase complex)
+SPCC1840.11	csl4	GO:0000178	exosome (RNase complex)
+SPCC757.08	rrp45	GO:0000178	exosome (RNase complex)
+SPBC211.04c	mcm6	GO:0097373	MCM core complex
+SPBC25D12.03c	mcm7	GO:0097373	MCM core complex
+SPCC16A11.17	mcm4	GO:0097373	MCM core complex
+SPAC12G12.13c	cid14	GO:0031499	TRAMP complex
+SPAC6F12.16c	mtr4	GO:0031499	TRAMP complex
+SPBP35G2.08c	air1	GO:0031499	TRAMP complex
+SPAC14C4.02c	smc5	GO:0030915	Smc5-Smc6 complex
+SPAC16A10.06c	nse2	GO:0030915	Smc5-Smc6 complex
+SPCC550.05	nse1	GO:0030915	Smc5-Smc6 complex
+SPCC5E4.06	smc6	GO:0030915	Smc5-Smc6 complex
+SPAC328.03	tps1	GO:0005946	alpha,alpha-trehalose-phosphate synthase complex (UDP-forming)
+SPAC19G12.15c	tpp1	GO:0005946	alpha,alpha-trehalose-phosphate synthase complex (UDP-forming)
+SPCC736.12c	mmi1	GO:1990251	Mmi1 nuclear focus complex
+SPAC1006.03c	red1	GO:1990251	Mmi1 nuclear focus complex
+SPAC7D4.14c	iss10	GO:1990251	Mmi1 nuclear focus complex
+SPAC2E1P5.04c	cwg2	GO:0005953	CAAX-protein geranylgeranyltransferase complex
+SPAPB1A10.04c	cwp1	GO:0005953	CAAX-protein geranylgeranyltransferase complex
+SPAC17G6.04c	cpp1	GO:0005965	protein farnesyltransferase complex
+SPBC337.12	red5	GO:1990477	NURS complex
+SPAC1006.03c	red1	GO:1990477	NURS complex
+SPAC17H9.02	mtl1	GO:1990477	NURS complex
+SPAC7D4.14c	iss10	GO:1990477	NURS complex
+SPBC725.08	pir2	GO:1990477	NURS complex
+SPBC902.04	rmn1	GO:1990477	NURS complex
+SPAC12B10.10	nod1	GO:0071341	medial cortical node
+SPAC31A2.16	gef2	GO:0071341	medial cortical node
+SPAC57A10.02	cdr2	GO:0071341	medial cortical node
+SPBC1A4.05	blt1	GO:0071341	medial cortical node
+SPAC1006.03c	red1	GO:1990345	MTREC complex
+SPAC17H9.02	mtl1	GO:1990345	MTREC complex
+SPCC736.15	pil1	GO:0036286	eisosome filament
+SPAC57A10.02	cdr2	GO:0071341	medial cortical node
+SPAC144.14	klp8	GO:0071341	medial cortical node
+SPAC644.06c	cdr1	GO:0071341	medial cortical node
+SPBC1A4.05	blt1	GO:0071341	medial cortical node
+SPCC18B5.03	wee1	GO:0071341	medial cortical node
+SPAC644.12	cdc5	GO:0000974	Prp19 complex
+SPAC29A4.08c	prp19	GO:0000974	Prp19 complex
+SPAC3A12.11c	cwf2	GO:0000974	Prp19 complex
+SPBC211.02c	cwf3	GO:0000974	Prp19 complex
+SPBC28F2.04c	cwf7	GO:0000974	Prp19 complex
+SPBC31F10.11c	cwf4	GO:0000974	Prp19 complex
+SPBC32F12.05c	cwf12	GO:0000974	Prp19 complex
+SPBC337.06c	cwf15	GO:0000974	Prp19 complex
+SPBC6B1.10	prp17	GO:0000974	Prp19 complex
+SPBP22H7.07	prp5	GO:0000974	Prp19 complex
+SPCC188.11	prp45	GO:0000974	Prp19 complex
+SPCC550.02c	cwf5	GO:0000974	Prp19 complex
+SPBC3E7.13c	syf2	GO:0000974	Prp19 complex
+SPAC27F1.04c	nuf2	GO:0031262	Ndc80 complex
+SPBC11C11.03	ndc80	GO:0031262	Ndc80 complex
+SPBC336.08	spc24	GO:0031262	Ndc80 complex
+SPCC188.04c	spc25	GO:0031262	Ndc80 complex
+SPCC4G3.05c	mus81	GO:0048476	Holliday junction resolvase complex
+SPAPB1E7.06c	eme1	GO:0048476	Holliday junction resolvase complex
+SPCC4G3.05c	mus81	GO:0048476	Holliday junction resolvase complex
+SPAPB1E7.06c	eme1	GO:0048476	Holliday junction resolvase complex
+SPAC1782.09c	clp1	GO:0000776	kinetochore
+SPAC19A8.12	dcp2	GO:0098745	Dcp1-Dcp2 complex
+SPBC3B9.21	dcp1	GO:0098745	Dcp1-Dcp2 complex
+SPCC1672.10	mis16	GO:0098654	CENP-A recruiting complex
+SPBC27B12.02	mis19	GO:0098654	CENP-A recruiting complex
+SPBC776.16	mis20	GO:0098654	CENP-A recruiting complex
+SPCC970.12	mis18	GO:0098654	CENP-A recruiting complex
+SPBC660.13c	ssb1	GO:0005662	DNA replication factor A complex
+SPAPB2B4.03	cig2	GO:0000307	cyclin-dependent protein kinase holoenzyme complex
+SPAC11E3.03	csm1	GO:0033551	monopolin complex
+SPBC6B1.04	mde4	GO:0033551	monopolin complex
+SPBC18E5.03c	sim4	GO:0031511	Mis6-Sim4 complex

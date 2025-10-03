@@ -1,0 +1,11 @@
+This file provides a list of complexes in fission yeast, with the standard gene names and systematic IDs of the annotated subunits, and supporting evidence and references. The dataset includes experimentally supported annotations, and annotations inferred from orthology. The file is created by querying the GO database for terms that are classified under "macromolecular complex" (GO:0032991) and have fission yeast genes annotated. To reduce redundancy in this dataset, if a gene product is annotated to both a general term (e.g. "ribosome") and a term representing a subcomplex (e.g. "cytosolic small ribosomal subunit"), only the more specific term is retained. Very general grouping terms (such as "macromolecular complex" or "protein complex") are also omitted from the file.
+
+Columns in Complex_annoation
+  acc           - GO term ID
+  name          - GO term name
+  systematic_id - Gene stable ID
+  symbol        - Gene name
+  full_name     - Gene product
+  code          - Evidence code
+  xref_dbname   - Source database
+  source        - Attributed references
