@@ -1,0 +1,6 @@
+
+NAME: DIP DATABASE
+TYPE: INTERACTIONS
+VERSION: 20140427
+SOURCE: http://dip.doe-mbi.ucla.edu/dip/Download.cgi
+UPDATED: 28/05/2014
