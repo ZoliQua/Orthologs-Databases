@@ -1,0 +1,43 @@
+=======================
+=== UNIPROT MAPPING ===
+=======================
+
+HUMAN
+====
+Ensemble.org BioMart Tool 
+File: http://www.ensembl.org/biomart/martview/
+Date: 02 / 12 / 2015
+Nr of Rows: 
+
+
+ARABIDOPSIS
+===========
+TAIR mapping
+13,737 out of 13,746 identifiers mapped to 17,897 identifiers in the target data set
+FINAL: 17,989 ROWS
+
+DROPSOPHILA
+===========
+FlyBase own program mapping
+7,892 out of 9,190 identifiers mapped to 15,713 identifiers in the target data set
+FINAL: 15,713 ROWS
+
+CEREVISIAE
+==========
+Date: 02 / 12 / 2015
+File: http://www.uniprot.org/docs/yeast.txt (exported by Excel and alighted by spaces)
+Nr of Rows: 6,725 ROWS
+
+POMBE
+======
+Date: 02 / 12 / 2015
+File: ftp://ftp.ebi.ac.uk/pub/databases/pombase/pombe/Mappings/PomBase2UniProt.tsv
+Nr of Rows: 5,143 ROWS
+
+
+
+ALL ENTREZ
+===========
+UniProt KB to EntrezID
+49,920 out of 55,077 identifiers mapped to 42,947 identifiers in the target data set
+FINAL: 50,454 ROWS

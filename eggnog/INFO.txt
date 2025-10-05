@@ -1,0 +1,19 @@
+
+NAME: EggNOG DATABASE
+TYPE: ORTHOLOGS
+VERSION: version 4.5
+SOURCE: eggnogdb.embl.de
+UPDATED: 03/12/2015
+
+4 FILES DOWNLOADED (v4)
+
+NOG.description.txt.gz - NOG groups description
+NOG.funccat.txt.gz - NOG categories as Tatusov et al described
+NOG.members.txt.gz - members of NOG groups
+eggnogv4.species.txt - Members in NOG database
+
+Now:
+
+euNOG.annotations.tsv.gz
+euNOG.members.tsv.gz
+
