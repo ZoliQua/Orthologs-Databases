@@ -1,0 +1,14 @@
+
+NAME: FlyBase DataBase
+TYPE: General Drosophila DB
+VERSION: 2014_03
+SOURCE: http://flybase.org/static_pages/downloads/bulkdata7.html
+UPDATED: 29/05/2014
+
+DOWNLOADED: 
+
+http://flybase.org/static_pages/downloads/FB2014_03/genes/fbgn_fbtr_fbpp_fb_2014_03.tsv.gz
+fbgn_fbtr_fbpp_fb_2014_03.tsv.gz - FBgn, FBtr, FBpp rows
+
+ftp://ftp.flybase.net/releases/current/collaborators/pmid_fbgn_uniprot_fb_2014_03.tsv.gz
+pmid_fbgn_uniprot_fb_2014_03.tsv.gz - FBgn to uniprot
