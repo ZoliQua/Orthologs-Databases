@@ -1,0 +1,935 @@
+TAIR	Q9LVA7	AT5G62290	GO:0006884	cell volume homeostasis	AT5G62290	NCBITaxon:3702
+TAIR	Q9LVA7	AT5G62290	GO:0006884	cell volume homeostasis	AT5G62290	NCBITaxon:3702
+TAIR	Q8VZS9	CCS52A2	GO:0008361	regulation of cell size	AT4G11920	NCBITaxon:3702
+TAIR	Q9LMP1	WAK2	GO:0009992	cellular water homeostasis	AT1G21270	NCBITaxon:3702
+TAIR	Q9LMP1	WAK2	GO:0009992	cellular water homeostasis	AT1G21270	NCBITaxon:3702
+TAIR	Q9SFU0	ERMO2	GO:0008361	regulation of cell size	AT3G07100	NCBITaxon:3702
+TAIR	Q9LJD8	MAPKKK7	GO:0061387	regulation of extent of cell growth	AT3G13530	NCBITaxon:3702
+TAIR	P33487	ABP1	GO:0045793	positive regulation of cell size	AT4G02980	NCBITaxon:3702
+TAIR	F4IME8	NAC036	GO:0045792	negative regulation of cell size	AT2G17040	NCBITaxon:3702
+TAIR	Q9M2Q6	SPL15	GO:0008361	regulation of cell size	AT3G57920	NCBITaxon:3702
+TAIR	Q6R8G6	SHB1	GO:0045793	positive regulation of cell size	AT4G25350	NCBITaxon:3702
+TAIR	Q38895	SUP	GO:0008361	regulation of cell size	AT3G23130	NCBITaxon:3702
+TAIR	C0SVC6	SUP	GO:0008361	regulation of cell size	AT3G23130	NCBITaxon:3702
+TAIR	Q9LS09	ASF1B	GO:0008361	regulation of cell size	anti- silencing function 1b	NCBITaxon:3702
+TAIR	Q9LSD5	TCP20	GO:0008361	regulation of cell size	AT3G27010	NCBITaxon:3702
+TAIR	Q9SGY2	ACLA-1	GO:0045793	positive regulation of cell size	AT1G10670	NCBITaxon:3702
+TAIR	F4I5V8	ACLA-1	GO:0045793	positive regulation of cell size	AT1G10670	NCBITaxon:3702
+TAIR	Q9FII2	CFK1	GO:0008361	regulation of cell size	AT5G42350	NCBITaxon:3702
+TAIR	Q9C598	ATAF2	GO:0008361	regulation of cell size		NCBITaxon:3702
+TAIR	O64647	TCP9	GO:0008361	regulation of cell size	AT2G45680	NCBITaxon:3702
+TAIR	Q9C9M6	SGA2	GO:0008361	regulation of cell size		NCBITaxon:3702
+TAIR	Q9LJX0	ABCB19	GO:0008361	regulation of cell size	AT3G28860	NCBITaxon:3702
+TAIR	Q9ZR72	ABCB1	GO:0008361	regulation of cell size	AT2G36910	NCBITaxon:3702
+TAIR	Q9C5P0	SDG21	GO:0008361	regulation of cell size	AT2G24740	NCBITaxon:3702
+TAIR	Q06611	PIP1B	GO:0009992	cellular water homeostasis	plasma membrane intrinsic protein 1B	NCBITaxon:3702
+TAIR	A8MRW1	PIP1B	GO:0009992	cellular water homeostasis	plasma membrane intrinsic protein 1B	NCBITaxon:3702
+TAIR	B9DFR9	PIP1B	GO:0009992	cellular water homeostasis	plasma membrane intrinsic protein 1B	NCBITaxon:3702
+TAIR	D9IX99	PIP1B	GO:0009992	cellular water homeostasis	plasma membrane intrinsic protein 1B	NCBITaxon:3702
+TAIR	Q941L3	BON1	GO:0045793	positive regulation of cell size	AT5G61900	NCBITaxon:3702
+WB	Q11184	let-756	GO:0048841	regulation of axon extension involved in axon guidance		NCBITaxon:6239
+WB	O44743	let-607	GO:0008361	regulation of cell size		NCBITaxon:6239
+WB	D3YT24	mig-32	GO:0048841	regulation of axon extension involved in axon guidance		NCBITaxon:6239
+WB	Q19336	mig-32	GO:0048841	regulation of axon extension involved in axon guidance		NCBITaxon:6239
+WB	C0P283	unc-119	GO:0030517	negative regulation of axon extension		NCBITaxon:6239
+WB	G5EGP9	unc-119	GO:0030517	negative regulation of axon extension		NCBITaxon:6239
+WB	Q10658	unc-119	GO:0030517	negative regulation of axon extension		NCBITaxon:6239
+WB	P23678	unc-104	GO:0030516	regulation of axon extension		NCBITaxon:6239
+WB	E0AHC3	unc-76	GO:0030516	regulation of axon extension		NCBITaxon:6239
+WB	E0AHC4	unc-76	GO:0030516	regulation of axon extension		NCBITaxon:6239
+WB	E0AHC5	unc-76	GO:0030516	regulation of axon extension		NCBITaxon:6239
+WB	E0AHC6	unc-76	GO:0030516	regulation of axon extension		NCBITaxon:6239
+WB	Q7JL61	unc-76	GO:0030516	regulation of axon extension		NCBITaxon:6239
+WB	Q7JL62	unc-76	GO:0030516	regulation of axon extension		NCBITaxon:6239
+WB	E0AHC3	unc-76	GO:0030516	regulation of axon extension		NCBITaxon:6239
+WB	E0AHC4	unc-76	GO:0030516	regulation of axon extension		NCBITaxon:6239
+WB	E0AHC5	unc-76	GO:0030516	regulation of axon extension		NCBITaxon:6239
+WB	E0AHC6	unc-76	GO:0030516	regulation of axon extension		NCBITaxon:6239
+WB	Q7JL61	unc-76	GO:0030516	regulation of axon extension		NCBITaxon:6239
+WB	Q7JL62	unc-76	GO:0030516	regulation of axon extension		NCBITaxon:6239
+WB	C4ALD5	unc-73	GO:0045773	positive regulation of axon extension		NCBITaxon:6239
+WB	H2KYM2	unc-73	GO:0045773	positive regulation of axon extension		NCBITaxon:6239
+WB	H2KYM3	unc-73	GO:0045773	positive regulation of axon extension		NCBITaxon:6239
+WB	H2KYM4	unc-73	GO:0045773	positive regulation of axon extension		NCBITaxon:6239
+WB	O61528	unc-73	GO:0045773	positive regulation of axon extension		NCBITaxon:6239
+WB	Q7JNG4	unc-73	GO:0045773	positive regulation of axon extension		NCBITaxon:6239
+WB	Q7JNG6	unc-73	GO:0045773	positive regulation of axon extension		NCBITaxon:6239
+WB	Q7KPP4	unc-73	GO:0045773	positive regulation of axon extension		NCBITaxon:6239
+WB	Q95Q51	unc-73	GO:0045773	positive regulation of axon extension		NCBITaxon:6239
+WB	A7LPF8	unc-69	GO:0030516	regulation of axon extension		NCBITaxon:6239
+WB	G5EDQ5	unc-69	GO:0030516	regulation of axon extension		NCBITaxon:6239
+WB	Q9U377	unc-69	GO:0030516	regulation of axon extension		NCBITaxon:6239
+WB	C8JQR2	unc-53	GO:0045773	positive regulation of axon extension		NCBITaxon:6239
+WB	G5EBX1	unc-53	GO:0045773	positive regulation of axon extension		NCBITaxon:6239
+WB	G5EEU6	unc-53	GO:0045773	positive regulation of axon extension		NCBITaxon:6239
+WB	Q7YSI9	unc-53	GO:0045773	positive regulation of axon extension		NCBITaxon:6239
+WB	Q23023	unc-51	GO:0008361	regulation of cell size		NCBITaxon:6239
+WB	Q23023	unc-51	GO:0030516	regulation of axon extension		NCBITaxon:6239
+WB	Q26261	unc-5	GO:0045773	positive regulation of axon extension		NCBITaxon:6239
+WB	V6CK86	unc-5	GO:0045773	positive regulation of axon extension		NCBITaxon:6239
+WB	V6CLG6	unc-5	GO:0045773	positive regulation of axon extension		NCBITaxon:6239
+WB	V6CLK6	unc-5	GO:0045773	positive regulation of axon extension		NCBITaxon:6239
+WB	V6CLL7	unc-5	GO:0045773	positive regulation of axon extension		NCBITaxon:6239
+WB	G5EEL5	dbl-1	GO:0045793	positive regulation of cell size		NCBITaxon:6239
+WB	Q8I4N4	daf-11	GO:0030516	regulation of axon extension		NCBITaxon:6239
+WB	Q7YWQ1	aqp-12	GO:0009992	cellular water homeostasis		NCBITaxon:6239
+WB	G5EFZ5	icln-1	GO:0006884	cell volume homeostasis		NCBITaxon:6239
+WB	G5EG22	icln-1	GO:0006884	cell volume homeostasis		NCBITaxon:6239
+WB	Q22717	hlh-3	GO:0048841	regulation of axon extension involved in axon guidance		NCBITaxon:6239
+WB	Q17389	cul-1	GO:0008361	regulation of cell size		NCBITaxon:6239
+WB	G5EBU4	zag-1	GO:0045773	positive regulation of axon extension		NCBITaxon:6239
+WB	Q7Z137	aqp-8	GO:0009992	cellular water homeostasis		NCBITaxon:6239
+WB	Q7Z138	aqp-8	GO:0009992	cellular water homeostasis		NCBITaxon:6239
+WB	Q21473	aqp-7	GO:0009992	cellular water homeostasis		NCBITaxon:6239
+WB	C9IY25	aqp-6	GO:0009992	cellular water homeostasis		NCBITaxon:6239
+WB	D5MCS1	aqp-6	GO:0009992	cellular water homeostasis		NCBITaxon:6239
+WB	H2FLH4	aqp-6	GO:0009992	cellular water homeostasis		NCBITaxon:6239
+WB	Q18352	aqp-6	GO:0009992	cellular water homeostasis		NCBITaxon:6239
+WB	Q18469	aqp-5	GO:0009992	cellular water homeostasis		NCBITaxon:6239
+WB	G5EEK0	aqp-4	GO:0009992	cellular water homeostasis		NCBITaxon:6239
+WB	A0A061ADS9	aqp-3	GO:0009992	cellular water homeostasis		NCBITaxon:6239
+WB	Q9XW36	aqp-3	GO:0009992	cellular water homeostasis		NCBITaxon:6239
+WB	Q17571	aqp-2	GO:0009992	cellular water homeostasis		NCBITaxon:6239
+WB	Q7JMQ6	aqp-2	GO:0009992	cellular water homeostasis		NCBITaxon:6239
+WB	Q19949	aqp-1	GO:0009992	cellular water homeostasis		NCBITaxon:6239
+WB	Q8IG23	aqp-1	GO:0009992	cellular water homeostasis		NCBITaxon:6239
+WB	Q19204	adt-2	GO:0008361	regulation of cell size		NCBITaxon:6239
+WB	Q7Z291	adt-2	GO:0008361	regulation of cell size		NCBITaxon:6239
+WB	Q7Z292	adt-2	GO:0008361	regulation of cell size		NCBITaxon:6239
+WB	G5EC89	ceh-17	GO:0030516	regulation of axon extension		NCBITaxon:6239
+WB	P30429	ced-4	GO:0008361	regulation of cell size		NCBITaxon:6239
+WB	Q9U1W1	tfg-1	GO:0008361	regulation of cell size		NCBITaxon:6239
+WB	Q21301	crml-1	GO:0048841	regulation of axon extension involved in axon guidance		NCBITaxon:6239
+WB	G5EEE2	tax-2	GO:0030516	regulation of axon extension		NCBITaxon:6239
+WB	Q93758	swan-1	GO:0030516	regulation of axon extension		NCBITaxon:6239
+WB	Q9U2G4	puf-3	GO:0009992	cellular water homeostasis		NCBITaxon:6239
+WB	Q03611	tax-4	GO:0030516	regulation of axon extension		NCBITaxon:6239
+WB	Q5FC64	spe-10	GO:0045793	positive regulation of cell size		NCBITaxon:6239
+WB	Q9TW67	png-1	GO:0048671	negative regulation of collateral sprouting		NCBITaxon:6239
+WB	P45897	sma-4	GO:0045793	positive regulation of cell size		NCBITaxon:6239
+WB	Q2L6Y5	sma-4	GO:0045793	positive regulation of cell size		NCBITaxon:6239
+WB	P45896	sma-3	GO:0045793	positive regulation of cell size		NCBITaxon:6239
+WB	G5EBH3	sma-1	GO:0045793	positive regulation of cell size		NCBITaxon:6239
+WB	G5EC35	sma-1	GO:0045793	positive regulation of cell size		NCBITaxon:6239
+WB	G5EFW3	sma-1	GO:0045793	positive regulation of cell size		NCBITaxon:6239
+WB	G5EG97	sma-1	GO:0045793	positive regulation of cell size		NCBITaxon:6239
+WB	G5EFX6	slt-1	GO:0048843	negative regulation of axon extension involved in axon guidance		NCBITaxon:6239
+WB	Q19469	sad-1	GO:0030516	regulation of axon extension		NCBITaxon:6239
+FB	P39572	gt	GO:0008361	regulation of cell size	giant	NCBITaxon:7227
+FB	Q9V3G1	RpL8	GO:0008361	regulation of cell size	Ribosomal protein L8	NCBITaxon:7227
+FB	P08646	Ras85D	GO:0008361	regulation of cell size	Ras oncogene at 85D	NCBITaxon:7227
+FB	P08646	Ras85D	GO:0045793	positive regulation of cell size	Ras oncogene at 85D	NCBITaxon:7227
+FB	Q9VBW3	Cad96Ca	GO:0045792	negative regulation of cell size	Cadherin 96Ca	NCBITaxon:7227
+FB	A1Z6W3	pk	GO:0045773	positive regulation of axon extension	prickle	NCBITaxon:7227
+FB	Q9VX32	RhoGAPp190	GO:0045792	negative regulation of cell size	Rho GTPase activating protein p190	NCBITaxon:7227
+FB	Q8INB9	Akt1	GO:0045793	positive regulation of cell size	Akt1	NCBITaxon:7227
+FB	Q8INB9	Akt1	GO:0045793	positive regulation of cell size	Akt1	NCBITaxon:7227
+FB	Q8INB9	Akt1	GO:0045793	positive regulation of cell size	Akt1	NCBITaxon:7227
+FB	Q8INB9	Akt1	GO:0045793	positive regulation of cell size	Akt1	NCBITaxon:7227
+FB	Q8INB9	Akt1	GO:0008361	regulation of cell size	Akt1	NCBITaxon:7227
+FB	Q8INB9	Akt1	GO:0045793	positive regulation of cell size	Akt1	NCBITaxon:7227
+FB	P40792	Rac1	GO:0045773	positive regulation of axon extension	Rac1	NCBITaxon:7227
+FB	P49071	MAPk-Ak2	GO:0045793	positive regulation of cell size	MAP kinase activated protein-kinase-2	NCBITaxon:7227
+FB	P09208	InR	GO:0008361	regulation of cell size	Insulin-like receptor	NCBITaxon:7227
+FB	P09208	InR	GO:0045793	positive regulation of cell size	Insulin-like receptor	NCBITaxon:7227
+FB	P09208	InR	GO:0045793	positive regulation of cell size	Insulin-like receptor	NCBITaxon:7227
+FB	P09208	InR	GO:0008361	regulation of cell size	Insulin-like receptor	NCBITaxon:7227
+FB	Q9NI63	Myt1	GO:0045793	positive regulation of cell size	Myt1	NCBITaxon:7227
+FB	Q9VZL6	CG14977	GO:0008361	regulation of cell size		NCBITaxon:7227
+FB	P20483	stg	GO:0060305	regulation of cell diameter	string	NCBITaxon:7227
+FB	P20483	stg	GO:0045792	negative regulation of cell size	string	NCBITaxon:7227
+FB	P51140	dsh	GO:0045773	positive regulation of axon extension	dishevelled	NCBITaxon:7227
+FB	P16621	Lar	GO:0048841	regulation of axon extension involved in axon guidance	Leukocyte-antigen-related-like	NCBITaxon:7227
+FB	Q9Y0Y6	Madm	GO:0008361	regulation of cell size	MLF1-adaptor molecule	NCBITaxon:7227
+FB	Q9VND8	Rheb	GO:0045793	positive regulation of cell size	Ras homolog enriched in brain ortholog (H. sapiens)	NCBITaxon:7227
+FB	Q9VT51	Ilp2	GO:0008361	regulation of cell size	Insulin-like peptide 2	NCBITaxon:7227
+FB	Q9W328	Lst8	GO:0045793	positive regulation of cell size		NCBITaxon:7227
+FB	P04197	Myb	GO:0045792	negative regulation of cell size	Myb oncogene-like	NCBITaxon:7227
+FB	Q9XTN2	chico	GO:0008361	regulation of cell size	chico	NCBITaxon:7227
+FB	Q9XTN2	chico	GO:0045793	positive regulation of cell size	chico	NCBITaxon:7227
+FB	Q9XTN2	chico	GO:0045793	positive regulation of cell size	chico	NCBITaxon:7227
+FB	Q9XTN2	chico	GO:0045793	positive regulation of cell size	chico	NCBITaxon:7227
+FB	Q9XTN2	chico	GO:0045793	positive regulation of cell size	chico	NCBITaxon:7227
+FB	Q9XTN2	chico	GO:0008361	regulation of cell size	chico	NCBITaxon:7227
+FB	Q9XTN2	chico	GO:0045793	positive regulation of cell size	chico	NCBITaxon:7227
+FB	Q9VCC0	CHORD	GO:0008361	regulation of cell size	CHORD	NCBITaxon:7227
+FB	Q9VGS2	Tctp	GO:0045793	positive regulation of cell size	Translationally controlled tumor protein ortholog (H. sapiens)	NCBITaxon:7227
+FB	Q9VQI9	lilli	GO:0008361	regulation of cell size	lilliputian	NCBITaxon:7227
+FB	Q9VUB4	Nprl3	GO:0045792	negative regulation of cell size	Nitrogen permease regulator-like 3	NCBITaxon:7227
+FB	O61443	p38b	GO:0045793	positive regulation of cell size	p38b MAP kinase	NCBITaxon:7227
+FB	O61443	p38b	GO:0045793	positive regulation of cell size	p38b MAP kinase	NCBITaxon:7227
+FB	Q9V5N8	stan	GO:0045773	positive regulation of axon extension	starry night	NCBITaxon:7227
+FB	Q9VXE5	mbt	GO:0045792	negative regulation of cell size	mushroom bodies tiny	NCBITaxon:7227
+FB	Q24509	Syx5	GO:0060305	regulation of cell diameter	Syntaxin 5	NCBITaxon:7227
+FB	Q09147	btl	GO:0030517	negative regulation of axon extension	breathless	NCBITaxon:7227
+FB	Q9VS60	SMSr	GO:0060305	regulation of cell diameter	SMSr	NCBITaxon:7227
+FB	Q9VK45	Tor	GO:0045793	positive regulation of cell size	Target of rapamycin	NCBITaxon:7227
+FB	Q9VK45	Tor	GO:0045793	positive regulation of cell size	Target of rapamycin	NCBITaxon:7227
+FB	Q9VK45	Tor	GO:0045793	positive regulation of cell size	Target of rapamycin	NCBITaxon:7227
+FB	Q9VK45	Tor	GO:0045793	positive regulation of cell size	Target of rapamycin	NCBITaxon:7227
+FB	Q9VK45	Tor	GO:0045793	positive regulation of cell size	Target of rapamycin	NCBITaxon:7227
+FB	Q24472	Rbf	GO:0008361	regulation of cell size	Retinoblastoma-family protein	NCBITaxon:7227
+FB	O62618	p38a	GO:0045793	positive regulation of cell size	p38a MAP kinase	NCBITaxon:7227
+FB	P28466	Wnt5	GO:0045773	positive regulation of axon extension	Wnt oncogene analog 5	NCBITaxon:7227
+FB	Q9W0V1	Pdk1	GO:0045793	positive regulation of cell size	Phosphoinositide-dependent kinase 1	NCBITaxon:7227
+FB	Q9W0V1	Pdk1	GO:0045793	positive regulation of cell size	Phosphoinositide-dependent kinase 1	NCBITaxon:7227
+FB	Q9W4S7	Myc	GO:0008361	regulation of cell size	Myc	NCBITaxon:7227
+FB	Q9W4S7	Myc	GO:0045793	positive regulation of cell size	Myc	NCBITaxon:7227
+FB	Q9VIQ0	sNPF	GO:0045793	positive regulation of cell size	short neuropeptide F precursor	NCBITaxon:7227
+FB	A1ZAW5	icln	GO:0006884	cell volume homeostasis	icln	NCBITaxon:7227
+FB	Q95V55	foxo	GO:0045792	negative regulation of cell size	forkhead box, sub-group O	NCBITaxon:7227
+FB	P18537	fz	GO:0045773	positive regulation of axon extension	frizzled	NCBITaxon:7227
+FB	Q24322	Sema-1a	GO:0045792	negative regulation of cell size	Sema-1a	NCBITaxon:7227
+FB	O15943	CadN	GO:0048841	regulation of axon extension involved in axon guidance	Cadherin-N	NCBITaxon:7227
+ZFIN	Q6NW58	spast	GO:0045773	positive regulation of axon extension	spastin	NCBITaxon:7955
+ZFIN	E9QBB8	apoeb	GO:0030516	regulation of axon extension	apolipoprotein Eb	NCBITaxon:7955
+ZFIN	A4VAJ8	apoeb	GO:0030516	regulation of axon extension	apolipoprotein Eb	NCBITaxon:7955
+ZFIN	A8KBA6	apoeb	GO:0030516	regulation of axon extension	apolipoprotein Eb	NCBITaxon:7955
+ZFIN	O42364	apoeb	GO:0030516	regulation of axon extension	apolipoprotein Eb	NCBITaxon:7955
+ZFIN	Q32ZE7	aqp1a.1	GO:0009992	cellular water homeostasis	aquaporin 1a (Colton blood group), tandem duplicate 1	NCBITaxon:7955
+ZFIN	Q6NZ72	aqp1a.1	GO:0009992	cellular water homeostasis	aquaporin 1a (Colton blood group), tandem duplicate 1	NCBITaxon:7955
+ZFIN	P47793	wnt4a	GO:0048841	regulation of axon extension involved in axon guidance	wingless-type MMTV integration site family, member 4a	NCBITaxon:7955
+ZFIN	Q1RLW9	wnt4a	GO:0048841	regulation of axon extension involved in axon guidance	wingless-type MMTV integration site family, member 4a	NCBITaxon:7955
+ZFIN	A0A0B5JFI1	wnt4a	GO:0048841	regulation of axon extension involved in axon guidance	wingless-type MMTV integration site family, member 4a	NCBITaxon:7955
+ZFIN	P47793	wnt4a	GO:0048841	regulation of axon extension involved in axon guidance	wingless-type MMTV integration site family, member 4a	NCBITaxon:7955
+ZFIN	Q1RLW9	wnt4a	GO:0048841	regulation of axon extension involved in axon guidance	wingless-type MMTV integration site family, member 4a	NCBITaxon:7955
+ZFIN	A0A0B5JFI1	wnt4a	GO:0048841	regulation of axon extension involved in axon guidance	wingless-type MMTV integration site family, member 4a	NCBITaxon:7955
+ZFIN	P47793	wnt4a	GO:0048841	regulation of axon extension involved in axon guidance	wingless-type MMTV integration site family, member 4a	NCBITaxon:7955
+ZFIN	Q1RLW9	wnt4a	GO:0048841	regulation of axon extension involved in axon guidance	wingless-type MMTV integration site family, member 4a	NCBITaxon:7955
+ZFIN	A0A0B5JFI1	wnt4a	GO:0048841	regulation of axon extension involved in axon guidance	wingless-type MMTV integration site family, member 4a	NCBITaxon:7955
+ZFIN	E7F2M1	unc119.2	GO:0048841	regulation of axon extension involved in axon guidance	unc-119 lipid binding chaperone B homolog 2	NCBITaxon:7955
+ZFIN	E7F2M1	unc119.2	GO:0048841	regulation of axon extension involved in axon guidance	unc-119 lipid binding chaperone B homolog 2	NCBITaxon:7955
+ZFIN	B6CMI5	aqp1a.2	GO:0009992	cellular water homeostasis	aquaporin 1a (Colton blood group), tandem duplicate 2	NCBITaxon:7955
+ZFIN	F1QQB8	aqp1a.2	GO:0009992	cellular water homeostasis	aquaporin 1a (Colton blood group), tandem duplicate 2	NCBITaxon:7955
+ZFIN	Q5ZEW1	epha4a	GO:0030517	negative regulation of axon extension	eph receptor A4a	NCBITaxon:7955
+ZFIN	F1QIM7	epha4a	GO:0030517	negative regulation of axon extension	eph receptor A4a	NCBITaxon:7955
+ZFIN	Q4KMK2	epha4a	GO:0030517	negative regulation of axon extension	eph receptor A4a	NCBITaxon:7955
+ZFIN	O13148	epha4a	GO:0030517	negative regulation of axon extension	eph receptor A4a	NCBITaxon:7955
+ZFIN	A0A0B5JW53	epha4a	GO:0030517	negative regulation of axon extension	eph receptor A4a	NCBITaxon:7955
+ZFIN	A2BG00	epha4a	GO:0030517	negative regulation of axon extension	eph receptor A4a	NCBITaxon:7955
+ZFIN	F8W2C8	epha4a	GO:0030517	negative regulation of axon extension	eph receptor A4a	NCBITaxon:7955
+ZFIN	F8W481	epha4a	GO:0030517	negative regulation of axon extension	eph receptor A4a	NCBITaxon:7955
+ZFIN	Q5ZEW1	epha4a	GO:0048685	negative regulation of collateral sprouting of intact axon in response to injury	eph receptor A4a	NCBITaxon:7955
+ZFIN	F1QIM7	epha4a	GO:0048685	negative regulation of collateral sprouting of intact axon in response to injury	eph receptor A4a	NCBITaxon:7955
+ZFIN	Q4KMK2	epha4a	GO:0048685	negative regulation of collateral sprouting of intact axon in response to injury	eph receptor A4a	NCBITaxon:7955
+ZFIN	O13148	epha4a	GO:0048685	negative regulation of collateral sprouting of intact axon in response to injury	eph receptor A4a	NCBITaxon:7955
+ZFIN	A0A0B5JW53	epha4a	GO:0048685	negative regulation of collateral sprouting of intact axon in response to injury	eph receptor A4a	NCBITaxon:7955
+ZFIN	A2BG00	epha4a	GO:0048685	negative regulation of collateral sprouting of intact axon in response to injury	eph receptor A4a	NCBITaxon:7955
+ZFIN	F8W2C8	epha4a	GO:0048685	negative regulation of collateral sprouting of intact axon in response to injury	eph receptor A4a	NCBITaxon:7955
+ZFIN	F8W481	epha4a	GO:0048685	negative regulation of collateral sprouting of intact axon in response to injury	eph receptor A4a	NCBITaxon:7955
+ZFIN	Q5ZEW1	epha4a	GO:0030517	negative regulation of axon extension	eph receptor A4a	NCBITaxon:7955
+ZFIN	F1QIM7	epha4a	GO:0030517	negative regulation of axon extension	eph receptor A4a	NCBITaxon:7955
+ZFIN	Q4KMK2	epha4a	GO:0030517	negative regulation of axon extension	eph receptor A4a	NCBITaxon:7955
+ZFIN	O13148	epha4a	GO:0030517	negative regulation of axon extension	eph receptor A4a	NCBITaxon:7955
+ZFIN	A0A0B5JW53	epha4a	GO:0030517	negative regulation of axon extension	eph receptor A4a	NCBITaxon:7955
+ZFIN	A2BG00	epha4a	GO:0030517	negative regulation of axon extension	eph receptor A4a	NCBITaxon:7955
+ZFIN	F8W2C8	epha4a	GO:0030517	negative regulation of axon extension	eph receptor A4a	NCBITaxon:7955
+ZFIN	F8W481	epha4a	GO:0030517	negative regulation of axon extension	eph receptor A4a	NCBITaxon:7955
+ZFIN	Q7T1R3	pard3	GO:0048696	regulation of collateral sprouting in absence of injury	par-3 family cell polarity regulator	NCBITaxon:7955
+ZFIN	A2BEM5	pard3	GO:0048696	regulation of collateral sprouting in absence of injury	par-3 family cell polarity regulator	NCBITaxon:7955
+ZFIN	Q6QUY1	pard3	GO:0048696	regulation of collateral sprouting in absence of injury	par-3 family cell polarity regulator	NCBITaxon:7955
+ZFIN	A2BEM7	pard3	GO:0048696	regulation of collateral sprouting in absence of injury	par-3 family cell polarity regulator	NCBITaxon:7955
+ZFIN	Q6QUY2	pard3	GO:0048696	regulation of collateral sprouting in absence of injury	par-3 family cell polarity regulator	NCBITaxon:7955
+ZFIN	A2BEM6	pard3	GO:0048696	regulation of collateral sprouting in absence of injury	par-3 family cell polarity regulator	NCBITaxon:7955
+ZFIN	Q7T1R3	pard3	GO:0048696	regulation of collateral sprouting in absence of injury	par-3 family cell polarity regulator	NCBITaxon:7955
+ZFIN	A2BEM5	pard3	GO:0048696	regulation of collateral sprouting in absence of injury	par-3 family cell polarity regulator	NCBITaxon:7955
+ZFIN	Q6QUY1	pard3	GO:0048696	regulation of collateral sprouting in absence of injury	par-3 family cell polarity regulator	NCBITaxon:7955
+ZFIN	A2BEM7	pard3	GO:0048696	regulation of collateral sprouting in absence of injury	par-3 family cell polarity regulator	NCBITaxon:7955
+ZFIN	Q6QUY2	pard3	GO:0048696	regulation of collateral sprouting in absence of injury	par-3 family cell polarity regulator	NCBITaxon:7955
+ZFIN	A2BEM6	pard3	GO:0048696	regulation of collateral sprouting in absence of injury	par-3 family cell polarity regulator	NCBITaxon:7955
+ZFIN	Q90ZN9	epha4b	GO:0048685	negative regulation of collateral sprouting of intact axon in response to injury	eph receptor A4b	NCBITaxon:7955
+ZFIN	F1RCL1	epha4b	GO:0048685	negative regulation of collateral sprouting of intact axon in response to injury	eph receptor A4b	NCBITaxon:7955
+ZFIN	Q90ZN9	epha4b	GO:0030517	negative regulation of axon extension	eph receptor A4b	NCBITaxon:7955
+ZFIN	F1RCL1	epha4b	GO:0030517	negative regulation of axon extension	eph receptor A4b	NCBITaxon:7955
+ZFIN	Q90ZN9	epha4b	GO:0030517	negative regulation of axon extension	eph receptor A4b	NCBITaxon:7955
+ZFIN	F1RCL1	epha4b	GO:0030517	negative regulation of axon extension	eph receptor A4b	NCBITaxon:7955
+ZFIN	Q90ZN9	epha4b	GO:0048685	negative regulation of collateral sprouting of intact axon in response to injury	eph receptor A4b	NCBITaxon:7955
+ZFIN	F1RCL1	epha4b	GO:0048685	negative regulation of collateral sprouting of intact axon in response to injury	eph receptor A4b	NCBITaxon:7955
+ZFIN	F1R2Y1	aqp8b	GO:0009992	cellular water homeostasis	aquaporin 8b	NCBITaxon:7955
+ZFIN	A9ULS6	aqp8b	GO:0009992	cellular water homeostasis	aquaporin 8b	NCBITaxon:7955
+ZFIN	D3U0R1	aqp8b	GO:0009992	cellular water homeostasis	aquaporin 8b	NCBITaxon:7955
+ZFIN	Q98880	chrna1	GO:0030516	regulation of axon extension	cholinergic receptor, nicotinic, alpha 1 (muscle)	NCBITaxon:7955
+ZFIN	E9QGW8	chrna1	GO:0030516	regulation of axon extension	cholinergic receptor, nicotinic, alpha 1 (muscle)	NCBITaxon:7955
+ZFIN	Q90484	tnc	GO:0030517	negative regulation of axon extension	tenascin C	NCBITaxon:7955
+ZFIN	A2BDW2	tnc	GO:0030517	negative regulation of axon extension	tenascin C	NCBITaxon:7955
+ZFIN	Q4FAI8	tnc	GO:0030517	negative regulation of axon extension	tenascin C	NCBITaxon:7955
+ZFIN	B3DJP3	tnc	GO:0030517	negative regulation of axon extension	tenascin C	NCBITaxon:7955
+ZFIN	F1QYE2	tnc	GO:0030517	negative regulation of axon extension	tenascin C	NCBITaxon:7955
+ZFIN	A2BDW3	tnc	GO:0030517	negative regulation of axon extension	tenascin C	NCBITaxon:7955
+ZFIN	E9QHI1	tnc	GO:0030517	negative regulation of axon extension	tenascin C	NCBITaxon:7955
+ZFIN	Q5I2C9	sema3h	GO:0048843	negative regulation of axon extension involved in axon guidance	sema domain, immunoglobulin domain (Ig), short basic domain, secreted, (semaphorin) 3H	NCBITaxon:7955
+ZFIN	Q1LVE1	sema3h	GO:0048843	negative regulation of axon extension involved in axon guidance	sema domain, immunoglobulin domain (Ig), short basic domain, secreted, (semaphorin) 3H	NCBITaxon:7955
+ZFIN	B0CM08	sema3h	GO:0048843	negative regulation of axon extension involved in axon guidance	sema domain, immunoglobulin domain (Ig), short basic domain, secreted, (semaphorin) 3H	NCBITaxon:7955
+ZFIN	Q9YHX3	sema3h	GO:0048843	negative regulation of axon extension involved in axon guidance	sema domain, immunoglobulin domain (Ig), short basic domain, secreted, (semaphorin) 3H	NCBITaxon:7955
+ZFIN	Q6DC14	sema4e	GO:0048843	negative regulation of axon extension involved in axon guidance	semaphorin 4e	NCBITaxon:7955
+ZFIN	F1QCZ2	sema4e	GO:0048843	negative regulation of axon extension involved in axon guidance	semaphorin 4e	NCBITaxon:7955
+ZFIN	Q1MT68	sema4e	GO:0048843	negative regulation of axon extension involved in axon guidance	semaphorin 4e	NCBITaxon:7955
+ZFIN	A4JYS3	sema4e	GO:0048843	negative regulation of axon extension involved in axon guidance	semaphorin 4e	NCBITaxon:7955
+ZFIN	A9JT22	sema4e	GO:0048843	negative regulation of axon extension involved in axon guidance	semaphorin 4e	NCBITaxon:7955
+ZFIN	Q9YHX4	sema4e	GO:0048843	negative regulation of axon extension involved in axon guidance	semaphorin 4e	NCBITaxon:7955
+ZFIN	F1QNC4	sema4e	GO:0048843	negative regulation of axon extension involved in axon guidance	semaphorin 4e	NCBITaxon:7955
+ZFIN	A0A0B5JFC0	sema3d	GO:0048843	negative regulation of axon extension involved in axon guidance	sema domain, immunoglobulin domain (Ig), short basic domain, secreted, (semaphorin) 3D	NCBITaxon:7955
+ZFIN	E7F4B6	sema3d	GO:0048843	negative regulation of axon extension involved in axon guidance	sema domain, immunoglobulin domain (Ig), short basic domain, secreted, (semaphorin) 3D	NCBITaxon:7955
+ZFIN	E9QD84	sema3d	GO:0048843	negative regulation of axon extension involved in axon guidance	sema domain, immunoglobulin domain (Ig), short basic domain, secreted, (semaphorin) 3D	NCBITaxon:7955
+ZFIN	Q9W6G6	sema3d	GO:0048843	negative regulation of axon extension involved in axon guidance	sema domain, immunoglobulin domain (Ig), short basic domain, secreted, (semaphorin) 3D	NCBITaxon:7955
+ZFIN	B3DGT3	sema3d	GO:0048843	negative regulation of axon extension involved in axon guidance	sema domain, immunoglobulin domain (Ig), short basic domain, secreted, (semaphorin) 3D	NCBITaxon:7955
+ZFIN	A0A0B5JFC0	sema3d	GO:0030516	regulation of axon extension	sema domain, immunoglobulin domain (Ig), short basic domain, secreted, (semaphorin) 3D	NCBITaxon:7955
+ZFIN	E7F4B6	sema3d	GO:0030516	regulation of axon extension	sema domain, immunoglobulin domain (Ig), short basic domain, secreted, (semaphorin) 3D	NCBITaxon:7955
+ZFIN	E9QD84	sema3d	GO:0030516	regulation of axon extension	sema domain, immunoglobulin domain (Ig), short basic domain, secreted, (semaphorin) 3D	NCBITaxon:7955
+ZFIN	Q9W6G6	sema3d	GO:0030516	regulation of axon extension	sema domain, immunoglobulin domain (Ig), short basic domain, secreted, (semaphorin) 3D	NCBITaxon:7955
+ZFIN	B3DGT3	sema3d	GO:0030516	regulation of axon extension	sema domain, immunoglobulin domain (Ig), short basic domain, secreted, (semaphorin) 3D	NCBITaxon:7955
+ZFIN	A0A0B5JFC0	sema3d	GO:0030516	regulation of axon extension	sema domain, immunoglobulin domain (Ig), short basic domain, secreted, (semaphorin) 3D	NCBITaxon:7955
+ZFIN	E7F4B6	sema3d	GO:0030516	regulation of axon extension	sema domain, immunoglobulin domain (Ig), short basic domain, secreted, (semaphorin) 3D	NCBITaxon:7955
+ZFIN	E9QD84	sema3d	GO:0030516	regulation of axon extension	sema domain, immunoglobulin domain (Ig), short basic domain, secreted, (semaphorin) 3D	NCBITaxon:7955
+ZFIN	Q9W6G6	sema3d	GO:0030516	regulation of axon extension	sema domain, immunoglobulin domain (Ig), short basic domain, secreted, (semaphorin) 3D	NCBITaxon:7955
+ZFIN	B3DGT3	sema3d	GO:0030516	regulation of axon extension	sema domain, immunoglobulin domain (Ig), short basic domain, secreted, (semaphorin) 3D	NCBITaxon:7955
+ZFIN	Q0P3X8	si:dkey-159a18.7	GO:0008361	regulation of cell size	si:dkey-159a18.7	NCBITaxon:7955
+ZFIN	F1QI04	sema6ba	GO:0048843	negative regulation of axon extension involved in axon guidance	sema domain, transmembrane domain (TM), and cytoplasmic domain, (semaphorin) 6Ba	NCBITaxon:7955
+ZFIN	X1WGF0	sema6ba	GO:0048843	negative regulation of axon extension involved in axon guidance	sema domain, transmembrane domain (TM), and cytoplasmic domain, (semaphorin) 6Ba	NCBITaxon:7955
+ZFIN	B6E514	sema6ba	GO:0048843	negative regulation of axon extension involved in axon guidance	sema domain, transmembrane domain (TM), and cytoplasmic domain, (semaphorin) 6Ba	NCBITaxon:7955
+ZFIN	F1RCV3	slit3	GO:0030517	negative regulation of axon extension	slit homolog 3 (Drosophila)	NCBITaxon:7955
+ZFIN	Q567L5	slit3	GO:0030517	negative regulation of axon extension	slit homolog 3 (Drosophila)	NCBITaxon:7955
+ZFIN	Q9DE37	slit3	GO:0030517	negative regulation of axon extension	slit homolog 3 (Drosophila)	NCBITaxon:7955
+ZFIN	F1QIA2	slit3	GO:0030517	negative regulation of axon extension	slit homolog 3 (Drosophila)	NCBITaxon:7955
+ZFIN	A4QNR7	slit3	GO:0030517	negative regulation of axon extension	slit homolog 3 (Drosophila)	NCBITaxon:7955
+ZFIN	F1RCV3	slit3	GO:0030517	negative regulation of axon extension	slit homolog 3 (Drosophila)	NCBITaxon:7955
+ZFIN	Q567L5	slit3	GO:0030517	negative regulation of axon extension	slit homolog 3 (Drosophila)	NCBITaxon:7955
+ZFIN	Q9DE37	slit3	GO:0030517	negative regulation of axon extension	slit homolog 3 (Drosophila)	NCBITaxon:7955
+ZFIN	F1QIA2	slit3	GO:0030517	negative regulation of axon extension	slit homolog 3 (Drosophila)	NCBITaxon:7955
+ZFIN	A4QNR7	slit3	GO:0030517	negative regulation of axon extension	slit homolog 3 (Drosophila)	NCBITaxon:7955
+ZFIN	F1QQE4	slit2	GO:0030517	negative regulation of axon extension	slit homolog 2 (Drosophila)	NCBITaxon:7955
+ZFIN	Q9DE36	slit2	GO:0030517	negative regulation of axon extension	slit homolog 2 (Drosophila)	NCBITaxon:7955
+ZFIN	F1QQE4	slit2	GO:0030517	negative regulation of axon extension	slit homolog 2 (Drosophila)	NCBITaxon:7955
+ZFIN	Q9DE36	slit2	GO:0030517	negative regulation of axon extension	slit homolog 2 (Drosophila)	NCBITaxon:7955
+ZFIN	Q8AV10	cxcl12a	GO:0030516	regulation of axon extension	chemokine (C-X-C motif) ligand 12a (stromal cell-derived factor 1)	NCBITaxon:7955
+ZFIN	Q8AV10	cxcl12a	GO:0048842	positive regulation of axon extension involved in axon guidance	chemokine (C-X-C motif) ligand 12a (stromal cell-derived factor 1)	NCBITaxon:7955
+ZFIN	E9QJH0	slc12a7b	GO:0006884	cell volume homeostasis	solute carrier family 12 (potassium/chloride transporter), member 7b	NCBITaxon:7955
+ZFIN	E7FDX8	slc12a7b	GO:0006884	cell volume homeostasis	solute carrier family 12 (potassium/chloride transporter), member 7b	NCBITaxon:7955
+ZFIN	E9QJH0	slc12a7b	GO:0006884	cell volume homeostasis	solute carrier family 12 (potassium/chloride transporter), member 7b	NCBITaxon:7955
+ZFIN	E7FDX8	slc12a7b	GO:0006884	cell volume homeostasis	solute carrier family 12 (potassium/chloride transporter), member 7b	NCBITaxon:7955
+ZFIN	B2GPM7	mapk14a	GO:0048696	regulation of collateral sprouting in absence of injury	mitogen-activated protein kinase 14a	NCBITaxon:7955
+ZFIN	Q9DGE2	mapk14a	GO:0048696	regulation of collateral sprouting in absence of injury	mitogen-activated protein kinase 14a	NCBITaxon:7955
+ZFIN	B2GPM7	mapk14a	GO:0048696	regulation of collateral sprouting in absence of injury	mitogen-activated protein kinase 14a	NCBITaxon:7955
+ZFIN	Q9DGE2	mapk14a	GO:0048696	regulation of collateral sprouting in absence of injury	mitogen-activated protein kinase 14a	NCBITaxon:7955
+ZFIN	X1WH55	slc12a7a	GO:0006884	cell volume homeostasis	solute carrier family 12 (potassium/chloride transporter), member 7a	NCBITaxon:7955
+ZFIN	X1WF91	slc12a7a	GO:0006884	cell volume homeostasis	solute carrier family 12 (potassium/chloride transporter), member 7a	NCBITaxon:7955
+ZFIN	X1WHL7	slc12a7a	GO:0006884	cell volume homeostasis	solute carrier family 12 (potassium/chloride transporter), member 7a	NCBITaxon:7955
+ZFIN	B0V137	slc12a7a	GO:0006884	cell volume homeostasis	solute carrier family 12 (potassium/chloride transporter), member 7a	NCBITaxon:7955
+ZFIN	X1WH55	slc12a7a	GO:0006884	cell volume homeostasis	solute carrier family 12 (potassium/chloride transporter), member 7a	NCBITaxon:7955
+ZFIN	X1WF91	slc12a7a	GO:0006884	cell volume homeostasis	solute carrier family 12 (potassium/chloride transporter), member 7a	NCBITaxon:7955
+ZFIN	X1WHL7	slc12a7a	GO:0006884	cell volume homeostasis	solute carrier family 12 (potassium/chloride transporter), member 7a	NCBITaxon:7955
+ZFIN	B0V137	slc12a7a	GO:0006884	cell volume homeostasis	solute carrier family 12 (potassium/chloride transporter), member 7a	NCBITaxon:7955
+ZFIN	B3DGH4	sema3aa	GO:0048843	negative regulation of axon extension involved in axon guidance	sema domain, immunoglobulin domain (Ig), short basic domain, secreted, (semaphorin) 3Aa	NCBITaxon:7955
+ZFIN	Q9W7J1	sema3aa	GO:0048843	negative regulation of axon extension involved in axon guidance	sema domain, immunoglobulin domain (Ig), short basic domain, secreted, (semaphorin) 3Aa	NCBITaxon:7955
+ZFIN	A4JYE2	sema3aa	GO:0048843	negative regulation of axon extension involved in axon guidance	sema domain, immunoglobulin domain (Ig), short basic domain, secreted, (semaphorin) 3Aa	NCBITaxon:7955
+ZFIN	Q1LV94	sema3aa	GO:0048843	negative regulation of axon extension involved in axon guidance	sema domain, immunoglobulin domain (Ig), short basic domain, secreted, (semaphorin) 3Aa	NCBITaxon:7955
+ZFIN	A4JYG6	nadl1.1	GO:0045773	positive regulation of axon extension	neural adhesion molecule L1.1	NCBITaxon:7955
+ZFIN	F1R5A9	nadl1.1	GO:0045773	positive regulation of axon extension	neural adhesion molecule L1.1	NCBITaxon:7955
+ZFIN	Q90478	nadl1.1	GO:0045773	positive regulation of axon extension	neural adhesion molecule L1.1	NCBITaxon:7955
+ZFIN	F1QTK5	nadl1.1	GO:0045773	positive regulation of axon extension	neural adhesion molecule L1.1	NCBITaxon:7955
+ZFIN	Q6U7I5	nadl1.1	GO:0045773	positive regulation of axon extension	neural adhesion molecule L1.1	NCBITaxon:7955
+ZFIN	Q19S05	robo2	GO:0048843	negative regulation of axon extension involved in axon guidance	roundabout, axon guidance receptor, homolog 2 (Drosophila)	NCBITaxon:7955
+ZFIN	F1QJ09	robo2	GO:0048843	negative regulation of axon extension involved in axon guidance	roundabout, axon guidance receptor, homolog 2 (Drosophila)	NCBITaxon:7955
+ZFIN	F1QEH0	robo2	GO:0048843	negative regulation of axon extension involved in axon guidance	roundabout, axon guidance receptor, homolog 2 (Drosophila)	NCBITaxon:7955
+ZFIN	Q1LY64	robo2	GO:0048843	negative regulation of axon extension involved in axon guidance	roundabout, axon guidance receptor, homolog 2 (Drosophila)	NCBITaxon:7955
+ZFIN	F1R006	robo2	GO:0048843	negative regulation of axon extension involved in axon guidance	roundabout, axon guidance receptor, homolog 2 (Drosophila)	NCBITaxon:7955
+ZFIN	Q90Z70	robo2	GO:0048843	negative regulation of axon extension involved in axon guidance	roundabout, axon guidance receptor, homolog 2 (Drosophila)	NCBITaxon:7955
+ZFIN	F1QBD4	robo2	GO:0048843	negative regulation of axon extension involved in axon guidance	roundabout, axon guidance receptor, homolog 2 (Drosophila)	NCBITaxon:7955
+ZFIN	Q804R9	robo2	GO:0048843	negative regulation of axon extension involved in axon guidance	roundabout, axon guidance receptor, homolog 2 (Drosophila)	NCBITaxon:7955
+ZFIN	Q19S04	robo2	GO:0048843	negative regulation of axon extension involved in axon guidance	roundabout, axon guidance receptor, homolog 2 (Drosophila)	NCBITaxon:7955
+ZFIN	B8K0D7	robo2	GO:0048843	negative regulation of axon extension involved in axon guidance	roundabout, axon guidance receptor, homolog 2 (Drosophila)	NCBITaxon:7955
+ZFIN	A4JYH1	robo2	GO:0048843	negative regulation of axon extension involved in axon guidance	roundabout, axon guidance receptor, homolog 2 (Drosophila)	NCBITaxon:7955
+ZFIN	Q19S05	robo2	GO:0048696	regulation of collateral sprouting in absence of injury	roundabout, axon guidance receptor, homolog 2 (Drosophila)	NCBITaxon:7955
+ZFIN	F1QJ09	robo2	GO:0048696	regulation of collateral sprouting in absence of injury	roundabout, axon guidance receptor, homolog 2 (Drosophila)	NCBITaxon:7955
+ZFIN	F1QEH0	robo2	GO:0048696	regulation of collateral sprouting in absence of injury	roundabout, axon guidance receptor, homolog 2 (Drosophila)	NCBITaxon:7955
+ZFIN	Q1LY64	robo2	GO:0048696	regulation of collateral sprouting in absence of injury	roundabout, axon guidance receptor, homolog 2 (Drosophila)	NCBITaxon:7955
+ZFIN	F1R006	robo2	GO:0048696	regulation of collateral sprouting in absence of injury	roundabout, axon guidance receptor, homolog 2 (Drosophila)	NCBITaxon:7955
+ZFIN	Q90Z70	robo2	GO:0048696	regulation of collateral sprouting in absence of injury	roundabout, axon guidance receptor, homolog 2 (Drosophila)	NCBITaxon:7955
+ZFIN	F1QBD4	robo2	GO:0048696	regulation of collateral sprouting in absence of injury	roundabout, axon guidance receptor, homolog 2 (Drosophila)	NCBITaxon:7955
+ZFIN	Q804R9	robo2	GO:0048696	regulation of collateral sprouting in absence of injury	roundabout, axon guidance receptor, homolog 2 (Drosophila)	NCBITaxon:7955
+ZFIN	Q19S04	robo2	GO:0048696	regulation of collateral sprouting in absence of injury	roundabout, axon guidance receptor, homolog 2 (Drosophila)	NCBITaxon:7955
+ZFIN	B8K0D7	robo2	GO:0048696	regulation of collateral sprouting in absence of injury	roundabout, axon guidance receptor, homolog 2 (Drosophila)	NCBITaxon:7955
+ZFIN	A4JYH1	robo2	GO:0048696	regulation of collateral sprouting in absence of injury	roundabout, axon guidance receptor, homolog 2 (Drosophila)	NCBITaxon:7955
+ZFIN	Q19S05	robo2	GO:0048696	regulation of collateral sprouting in absence of injury	roundabout, axon guidance receptor, homolog 2 (Drosophila)	NCBITaxon:7955
+ZFIN	F1QJ09	robo2	GO:0048696	regulation of collateral sprouting in absence of injury	roundabout, axon guidance receptor, homolog 2 (Drosophila)	NCBITaxon:7955
+ZFIN	F1QEH0	robo2	GO:0048696	regulation of collateral sprouting in absence of injury	roundabout, axon guidance receptor, homolog 2 (Drosophila)	NCBITaxon:7955
+ZFIN	Q1LY64	robo2	GO:0048696	regulation of collateral sprouting in absence of injury	roundabout, axon guidance receptor, homolog 2 (Drosophila)	NCBITaxon:7955
+ZFIN	F1R006	robo2	GO:0048696	regulation of collateral sprouting in absence of injury	roundabout, axon guidance receptor, homolog 2 (Drosophila)	NCBITaxon:7955
+ZFIN	Q90Z70	robo2	GO:0048696	regulation of collateral sprouting in absence of injury	roundabout, axon guidance receptor, homolog 2 (Drosophila)	NCBITaxon:7955
+ZFIN	F1QBD4	robo2	GO:0048696	regulation of collateral sprouting in absence of injury	roundabout, axon guidance receptor, homolog 2 (Drosophila)	NCBITaxon:7955
+ZFIN	Q804R9	robo2	GO:0048696	regulation of collateral sprouting in absence of injury	roundabout, axon guidance receptor, homolog 2 (Drosophila)	NCBITaxon:7955
+ZFIN	Q19S04	robo2	GO:0048696	regulation of collateral sprouting in absence of injury	roundabout, axon guidance receptor, homolog 2 (Drosophila)	NCBITaxon:7955
+ZFIN	B8K0D7	robo2	GO:0048696	regulation of collateral sprouting in absence of injury	roundabout, axon guidance receptor, homolog 2 (Drosophila)	NCBITaxon:7955
+ZFIN	A4JYH1	robo2	GO:0048696	regulation of collateral sprouting in absence of injury	roundabout, axon guidance receptor, homolog 2 (Drosophila)	NCBITaxon:7955
+ZFIN	Q19S05	robo2	GO:0048696	regulation of collateral sprouting in absence of injury	roundabout, axon guidance receptor, homolog 2 (Drosophila)	NCBITaxon:7955
+ZFIN	F1QJ09	robo2	GO:0048696	regulation of collateral sprouting in absence of injury	roundabout, axon guidance receptor, homolog 2 (Drosophila)	NCBITaxon:7955
+ZFIN	F1QEH0	robo2	GO:0048696	regulation of collateral sprouting in absence of injury	roundabout, axon guidance receptor, homolog 2 (Drosophila)	NCBITaxon:7955
+ZFIN	Q1LY64	robo2	GO:0048696	regulation of collateral sprouting in absence of injury	roundabout, axon guidance receptor, homolog 2 (Drosophila)	NCBITaxon:7955
+ZFIN	F1R006	robo2	GO:0048696	regulation of collateral sprouting in absence of injury	roundabout, axon guidance receptor, homolog 2 (Drosophila)	NCBITaxon:7955
+ZFIN	Q90Z70	robo2	GO:0048696	regulation of collateral sprouting in absence of injury	roundabout, axon guidance receptor, homolog 2 (Drosophila)	NCBITaxon:7955
+ZFIN	F1QBD4	robo2	GO:0048696	regulation of collateral sprouting in absence of injury	roundabout, axon guidance receptor, homolog 2 (Drosophila)	NCBITaxon:7955
+ZFIN	Q804R9	robo2	GO:0048696	regulation of collateral sprouting in absence of injury	roundabout, axon guidance receptor, homolog 2 (Drosophila)	NCBITaxon:7955
+ZFIN	Q19S04	robo2	GO:0048696	regulation of collateral sprouting in absence of injury	roundabout, axon guidance receptor, homolog 2 (Drosophila)	NCBITaxon:7955
+ZFIN	B8K0D7	robo2	GO:0048696	regulation of collateral sprouting in absence of injury	roundabout, axon guidance receptor, homolog 2 (Drosophila)	NCBITaxon:7955
+ZFIN	A4JYH1	robo2	GO:0048696	regulation of collateral sprouting in absence of injury	roundabout, axon guidance receptor, homolog 2 (Drosophila)	NCBITaxon:7955
+ZFIN	B0S5N4	plxna3	GO:0048841	regulation of axon extension involved in axon guidance	plexin A3	NCBITaxon:7955
+ZFIN	A0A0A0MPG5	plxna3	GO:0048841	regulation of axon extension involved in axon guidance	plexin A3	NCBITaxon:7955
+ZFIN	A0A0B5JFH5	plxna3	GO:0048841	regulation of axon extension involved in axon guidance	plexin A3	NCBITaxon:7955
+ZFIN	B0S5N4	plxna3	GO:0048696	regulation of collateral sprouting in absence of injury	plexin A3	NCBITaxon:7955
+ZFIN	A0A0A0MPG5	plxna3	GO:0048696	regulation of collateral sprouting in absence of injury	plexin A3	NCBITaxon:7955
+ZFIN	A0A0B5JFH5	plxna3	GO:0048696	regulation of collateral sprouting in absence of injury	plexin A3	NCBITaxon:7955
+ZFIN	A8JZV4	sema3e	GO:0048843	negative regulation of axon extension involved in axon guidance	sema domain, immunoglobulin domain (Ig), short basic domain, secreted, (semaphorin) 3E	NCBITaxon:7955
+ZFIN	Q1LYS1	sema3e	GO:0048843	negative regulation of axon extension involved in axon guidance	sema domain, immunoglobulin domain (Ig), short basic domain, secreted, (semaphorin) 3E	NCBITaxon:7955
+ZFIN	Q6TNS1	pard6gb	GO:0048696	regulation of collateral sprouting in absence of injury	par-6 family cell polarity regulator gamma b	NCBITaxon:7955
+ZFIN	Q6TNS1	pard6gb	GO:0048696	regulation of collateral sprouting in absence of injury	par-6 family cell polarity regulator gamma b	NCBITaxon:7955
+ZFIN	F1QT88	myo5b	GO:0008361	regulation of cell size	myosin VB	NCBITaxon:7955
+ZFIN	Q1LWT9	myo5b	GO:0008361	regulation of cell size	myosin VB	NCBITaxon:7955
+ZFIN	Q1LWT8	myo5b	GO:0008361	regulation of cell size	myosin VB	NCBITaxon:7955
+ZFIN	F1QKS0	myo5b	GO:0008361	regulation of cell size	myosin VB	NCBITaxon:7955
+ZFIN	F1QFQ2	myo5b	GO:0008361	regulation of cell size	myosin VB	NCBITaxon:7955
+ZFIN	F1QT88	myo5b	GO:0008361	regulation of cell size	myosin VB	NCBITaxon:7955
+ZFIN	Q1LWT9	myo5b	GO:0008361	regulation of cell size	myosin VB	NCBITaxon:7955
+ZFIN	Q1LWT8	myo5b	GO:0008361	regulation of cell size	myosin VB	NCBITaxon:7955
+ZFIN	F1QKS0	myo5b	GO:0008361	regulation of cell size	myosin VB	NCBITaxon:7955
+ZFIN	F1QFQ2	myo5b	GO:0008361	regulation of cell size	myosin VB	NCBITaxon:7955
+ZFIN	F1QT88	myo5b	GO:0008361	regulation of cell size	myosin VB	NCBITaxon:7955
+ZFIN	Q1LWT9	myo5b	GO:0008361	regulation of cell size	myosin VB	NCBITaxon:7955
+ZFIN	Q1LWT8	myo5b	GO:0008361	regulation of cell size	myosin VB	NCBITaxon:7955
+ZFIN	F1QKS0	myo5b	GO:0008361	regulation of cell size	myosin VB	NCBITaxon:7955
+ZFIN	F1QFQ2	myo5b	GO:0008361	regulation of cell size	myosin VB	NCBITaxon:7955
+ZFIN	F1QT88	myo5b	GO:0008361	regulation of cell size	myosin VB	NCBITaxon:7955
+ZFIN	Q1LWT9	myo5b	GO:0008361	regulation of cell size	myosin VB	NCBITaxon:7955
+ZFIN	Q1LWT8	myo5b	GO:0008361	regulation of cell size	myosin VB	NCBITaxon:7955
+ZFIN	F1QKS0	myo5b	GO:0008361	regulation of cell size	myosin VB	NCBITaxon:7955
+ZFIN	F1QFQ2	myo5b	GO:0008361	regulation of cell size	myosin VB	NCBITaxon:7955
+ZFIN	Q6P0R8	shtn1	GO:0045773	positive regulation of axon extension	shootin 1	NCBITaxon:7955
+ZFIN	A4QP50	shtn1	GO:0045773	positive regulation of axon extension	shootin 1	NCBITaxon:7955
+ZFIN	F1R476	slc12a1	GO:0006884	cell volume homeostasis	solute carrier family 12 (sodium/potassium/chloride transporter), member 1	NCBITaxon:7955
+ZFIN	F1QIB7	slc12a1	GO:0006884	cell volume homeostasis	solute carrier family 12 (sodium/potassium/chloride transporter), member 1	NCBITaxon:7955
+ZFIN	B6E448	sema4f	GO:0048843	negative regulation of axon extension involved in axon guidance	sema domain, immunoglobulin domain (Ig), transmembrane domain (TM) and short cytoplasmic domain, (semaphorin) 4F	NCBITaxon:7955
+ZFIN	F1QSE6	sema4f	GO:0048843	negative regulation of axon extension involved in axon guidance	sema domain, immunoglobulin domain (Ig), transmembrane domain (TM) and short cytoplasmic domain, (semaphorin) 4F	NCBITaxon:7955
+ZFIN	F1QA20	aqp9b	GO:0009992	cellular water homeostasis	aquaporin 9b	NCBITaxon:7955
+ZFIN	D5FFZ1	aqp9b	GO:0009992	cellular water homeostasis	aquaporin 9b	NCBITaxon:7955
+ZFIN	A2BG34	nsmfb	GO:0045773	positive regulation of axon extension	NMDA receptor synaptonuclear signaling and neuronal migration factor b	NCBITaxon:7955
+ZFIN	F8W301	nsmfb	GO:0045773	positive regulation of axon extension	NMDA receptor synaptonuclear signaling and neuronal migration factor b	NCBITaxon:7955
+ZFIN	F1QVV8	nsmfb	GO:0045773	positive regulation of axon extension	NMDA receptor synaptonuclear signaling and neuronal migration factor b	NCBITaxon:7955
+ZFIN	F1QPC6	nsmfb	GO:0045773	positive regulation of axon extension	NMDA receptor synaptonuclear signaling and neuronal migration factor b	NCBITaxon:7955
+ZFIN	B8PYG1	nsmfb	GO:0045773	positive regulation of axon extension	NMDA receptor synaptonuclear signaling and neuronal migration factor b	NCBITaxon:7955
+ZFIN	Q7ZTV8	clns1a	GO:0006884	cell volume homeostasis	chloride channel, nucleotide-sensitive, 1A	NCBITaxon:7955
+ZFIN	F1QDS7	clns1a	GO:0006884	cell volume homeostasis	chloride channel, nucleotide-sensitive, 1A	NCBITaxon:7955
+ZFIN	P79725	clns1a	GO:0006884	cell volume homeostasis	chloride channel, nucleotide-sensitive, 1A	NCBITaxon:7955
+ZFIN	Q6NY72	clns1a	GO:0006884	cell volume homeostasis	chloride channel, nucleotide-sensitive, 1A	NCBITaxon:7955
+ZFIN	M9MMA2	si:ch211-129c21.1	GO:0048843	negative regulation of axon extension involved in axon guidance	si:ch211-129c21.1	NCBITaxon:7955
+ZFIN	F1QK68	si:ch211-129c21.1	GO:0048843	negative regulation of axon extension involved in axon guidance	si:ch211-129c21.1	NCBITaxon:7955
+ZFIN	M9MMB2	si:ch211-129c21.1	GO:0048843	negative regulation of axon extension involved in axon guidance	si:ch211-129c21.1	NCBITaxon:7955
+ZFIN	B6E447	si:ch211-129c21.1	GO:0048843	negative regulation of axon extension involved in axon guidance	si:ch211-129c21.1	NCBITaxon:7955
+ZFIN	M1EVR1	slc12a5b	GO:0006884	cell volume homeostasis	solute carrier family 12 (potassium/chloride transporter), member 5b	NCBITaxon:7955
+ZFIN	F1R5T1	slc12a5b	GO:0006884	cell volume homeostasis	solute carrier family 12 (potassium/chloride transporter), member 5b	NCBITaxon:7955
+ZFIN	E9QC71	slc12a5b	GO:0006884	cell volume homeostasis	solute carrier family 12 (potassium/chloride transporter), member 5b	NCBITaxon:7955
+ZFIN	A0A0B5JPZ7	ntn1a	GO:0030516	regulation of axon extension	netrin 1a	NCBITaxon:7955
+ZFIN	O42140	ntn1a	GO:0030516	regulation of axon extension	netrin 1a	NCBITaxon:7955
+ZFIN	A5PM98	ntn1a	GO:0030516	regulation of axon extension	netrin 1a	NCBITaxon:7955
+ZFIN	Q29RD2	ntn1a	GO:0030516	regulation of axon extension	netrin 1a	NCBITaxon:7955
+ZFIN	O13128	ntn1a	GO:0030516	regulation of axon extension	netrin 1a	NCBITaxon:7955
+ZFIN	F1QUK5	ntn1b	GO:0030516	regulation of axon extension	netrin 1b	NCBITaxon:7955
+ZFIN	B3DJ84	ntn1b	GO:0030516	regulation of axon extension	netrin 1b	NCBITaxon:7955
+ZFIN	B0CM04	ntn1b	GO:0030516	regulation of axon extension	netrin 1b	NCBITaxon:7955
+ZFIN	O42203	ntn1b	GO:0030516	regulation of axon extension	netrin 1b	NCBITaxon:7955
+ZFIN	A0A0B5JK74	ntn1b	GO:0030516	regulation of axon extension	netrin 1b	NCBITaxon:7955
+ZFIN	A9C3V3	slc12a8	GO:0006884	cell volume homeostasis	solute carrier family 12, member 8	NCBITaxon:7955
+ZFIN	A9C3V4	slc12a8	GO:0006884	cell volume homeostasis	solute carrier family 12, member 8	NCBITaxon:7955
+ZFIN	F1Q724	slc12a8	GO:0006884	cell volume homeostasis	solute carrier family 12, member 8	NCBITaxon:7955
+ZFIN	B0S5L5	slc12a8	GO:0006884	cell volume homeostasis	solute carrier family 12, member 8	NCBITaxon:7955
+ZFIN	B3DH04	cntn2	GO:0045773	positive regulation of axon extension	contactin 2	NCBITaxon:7955
+ZFIN	F1QCV0	cntn2	GO:0045773	positive regulation of axon extension	contactin 2	NCBITaxon:7955
+ZFIN	F1QN84	cntn2	GO:0045773	positive regulation of axon extension	contactin 2	NCBITaxon:7955
+ZFIN	Q801V8	cntn2	GO:0045773	positive regulation of axon extension	contactin 2	NCBITaxon:7955
+ZFIN	A4JYG8	cntn2	GO:0045773	positive regulation of axon extension	contactin 2	NCBITaxon:7955
+ZFIN	A0A0B5JWD6	cntn2	GO:0045773	positive regulation of axon extension	contactin 2	NCBITaxon:7955
+ZFIN	Q9W675	cntn2	GO:0045773	positive regulation of axon extension	contactin 2	NCBITaxon:7955
+ZFIN	B3DH04	cntn2	GO:0045773	positive regulation of axon extension	contactin 2	NCBITaxon:7955
+ZFIN	F1QCV0	cntn2	GO:0045773	positive regulation of axon extension	contactin 2	NCBITaxon:7955
+ZFIN	F1QN84	cntn2	GO:0045773	positive regulation of axon extension	contactin 2	NCBITaxon:7955
+ZFIN	Q801V8	cntn2	GO:0045773	positive regulation of axon extension	contactin 2	NCBITaxon:7955
+ZFIN	A4JYG8	cntn2	GO:0045773	positive regulation of axon extension	contactin 2	NCBITaxon:7955
+ZFIN	A0A0B5JWD6	cntn2	GO:0045773	positive regulation of axon extension	contactin 2	NCBITaxon:7955
+ZFIN	Q9W675	cntn2	GO:0045773	positive regulation of axon extension	contactin 2	NCBITaxon:7955
+ZFIN	A9JTC9	sema7a	GO:0048843	negative regulation of axon extension involved in axon guidance	semaphorin 7A	NCBITaxon:7955
+ZFIN	X1WHP4	sema7a	GO:0048843	negative regulation of axon extension involved in axon guidance	semaphorin 7A	NCBITaxon:7955
+ZFIN	E7FBE1	sema7a	GO:0048843	negative regulation of axon extension involved in axon guidance	semaphorin 7A	NCBITaxon:7955
+ZFIN	Q49BB0	dcc	GO:0030516	regulation of axon extension	DCC netrin 1 receptor	NCBITaxon:7955
+ZFIN	A0A0B5JKA2	dcc	GO:0030516	regulation of axon extension	DCC netrin 1 receptor	NCBITaxon:7955
+ZFIN	Q49BB0	dcc	GO:0030516	regulation of axon extension	DCC netrin 1 receptor	NCBITaxon:7955
+ZFIN	A0A0B5JKA2	dcc	GO:0030516	regulation of axon extension	DCC netrin 1 receptor	NCBITaxon:7955
+ZFIN	F1QUC2	ext2	GO:0030516	regulation of axon extension	exostosin glycosyltransferase 2	NCBITaxon:7955
+ZFIN	Q5U7A7	ext2	GO:0030516	regulation of axon extension	exostosin glycosyltransferase 2	NCBITaxon:7955
+ZFIN	Q5U7D2	extl3	GO:0030516	regulation of axon extension	exostosin-like glycosyltransferase 3	NCBITaxon:7955
+ZFIN	A1L2B1	aqp8a.2	GO:0009992	cellular water homeostasis	aquaporin 8a, tandem duplicate 2	NCBITaxon:7955
+ZFIN	D3TI82	aqp8a.2	GO:0009992	cellular water homeostasis	aquaporin 8a, tandem duplicate 2	NCBITaxon:7955
+ZFIN	Q90479	nadl1.2	GO:0045773	positive regulation of axon extension	neural adhesion molecule L1.2	NCBITaxon:7955
+ZFIN	E7FF35	nadl1.2	GO:0045773	positive regulation of axon extension	neural adhesion molecule L1.2	NCBITaxon:7955
+ZFIN	B3DGN9	nadl1.2	GO:0045773	positive regulation of axon extension	neural adhesion molecule L1.2	NCBITaxon:7955
+ZFIN	E7FE93	nadl1.2	GO:0045773	positive regulation of axon extension	neural adhesion molecule L1.2	NCBITaxon:7955
+ZFIN	F1R9X3	nadl1.2	GO:0045773	positive regulation of axon extension	neural adhesion molecule L1.2	NCBITaxon:7955
+ZFIN	Q6U7I4	nadl1.2	GO:0045773	positive regulation of axon extension	neural adhesion molecule L1.2	NCBITaxon:7955
+ZFIN	B0CM12	nadl1.2	GO:0045773	positive regulation of axon extension	neural adhesion molecule L1.2	NCBITaxon:7955
+ZFIN	Q4VBH0	slc12a4	GO:0006884	cell volume homeostasis	solute carrier family 12 (potassium/chloride transporter), member 4	NCBITaxon:7955
+ZFIN	F1QBW2	slc12a4	GO:0006884	cell volume homeostasis	solute carrier family 12 (potassium/chloride transporter), member 4	NCBITaxon:7955
+ZFIN	X1WED4	slc12a5a	GO:0006884	cell volume homeostasis	solute carrier family 12 (potassium/chloride transporter), member 5a	NCBITaxon:7955
+ZFIN	E7FA28	slc12a5a	GO:0006884	cell volume homeostasis	solute carrier family 12 (potassium/chloride transporter), member 5a	NCBITaxon:7955
+ZFIN	Q503V2	apoea	GO:0030516	regulation of axon extension	apolipoprotein Ea	NCBITaxon:7955
+ZFIN	B3DIV3	sema3ab	GO:0048843	negative regulation of axon extension involved in axon guidance	sema domain, immunoglobulin domain (Ig), short basic domain, secreted, (semaphorin) 3Ab	NCBITaxon:7955
+ZFIN	Q9W686	sema3ab	GO:0048843	negative regulation of axon extension involved in axon guidance	sema domain, immunoglobulin domain (Ig), short basic domain, secreted, (semaphorin) 3Ab	NCBITaxon:7955
+ZFIN	Q1LXC4	sema3ab	GO:0048843	negative regulation of axon extension involved in axon guidance	sema domain, immunoglobulin domain (Ig), short basic domain, secreted, (semaphorin) 3Ab	NCBITaxon:7955
+ZFIN	A4JYE3	sema3ab	GO:0048843	negative regulation of axon extension involved in axon guidance	sema domain, immunoglobulin domain (Ig), short basic domain, secreted, (semaphorin) 3Ab	NCBITaxon:7955
+ZFIN	Q1L964	slc12a10.3	GO:0006884	cell volume homeostasis	slc12a10.3 solute carrier family 12 (sodium/potassium/chloride transporters), member 10, tandem duplicate 3	NCBITaxon:7955
+ZFIN	F1RC41	slc12a10.3	GO:0006884	cell volume homeostasis	slc12a10.3 solute carrier family 12 (sodium/potassium/chloride transporters), member 10, tandem duplicate 3	NCBITaxon:7955
+ZFIN	B5DE35	slc12a10.3	GO:0006884	cell volume homeostasis	slc12a10.3 solute carrier family 12 (sodium/potassium/chloride transporters), member 10, tandem duplicate 3	NCBITaxon:7955
+ZFIN	B3DK42	plxna4	GO:0048841	regulation of axon extension involved in axon guidance	plexin A4	NCBITaxon:7955
+ZFIN	T1ECS6	plxna4	GO:0048841	regulation of axon extension involved in axon guidance	plexin A4	NCBITaxon:7955
+ZFIN	Q90ZG5	plxna4	GO:0048841	regulation of axon extension involved in axon guidance	plexin A4	NCBITaxon:7955
+ZFIN	Q6BEA0	plxna4	GO:0048841	regulation of axon extension involved in axon guidance	plexin A4	NCBITaxon:7955
+ZFIN	F8W2K2	sema4aa	GO:0048843	negative regulation of axon extension involved in axon guidance	sema domain, immunoglobulin domain (Ig), transmembrane domain (TM) and short cytoplasmic domain, (semaphorin) 4Aa	NCBITaxon:7955
+ZFIN	E7FAU7	sema4aa	GO:0048843	negative regulation of axon extension involved in axon guidance	sema domain, immunoglobulin domain (Ig), transmembrane domain (TM) and short cytoplasmic domain, (semaphorin) 4Aa	NCBITaxon:7955
+ZFIN	F8W238	si:ch211-113g11.6	GO:0048843	negative regulation of axon extension involved in axon guidance	si:ch211-113g11.6	NCBITaxon:7955
+ZFIN	F1QJ07	si:ch211-113g11.6	GO:0048843	negative regulation of axon extension involved in axon guidance	si:ch211-113g11.6	NCBITaxon:7955
+ZFIN	A3KH15	si:ch211-113g11.6	GO:0048843	negative regulation of axon extension involved in axon guidance	si:ch211-113g11.6	NCBITaxon:7955
+ZFIN	Q7ZV83	sema6d	GO:0048843	negative regulation of axon extension involved in axon guidance	sema domain, transmembrane domain (TM), and cytoplasmic domain, (semaphorin) 6D	NCBITaxon:7955
+ZFIN	Q4KM12	sema6d	GO:0048843	negative regulation of axon extension involved in axon guidance	sema domain, transmembrane domain (TM), and cytoplasmic domain, (semaphorin) 6D	NCBITaxon:7955
+ZFIN	B8JMB1	sema6d	GO:0048843	negative regulation of axon extension involved in axon guidance	sema domain, transmembrane domain (TM), and cytoplasmic domain, (semaphorin) 6D	NCBITaxon:7955
+ZFIN	F1QGW9	sema3c	GO:0048843	negative regulation of axon extension involved in axon guidance	sema domain, immunoglobulin domain (Ig), short basic domain, secreted, (semaphorin) 3C	NCBITaxon:7955
+ZFIN	F1Q9B9	sema3c	GO:0048843	negative regulation of axon extension involved in axon guidance	sema domain, immunoglobulin domain (Ig), short basic domain, secreted, (semaphorin) 3C	NCBITaxon:7955
+ZFIN	Q5ID25	sema3c	GO:0048843	negative regulation of axon extension involved in axon guidance	sema domain, immunoglobulin domain (Ig), short basic domain, secreted, (semaphorin) 3C	NCBITaxon:7955
+ZFIN	Q5ID21	sema3gb	GO:0048843	negative regulation of axon extension involved in axon guidance	sema domain, immunoglobulin domain (Ig), short basic domain, secreted, (semaphorin) 3Gb	NCBITaxon:7955
+ZFIN	F1R9D6	sema3gb	GO:0048843	negative regulation of axon extension involved in axon guidance	sema domain, immunoglobulin domain (Ig), short basic domain, secreted, (semaphorin) 3Gb	NCBITaxon:7955
+ZFIN	B0S5G6	sema3gb	GO:0048843	negative regulation of axon extension involved in axon guidance	sema domain, immunoglobulin domain (Ig), short basic domain, secreted, (semaphorin) 3Gb	NCBITaxon:7955
+ZFIN	B3DIT7	sema3gb	GO:0048843	negative regulation of axon extension involved in axon guidance	sema domain, immunoglobulin domain (Ig), short basic domain, secreted, (semaphorin) 3Gb	NCBITaxon:7955
+ZFIN	A1L5C9	sema3ga	GO:0048843	negative regulation of axon extension involved in axon guidance	sema domain, immunoglobulin domain (Ig), short basic domain, secreted, (semaphorin) 3Ga	NCBITaxon:7955
+ZFIN	Q5ID22	sema3ga	GO:0048843	negative regulation of axon extension involved in axon guidance	sema domain, immunoglobulin domain (Ig), short basic domain, secreted, (semaphorin) 3Ga	NCBITaxon:7955
+ZFIN	Q5ID23	sema3fb	GO:0048843	negative regulation of axon extension involved in axon guidance	sema domain, immunoglobulin domain (Ig), short basic domain, secreted, (semaphorin) 3Fb	NCBITaxon:7955
+ZFIN	M9MMB4	sema3fb	GO:0048843	negative regulation of axon extension involved in axon guidance	sema domain, immunoglobulin domain (Ig), short basic domain, secreted, (semaphorin) 3Fb	NCBITaxon:7955
+ZFIN	E7F6C0	sema3fb	GO:0048843	negative regulation of axon extension involved in axon guidance	sema domain, immunoglobulin domain (Ig), short basic domain, secreted, (semaphorin) 3Fb	NCBITaxon:7955
+ZFIN	F1QPG9	sema3fa	GO:0048843	negative regulation of axon extension involved in axon guidance	sema domain, immunoglobulin domain (Ig), short basic domain, secreted, (semaphorin) 3Fa	NCBITaxon:7955
+ZFIN	Q5ID24	sema3fa	GO:0048843	negative regulation of axon extension involved in axon guidance	sema domain, immunoglobulin domain (Ig), short basic domain, secreted, (semaphorin) 3Fa	NCBITaxon:7955
+ZFIN	A4JYE5	sema3fa	GO:0048843	negative regulation of axon extension involved in axon guidance	sema domain, immunoglobulin domain (Ig), short basic domain, secreted, (semaphorin) 3Fa	NCBITaxon:7955
+ZFIN	B3DK91	sema3fa	GO:0048843	negative regulation of axon extension involved in axon guidance	sema domain, immunoglobulin domain (Ig), short basic domain, secreted, (semaphorin) 3Fa	NCBITaxon:7955
+ZFIN	F1R064	si:dkey-49n23.1	GO:0048843	negative regulation of axon extension involved in axon guidance	si:dkey-49n23.1	NCBITaxon:7955
+ZFIN	F1Q5G8	si:dkey-49n23.1	GO:0048843	negative regulation of axon extension involved in axon guidance	si:dkey-49n23.1	NCBITaxon:7955
+ZFIN	B6E513	sema6a	GO:0048843	negative regulation of axon extension involved in axon guidance	sema domain, transmembrane domain (TM), and cytoplasmic domain, (semaphorin) 6A	NCBITaxon:7955
+ZFIN	Q6P7E1	sema6a	GO:0048843	negative regulation of axon extension involved in axon guidance	sema domain, transmembrane domain (TM), and cytoplasmic domain, (semaphorin) 6A	NCBITaxon:7955
+ZFIN	F1RC24	sema6a	GO:0048843	negative regulation of axon extension involved in axon guidance	sema domain, transmembrane domain (TM), and cytoplasmic domain, (semaphorin) 6A	NCBITaxon:7955
+ZFIN	B6E511	sema5a	GO:0048843	negative regulation of axon extension involved in axon guidance	sema domain, seven thrombospondin repeats (type 1 and type 1-like), transmembrane domain (TM) and short cytoplasmic domain, (semaphorin) 5A	NCBITaxon:7955
+ZFIN	F1R9L1	sema5a	GO:0048843	negative regulation of axon extension involved in axon guidance	sema domain, seven thrombospondin repeats (type 1 and type 1-like), transmembrane domain (TM) and short cytoplasmic domain, (semaphorin) 5A	NCBITaxon:7955
+ZFIN	D3TI83	aqp10b	GO:0009992	cellular water homeostasis	aquaporin 10b	NCBITaxon:7955
+ZFIN	Q1L8T0	aqp10b	GO:0009992	cellular water homeostasis	aquaporin 10b	NCBITaxon:7955
+ZFIN	F1QZV4	aqp10b	GO:0009992	cellular water homeostasis	aquaporin 10b	NCBITaxon:7955
+ZFIN	A7MCF8	aqp8a.1	GO:0009992	cellular water homeostasis	aquaporin 8a, tandem duplicate 1	NCBITaxon:7955
+ZFIN	Q66I64	aqp8a.1	GO:0009992	cellular water homeostasis	aquaporin 8a, tandem duplicate 1	NCBITaxon:7955
+ZFIN	D3TZW5	aqp8a.1	GO:0009992	cellular water homeostasis	aquaporin 8a, tandem duplicate 1	NCBITaxon:7955
+ZFIN	E7F898	sema4ba	GO:0048843	negative regulation of axon extension involved in axon guidance	sema domain, immunoglobulin domain (Ig), transmembrane domain (TM) and short cytoplasmic domain, (semaphorin) 4Ba	NCBITaxon:7955
+ZFIN	M9MMB3	sema4ba	GO:0048843	negative regulation of axon extension involved in axon guidance	sema domain, immunoglobulin domain (Ig), transmembrane domain (TM) and short cytoplasmic domain, (semaphorin) 4Ba	NCBITaxon:7955
+ZFIN	F1QSD1	sema6dl	GO:0048843	negative regulation of axon extension involved in axon guidance	sema domain, transmembrane domain (TM), and cytoplasmic domain, (semaphorin) 6D, like	NCBITaxon:7955
+ZFIN	Q567I7	sema6dl	GO:0048843	negative regulation of axon extension involved in axon guidance	sema domain, transmembrane domain (TM), and cytoplasmic domain, (semaphorin) 6D, like	NCBITaxon:7955
+ZFIN	A4JYE4	sema6dl	GO:0048843	negative regulation of axon extension involved in axon guidance	sema domain, transmembrane domain (TM), and cytoplasmic domain, (semaphorin) 6D, like	NCBITaxon:7955
+ZFIN	B6E517	sema6dl	GO:0048843	negative regulation of axon extension involved in axon guidance	sema domain, transmembrane domain (TM), and cytoplasmic domain, (semaphorin) 6D, like	NCBITaxon:7955
+ZFIN	A3KPS4	sema6dl	GO:0048843	negative regulation of axon extension involved in axon guidance	sema domain, transmembrane domain (TM), and cytoplasmic domain, (semaphorin) 6D, like	NCBITaxon:7955
+ZFIN	A3KPS3	sema6dl	GO:0048843	negative regulation of axon extension involved in axon guidance	sema domain, transmembrane domain (TM), and cytoplasmic domain, (semaphorin) 6D, like	NCBITaxon:7955
+ZFIN	A4JYE6	sema6dl	GO:0048843	negative regulation of axon extension involved in axon guidance	sema domain, transmembrane domain (TM), and cytoplasmic domain, (semaphorin) 6D, like	NCBITaxon:7955
+ZFIN	F1QG92	sema6dl	GO:0048843	negative regulation of axon extension involved in axon guidance	sema domain, transmembrane domain (TM), and cytoplasmic domain, (semaphorin) 6D, like	NCBITaxon:7955
+ZFIN	F1Q9W1	aqp10a	GO:0009992	cellular water homeostasis	aquaporin 10a	NCBITaxon:7955
+ZFIN	D3TZW7	aqp10a	GO:0009992	cellular water homeostasis	aquaporin 10a	NCBITaxon:7955
+ZFIN	Q6DHQ6	aqp10a	GO:0009992	cellular water homeostasis	aquaporin 10a	NCBITaxon:7955
+ZFIN	E9QIX2	casp3a	GO:0048696	regulation of collateral sprouting in absence of injury	caspase 3, apoptosis-related cysteine peptidase a	NCBITaxon:7955
+ZFIN	B8JK20	casp3a	GO:0048696	regulation of collateral sprouting in absence of injury	caspase 3, apoptosis-related cysteine peptidase a	NCBITaxon:7955
+ZFIN	F1QDH1	casp3a	GO:0048696	regulation of collateral sprouting in absence of injury	caspase 3, apoptosis-related cysteine peptidase a	NCBITaxon:7955
+ZFIN	Q98UI8	casp3a	GO:0048696	regulation of collateral sprouting in absence of injury	caspase 3, apoptosis-related cysteine peptidase a	NCBITaxon:7955
+ZFIN	B8JK21	casp3a	GO:0048696	regulation of collateral sprouting in absence of injury	caspase 3, apoptosis-related cysteine peptidase a	NCBITaxon:7955
+ZFIN	E9QIX2	casp3a	GO:0048696	regulation of collateral sprouting in absence of injury	caspase 3, apoptosis-related cysteine peptidase a	NCBITaxon:7955
+ZFIN	B8JK20	casp3a	GO:0048696	regulation of collateral sprouting in absence of injury	caspase 3, apoptosis-related cysteine peptidase a	NCBITaxon:7955
+ZFIN	F1QDH1	casp3a	GO:0048696	regulation of collateral sprouting in absence of injury	caspase 3, apoptosis-related cysteine peptidase a	NCBITaxon:7955
+ZFIN	Q98UI8	casp3a	GO:0048696	regulation of collateral sprouting in absence of injury	caspase 3, apoptosis-related cysteine peptidase a	NCBITaxon:7955
+ZFIN	B8JK21	casp3a	GO:0048696	regulation of collateral sprouting in absence of injury	caspase 3, apoptosis-related cysteine peptidase a	NCBITaxon:7955
+ZFIN	M9MM97	sema3bl	GO:0048843	negative regulation of axon extension involved in axon guidance	sema domain, immunoglobulin domain (Ig), short basic domain, secreted, (semaphorin) 3bl	NCBITaxon:7955
+ZFIN	M9MMB6	sema3bl	GO:0048843	negative regulation of axon extension involved in axon guidance	sema domain, immunoglobulin domain (Ig), short basic domain, secreted, (semaphorin) 3bl	NCBITaxon:7955
+ZFIN	Q7SYE7	pik3cd	GO:0048696	regulation of collateral sprouting in absence of injury	phosphatidylinositol-4,5-bisphosphate 3-kinase, catalytic subunit delta	NCBITaxon:7955
+ZFIN	F1RB17	pik3cd	GO:0048696	regulation of collateral sprouting in absence of injury	phosphatidylinositol-4,5-bisphosphate 3-kinase, catalytic subunit delta	NCBITaxon:7955
+ZFIN	Q7SYE7	pik3cd	GO:0048696	regulation of collateral sprouting in absence of injury	phosphatidylinositol-4,5-bisphosphate 3-kinase, catalytic subunit delta	NCBITaxon:7955
+ZFIN	F1RB17	pik3cd	GO:0048696	regulation of collateral sprouting in absence of injury	phosphatidylinositol-4,5-bisphosphate 3-kinase, catalytic subunit delta	NCBITaxon:7955
+ZFIN	Q1L963	slc12a10.2	GO:0006884	cell volume homeostasis	solute carrier family 12 (sodium/potassium/chloride transporters), member 10, tandem duplicate 2	NCBITaxon:7955
+ZFIN	B6RD09	slc12a10.2	GO:0006884	cell volume homeostasis	solute carrier family 12 (sodium/potassium/chloride transporters), member 10, tandem duplicate 2	NCBITaxon:7955
+ZFIN	F1RB05	sema4ga	GO:0048843	negative regulation of axon extension involved in axon guidance	sema domain, immunoglobulin domain (Ig), transmembrane domain (TM) and short cytoplasmic domain, (semaphorin) 4Ga	NCBITaxon:7955
+ZFIN	X1WF24	sema4ga	GO:0048843	negative regulation of axon extension involved in axon guidance	sema domain, immunoglobulin domain (Ig), transmembrane domain (TM) and short cytoplasmic domain, (semaphorin) 4Ga	NCBITaxon:7955
+ZFIN	B6E510	sema4ga	GO:0048843	negative regulation of axon extension involved in axon guidance	sema domain, immunoglobulin domain (Ig), transmembrane domain (TM) and short cytoplasmic domain, (semaphorin) 4Ga	NCBITaxon:7955
+ZFIN	F1R501	sema4ab	GO:0048843	negative regulation of axon extension involved in axon guidance	sema domain, immunoglobulin domain (Ig), transmembrane domain (TM) and short cytoplasmic domain, (semaphorin) 4Ab	NCBITaxon:7955
+ZFIN	B6E444	sema4ab	GO:0048843	negative regulation of axon extension involved in axon guidance	sema domain, immunoglobulin domain (Ig), transmembrane domain (TM) and short cytoplasmic domain, (semaphorin) 4Ab	NCBITaxon:7955
+ZFIN	F1R7Z2	sema4ab	GO:0048843	negative regulation of axon extension involved in axon guidance	sema domain, immunoglobulin domain (Ig), transmembrane domain (TM) and short cytoplasmic domain, (semaphorin) 4Ab	NCBITaxon:7955
+ZFIN	Q1L965	slc12a10.1	GO:0006884	cell volume homeostasis	solute carrier family 12 (sodium/potassium/chloride transporters), member 10, tandem duplicate 1	NCBITaxon:7955
+ZFIN	E9QB93	slc12a10.1	GO:0006884	cell volume homeostasis	solute carrier family 12 (sodium/potassium/chloride transporters), member 10, tandem duplicate 1	NCBITaxon:7955
+ZFIN	F1R8D4	slc12a10.1	GO:0006884	cell volume homeostasis	solute carrier family 12 (sodium/potassium/chloride transporters), member 10, tandem duplicate 1	NCBITaxon:7955
+ZFIN	E7FG36	slc12a2	GO:0006884	cell volume homeostasis	solute carrier family 12 (sodium/potassium/chloride transporter), member 2	NCBITaxon:7955
+ZFIN	F1RDV4	slc12a2	GO:0006884	cell volume homeostasis	solute carrier family 12 (sodium/potassium/chloride transporter), member 2	NCBITaxon:7955
+ZFIN	C7EA90	slc12a2	GO:0006884	cell volume homeostasis	solute carrier family 12 (sodium/potassium/chloride transporter), member 2	NCBITaxon:7955
+ZFIN	Q6IQW8	slc12a2	GO:0006884	cell volume homeostasis	solute carrier family 12 (sodium/potassium/chloride transporter), member 2	NCBITaxon:7955
+ZFIN	F1QAC2	slc12a2	GO:0006884	cell volume homeostasis	solute carrier family 12 (sodium/potassium/chloride transporter), member 2	NCBITaxon:7955
+ZFIN	Q08CI7	zgc:153039	GO:0006884	cell volume homeostasis	zgc:153039	NCBITaxon:7955
+ZFIN	F1R011	zgc:153039	GO:0006884	cell volume homeostasis	zgc:153039	NCBITaxon:7955
+ZFIN	Q6DEI6	mipa	GO:0009992	cellular water homeostasis	major intrinsic protein of lens fiber a	NCBITaxon:7955
+ZFIN	E7FD74	piezo1	GO:0006884	cell volume homeostasis	piezo-type mechanosensitive ion channel component 1	NCBITaxon:7955
+ZFIN	A0JPF2	clstn1	GO:0048670	regulation of collateral sprouting	calsyntenin 1	NCBITaxon:7955
+ZFIN	F1QW86	clstn1	GO:0048670	regulation of collateral sprouting	calsyntenin 1	NCBITaxon:7955
+ZFIN	A5PL93	clstn1	GO:0048670	regulation of collateral sprouting	calsyntenin 1	NCBITaxon:7955
+ZFIN	Q7ZTX9	clstn1	GO:0048670	regulation of collateral sprouting	calsyntenin 1	NCBITaxon:7955
+ZFIN	F1R520	clstn1	GO:0048670	regulation of collateral sprouting	calsyntenin 1	NCBITaxon:7955
+ZFIN	E9QIY1	clstn1	GO:0048670	regulation of collateral sprouting	calsyntenin 1	NCBITaxon:7955
+ZFIN	E7EYL3	clstn1	GO:0048670	regulation of collateral sprouting	calsyntenin 1	NCBITaxon:7955
+ZFIN	F1QPQ6	sema5ba	GO:0048843	negative regulation of axon extension involved in axon guidance	sema domain, seven thrombospondin repeats (type 1 and type 1-like), transmembrane domain (TM) and short cytoplasmic domain, (semaphorin) 5Ba	NCBITaxon:7955
+ZFIN	F1R7S5	sema5ba	GO:0048843	negative regulation of axon extension involved in axon guidance	sema domain, seven thrombospondin repeats (type 1 and type 1-like), transmembrane domain (TM) and short cytoplasmic domain, (semaphorin) 5Ba	NCBITaxon:7955
+ZFIN	B6E512	sema5ba	GO:0048843	negative regulation of axon extension involved in axon guidance	sema domain, seven thrombospondin repeats (type 1 and type 1-like), transmembrane domain (TM) and short cytoplasmic domain, (semaphorin) 5Ba	NCBITaxon:7955
+ZFIN	G1K2R6	slc12a9	GO:0006884	cell volume homeostasis	solute carrier family 12, member 9	NCBITaxon:7955
+ZFIN	Q6PGW9	aqp7	GO:0009992	cellular water homeostasis	aquaporin 7	NCBITaxon:7955
+ZFIN	F1QYN2	aqp7	GO:0009992	cellular water homeostasis	aquaporin 7	NCBITaxon:7955
+ZFIN	D3TZW4	aqp7	GO:0009992	cellular water homeostasis	aquaporin 7	NCBITaxon:7955
+ZFIN	A4JYH2	musk	GO:0030517	negative regulation of axon extension	muscle, skeletal, receptor tyrosine kinase	NCBITaxon:7955
+ZFIN	E9QIU6	musk	GO:0030517	negative regulation of axon extension	muscle, skeletal, receptor tyrosine kinase	NCBITaxon:7955
+ZFIN	Q5J1R8	musk	GO:0030517	negative regulation of axon extension	muscle, skeletal, receptor tyrosine kinase	NCBITaxon:7955
+ZFIN	Q7ZZ92	musk	GO:0030517	negative regulation of axon extension	muscle, skeletal, receptor tyrosine kinase	NCBITaxon:7955
+ZFIN	Q7SY58	musk	GO:0030517	negative regulation of axon extension	muscle, skeletal, receptor tyrosine kinase	NCBITaxon:7955
+ZFIN	A4JYH3	musk	GO:0030517	negative regulation of axon extension	muscle, skeletal, receptor tyrosine kinase	NCBITaxon:7955
+ZFIN	Q8JFU3	musk	GO:0030517	negative regulation of axon extension	muscle, skeletal, receptor tyrosine kinase	NCBITaxon:7955
+ZFIN	Q5J1R9	musk	GO:0030517	negative regulation of axon extension	muscle, skeletal, receptor tyrosine kinase	NCBITaxon:7955
+ZFIN	F1QGQ1	musk	GO:0030517	negative regulation of axon extension	muscle, skeletal, receptor tyrosine kinase	NCBITaxon:7955
+ZFIN	F8W2G8	musk	GO:0030517	negative regulation of axon extension	muscle, skeletal, receptor tyrosine kinase	NCBITaxon:7955
+ZFIN	E7F9A1	musk	GO:0030517	negative regulation of axon extension	muscle, skeletal, receptor tyrosine kinase	NCBITaxon:7955
+ZFIN	F1QSB1	casp9	GO:0048696	regulation of collateral sprouting in absence of injury	caspase 9, apoptosis-related cysteine peptidase	NCBITaxon:7955
+ZFIN	Q4V923	casp9	GO:0048696	regulation of collateral sprouting in absence of injury	caspase 9, apoptosis-related cysteine peptidase	NCBITaxon:7955
+ZFIN	Q5U3Q7	casp9	GO:0048696	regulation of collateral sprouting in absence of injury	caspase 9, apoptosis-related cysteine peptidase	NCBITaxon:7955
+ZFIN	F1QSB1	casp9	GO:0048696	regulation of collateral sprouting in absence of injury	caspase 9, apoptosis-related cysteine peptidase	NCBITaxon:7955
+ZFIN	Q4V923	casp9	GO:0048696	regulation of collateral sprouting in absence of injury	caspase 9, apoptosis-related cysteine peptidase	NCBITaxon:7955
+ZFIN	Q5U3Q7	casp9	GO:0048696	regulation of collateral sprouting in absence of injury	caspase 9, apoptosis-related cysteine peptidase	NCBITaxon:7955
+ZFIN	Q3S2J2	slit1a	GO:0045773	positive regulation of axon extension	slit homolog 1a (Drosophila)	NCBITaxon:7955
+ZFIN	B3DJM7	slit1a	GO:0045773	positive regulation of axon extension	slit homolog 1a (Drosophila)	NCBITaxon:7955
+ZFIN	B8A498	slit1a	GO:0045773	positive regulation of axon extension	slit homolog 1a (Drosophila)	NCBITaxon:7955
+ZFIN	Q5RGW1	plxnc1	GO:0048841	regulation of axon extension involved in axon guidance	plexin C1	NCBITaxon:7955
+ZFIN	F1QS13	plxnc1	GO:0048841	regulation of axon extension involved in axon guidance	plexin C1	NCBITaxon:7955
+ZFIN	D3TI80	aqp3b	GO:0009992	cellular water homeostasis	aquaporin 3b	NCBITaxon:7955
+ZFIN	Q6AZD2	aqp4	GO:0009992	cellular water homeostasis	aquaporin 4	NCBITaxon:7955
+ZFIN	Q6PC43	arl3l2	GO:0048841	regulation of axon extension involved in axon guidance	ADP-ribosylation factor-like 3, like 2	NCBITaxon:7955
+ZFIN	Q6PC43	arl3l2	GO:0048841	regulation of axon extension involved in axon guidance	ADP-ribosylation factor-like 3, like 2	NCBITaxon:7955
+ZFIN	F1QMU2	sema6e	GO:0048843	negative regulation of axon extension involved in axon guidance	sema domain, transmembrane domain (TM), and cytoplasmic domain, (semaphorin) 6E	NCBITaxon:7955
+ZFIN	B6E516	sema6e	GO:0048843	negative regulation of axon extension involved in axon guidance	sema domain, transmembrane domain (TM), and cytoplasmic domain, (semaphorin) 6E	NCBITaxon:7955
+ZFIN	E3W9A6	sema6e	GO:0048843	negative regulation of axon extension involved in axon guidance	sema domain, transmembrane domain (TM), and cytoplasmic domain, (semaphorin) 6E	NCBITaxon:7955
+ZFIN	Q6PC92	arl3l1	GO:0048841	regulation of axon extension involved in axon guidance	ADP-ribosylation factor-like 3, like 1	NCBITaxon:7955
+ZFIN	Q6DI21	arl3l1	GO:0048841	regulation of axon extension involved in axon guidance	ADP-ribosylation factor-like 3, like 1	NCBITaxon:7955
+ZFIN	Q504H4	cxcr4b	GO:0030516	regulation of axon extension	chemokine (C-X-C motif), receptor 4b	NCBITaxon:7955
+ZFIN	Q9PTF7	cxcr4b	GO:0030516	regulation of axon extension	chemokine (C-X-C motif), receptor 4b	NCBITaxon:7955
+ZFIN	Q504H4	cxcr4b	GO:0030516	regulation of axon extension	chemokine (C-X-C motif), receptor 4b	NCBITaxon:7955
+ZFIN	Q9PTF7	cxcr4b	GO:0030516	regulation of axon extension	chemokine (C-X-C motif), receptor 4b	NCBITaxon:7955
+ZFIN	A4JYS4	sema4c	GO:0048843	negative regulation of axon extension involved in axon guidance	sema domain, immunoglobulin domain (Ig), transmembrane domain (TM) and short cytoplasmic domain, (semaphorin) 4C	NCBITaxon:7955
+ZFIN	F1QF70	sema4c	GO:0048843	negative regulation of axon extension involved in axon guidance	sema domain, immunoglobulin domain (Ig), transmembrane domain (TM) and short cytoplasmic domain, (semaphorin) 4C	NCBITaxon:7955
+ZFIN	B6E446	sema4c	GO:0048843	negative regulation of axon extension involved in axon guidance	sema domain, immunoglobulin domain (Ig), transmembrane domain (TM) and short cytoplasmic domain, (semaphorin) 4C	NCBITaxon:7955
+ZFIN	E7FEP0	sema5bb	GO:0048843	negative regulation of axon extension involved in axon guidance	sema domain, seven thrombospondin repeats (type 1 and type 1-like), transmembrane domain (TM) and short cytoplasmic domain, (semaphorin) 5Bb	NCBITaxon:7955
+ZFIN	F1RAY5	plxna2	GO:0048841	regulation of axon extension involved in axon guidance	plexin A2	NCBITaxon:7955
+ZFIN	B6E521	plxna2	GO:0048841	regulation of axon extension involved in axon guidance	plexin A2	NCBITaxon:7955
+ZFIN	F1QCL2	plxna2	GO:0048841	regulation of axon extension involved in axon guidance	plexin A2	NCBITaxon:7955
+ZFIN	A9JRV0	slc12a3	GO:0006884	cell volume homeostasis	solute carrier family 12 (sodium/chloride transporter), member 3	NCBITaxon:7955
+ZFIN	X1WBV1	slc12a3	GO:0006884	cell volume homeostasis	solute carrier family 12 (sodium/chloride transporter), member 3	NCBITaxon:7955
+ZFIN	Q1LX46	slc12a3	GO:0006884	cell volume homeostasis	solute carrier family 12 (sodium/chloride transporter), member 3	NCBITaxon:7955
+ZFIN	Q52PJ3	dpysl2b	GO:0030516	regulation of axon extension	dihydropyrimidinase-like 2b	NCBITaxon:7955
+ZFIN	A8DZ95	dpysl2b	GO:0030516	regulation of axon extension	dihydropyrimidinase-like 2b	NCBITaxon:7955
+ZFIN	Q803U6	aqp3a	GO:0009992	cellular water homeostasis	aquaporin 3a	NCBITaxon:7955
+ZFIN	Q4KMJ7	mipb	GO:0009992	cellular water homeostasis	major intrinsic protein of lens fiber b	NCBITaxon:7955
+ZFIN	A9JRM7	mipb	GO:0009992	cellular water homeostasis	major intrinsic protein of lens fiber b	NCBITaxon:7955
+ZFIN	Q4ZJI3	mipb	GO:0009992	cellular water homeostasis	major intrinsic protein of lens fiber b	NCBITaxon:7955
+UniProtKB	Q4VCS5	AMOT	GO:0045793	positive regulation of cell size	Angiomotin	NCBITaxon:9606
+UniProtKB	Q01814	ATP2B2	GO:0008361	regulation of cell size	Plasma membrane calcium-transporting ATPase 2	NCBITaxon:9606
+UniProtKB	P23560	BDNF	GO:0030516	regulation of axon extension	Brain-derived neurotrophic factor	NCBITaxon:9606
+UniProtKB	Q92574	TSC1	GO:0045792	negative regulation of cell size	Hamartin	NCBITaxon:9606
+UniProtKB	P23515	OMG	GO:0048683	regulation of collateral sprouting of intact axon in response to injury	Oligodendrocyte-myelin glycoprotein	NCBITaxon:9606
+UniProtKB	Q9GZM8	NDEL1	GO:0045773	positive regulation of axon extension	Nuclear distribution protein nudE-like 1	NCBITaxon:9606
+UniProtKB	J3KRM4	AQP4	GO:0009992	cellular water homeostasis	Aquaporin-4	NCBITaxon:9606
+UniProtKB	Q7L099	RUFY3	GO:0045773	positive regulation of axon extension	Protein RUFY3	NCBITaxon:9606
+UniProtKB	P52735	VAV2	GO:0008361	regulation of cell size	Guanine nucleotide exchange factor VAV2	NCBITaxon:9606
+UniProtKB	P52735	VAV2	GO:0008361	regulation of cell size	Guanine nucleotide exchange factor VAV2	NCBITaxon:9606
+UniProtKB	A0A0C4DGL6	AQP8	GO:0009992	cellular water homeostasis	Aquaporin-8	NCBITaxon:9606
+UniProtKB	Q5T5M1	AQP7	GO:0009992	cellular water homeostasis	Aquaporin-7	NCBITaxon:9606
+UniProtKB	P51805	PLXNA3	GO:0048841	regulation of axon extension involved in axon guidance	Plexin-A3	NCBITaxon:9606
+UniProtKB	P51797	CLCN6	GO:0006884	cell volume homeostasis	Chloride transport protein 6	NCBITaxon:9606
+UniProtKB	P51797	CLCN6	GO:0006884	cell volume homeostasis	Chloride transport protein 6	NCBITaxon:9606
+UniProtKB	P51790	CLCN3	GO:0045794	negative regulation of cell volume	H(+)/Cl(-) exchange transporter 3	NCBITaxon:9606
+UniProtKB	A0A0A0MTQ4	RGMA	GO:0048671	negative regulation of collateral sprouting	Repulsive guidance molecule A	NCBITaxon:9606
+UniProtKB	P62491	RAB11A	GO:0045773	positive regulation of axon extension	Ras-related protein Rab-11A	NCBITaxon:9606
+UniProtKB	P52198	RND2	GO:0048672	positive regulation of collateral sprouting	Rho-related GTP-binding protein RhoN	NCBITaxon:9606
+UniProtKB	P11831	SRF	GO:0045773	positive regulation of axon extension	Serum response factor	NCBITaxon:9606
+UniProtKB	P11802	CDK4	GO:0045793	positive regulation of cell size	Cyclin-dependent kinase 4	NCBITaxon:9606
+UniProtKB	P08238	HSP90AB1	GO:0045793	positive regulation of cell size	Heat shock protein HSP 90-beta	NCBITaxon:9606
+UniProtKB	P55089	UCN	GO:0045792	negative regulation of cell size	Urocortin	NCBITaxon:9606
+UniProtKB	Q00535	CDK5	GO:0030517	negative regulation of axon extension	Cyclin-dependent-like kinase 5	NCBITaxon:9606
+UniProtKB	Q86VI3	IQGAP3	GO:0008361	regulation of cell size	Ras GTPase-activating-like protein IQGAP3	NCBITaxon:9606
+UniProtKB	E9PMI6	CLNS1A	GO:0006884	cell volume homeostasis	Methylosome subunit pICln	NCBITaxon:9606
+UniProtKB	P78426	NKX6-1	GO:0030516	regulation of axon extension	Homeobox protein Nkx-6.1	NCBITaxon:9606
+UniProtKB	O15554	KCNN4	GO:0006884	cell volume homeostasis	Intermediate conductance calcium-activated potassium channel protein 4	NCBITaxon:9606
+UniProtKB	A0A0A0MSC5	FSHR	GO:0009992	cellular water homeostasis	Follicle-stimulating hormone receptor	NCBITaxon:9606
+UniProtKB	O95631	NTN1	GO:0030517	negative regulation of axon extension	Netrin-1	NCBITaxon:9606
+UniProtKB	P42345	MTOR	GO:0045792	negative regulation of cell size	Serine/threonine-protein kinase mTOR	NCBITaxon:9606
+UniProtKB	P42345	MTOR	GO:0045792	negative regulation of cell size	Serine/threonine-protein kinase mTOR	NCBITaxon:9606
+UniProtKB	Q9UL25	RAB21	GO:0030516	regulation of axon extension	Ras-related protein Rab-21	NCBITaxon:9606
+UniProtKB	P54105	CLNS1A	GO:0006884	cell volume homeostasis	Methylosome subunit pICln	NCBITaxon:9606
+UniProtKB	P23276	KEL	GO:0008361	regulation of cell size	Kell blood group glycoprotein	NCBITaxon:9606
+UniProtKB	Q13418	ILK	GO:0045773	positive regulation of axon extension	Integrin-linked protein kinase	NCBITaxon:9606
+UniProtKB	J3KN38	CLNS1A	GO:0006884	cell volume homeostasis	Methylosome subunit pICln	NCBITaxon:9606
+UniProtKB	E5RFU4	DPYSL2	GO:0030516	regulation of axon extension	Dihydropyrimidinase-related protein 2	NCBITaxon:9606
+UniProtKB	P48061	CXCL12	GO:0048842	positive regulation of axon extension involved in axon guidance	Stromal cell-derived factor 1	NCBITaxon:9606
+UniProtKB	P56703	WNT3	GO:0048697	positive regulation of collateral sprouting in absence of injury	Proto-oncogene Wnt-3	NCBITaxon:9606
+UniProtKB	P56703	WNT3	GO:0048843	negative regulation of axon extension involved in axon guidance	Proto-oncogene Wnt-3	NCBITaxon:9606
+UniProtKB	Q13017	ARHGAP5	GO:0008361	regulation of cell size	Rho GTPase-activating protein 5	NCBITaxon:9606
+UniProtKB	P41221	WNT5A	GO:0048843	negative regulation of axon extension involved in axon guidance	Protein Wnt-5a	NCBITaxon:9606
+UniProtKB	Q13873	BMPR2	GO:0048842	positive regulation of axon extension involved in axon guidance	Bone morphogenetic protein receptor type-2	NCBITaxon:9606
+UniProtKB	Q16555	DPYSL2	GO:0030516	regulation of axon extension	Dihydropyrimidinase-related protein 2	NCBITaxon:9606
+UniProtKB	Q9UJX6	ANAPC2	GO:0045773	positive regulation of axon extension	Anaphase-promoting complex subunit 2	NCBITaxon:9606
+UniProtKB	P35611	ADD1	GO:0006884	cell volume homeostasis	Alpha-adducin	NCBITaxon:9606
+UniProtKB	P52803	EFNA5	GO:0048672	positive regulation of collateral sprouting	Ephrin-A5	NCBITaxon:9606
+UniProtKB	P01138	NGF	GO:0045773	positive regulation of axon extension	Beta-nerve growth factor	NCBITaxon:9606
+UniProtKB	P01138	NGF	GO:0048672	positive regulation of collateral sprouting	Beta-nerve growth factor	NCBITaxon:9606
+UniProtKB	P55283	CDH4	GO:0045773	positive regulation of axon extension	Cadherin-4	NCBITaxon:9606
+UniProtKB	Q9Y5S1	TRPV2	GO:0045773	positive regulation of axon extension	Transient receptor potential cation channel subfamily V member 2	NCBITaxon:9606
+UniProtKB	E9PJF4	CLNS1A	GO:0006884	cell volume homeostasis	Methylosome subunit pICln	NCBITaxon:9606
+UniProtKB	O15350	TP73	GO:0045793	positive regulation of cell size	Tumor protein p73	NCBITaxon:9606
+UniProtKB	P16220	CREB1	GO:0008361	regulation of cell size	Cyclic AMP-responsive element-binding protein 1	NCBITaxon:9606
+UniProtKB	Q8TDY2	RB1CC1	GO:0045793	positive regulation of cell size	RB1-inducible coiled-coil protein 1	NCBITaxon:9606
+UniProtKB	P58743	SLC26A5	GO:0045793	positive regulation of cell size	Prestin	NCBITaxon:9606
+UniProtKB	A0A0G2JNW7	SLC12A7	GO:0006884	cell volume homeostasis	Solute carrier family 12 member 7	NCBITaxon:9606
+UniProtKB	A0A0C4DFN3	MGLL	GO:0030516	regulation of axon extension	Monoglyceride lipase	NCBITaxon:9606
+UniProtKB	P51811	XK	GO:0008361	regulation of cell size	Membrane transport protein XK	NCBITaxon:9606
+UniProtKB	P51805	PLXNA3	GO:0048843	negative regulation of axon extension involved in axon guidance	Plexin-A3	NCBITaxon:9606
+UniProtKB	P10451	SPP1	GO:0048685	negative regulation of collateral sprouting of intact axon in response to injury	Osteopontin	NCBITaxon:9606
+UniProtKB	Q16288	NTRK3	GO:0048691	positive regulation of axon extension involved in regeneration	NT-3 growth factor receptor	NCBITaxon:9606
+UniProtKB	Q16254	E2F4	GO:0006884	cell volume homeostasis	Transcription factor E2F4	NCBITaxon:9606
+UniProtKB	P07949	RET	GO:0045793	positive regulation of cell size	Proto-oncogene tyrosine-protein kinase receptor Ret	NCBITaxon:9606
+UniProtKB	Q02297	NRG1	GO:0045773	positive regulation of axon extension	Pro-neuregulin-1, membrane-bound isoform	NCBITaxon:9606
+UniProtKB	Q9NP84	TNFRSF12A	GO:0045773	positive regulation of axon extension	Tumor necrosis factor receptor superfamily member 12A	NCBITaxon:9606
+UniProtKB	P29373	CRABP2	GO:0048672	positive regulation of collateral sprouting	Cellular retinoic acid-binding protein 2	NCBITaxon:9606
+UniProtKB	Q6ZMQ8	AATK	GO:0030517	negative regulation of axon extension	Serine/threonine-protein kinase LMTK1	NCBITaxon:9606
+UniProtKB	P49841	GSK3B	GO:0045773	positive regulation of axon extension	Glycogen synthase kinase-3 beta	NCBITaxon:9606
+UniProtKB	Q9NY43	BARHL2	GO:0030516	regulation of axon extension	BarH-like 2 homeobox protein	NCBITaxon:9606
+UniProtKB	Q8IYT8	ULK2	GO:0048671	negative regulation of collateral sprouting	Serine/threonine-protein kinase ULK2	NCBITaxon:9606
+UniProtKB	Q92752	TNR	GO:0048692	negative regulation of axon extension involved in regeneration	Tenascin-R	NCBITaxon:9606
+UniProtKB	P46821	MAP1B	GO:0045773	positive regulation of axon extension	Microtubule-associated protein 1B	NCBITaxon:9606
+UniProtKB	P31749	AKT1	GO:0045792	negative regulation of cell size	RAC-alpha serine/threonine-protein kinase	NCBITaxon:9606
+UniProtKB	O14786	NRP1	GO:0048843	negative regulation of axon extension involved in axon guidance	Neuropilin-1	NCBITaxon:9606
+UniProtKB	F8VW87	AQP6	GO:0009992	cellular water homeostasis	Aquaporin-6	NCBITaxon:9606
+UniProtKB	Q96PS8	AQP10	GO:0009992	cellular water homeostasis	Aquaporin-10	NCBITaxon:9606
+UniProtKB	P10636	MAPT	GO:0045773	positive regulation of axon extension	Microtubule-associated protein tau	NCBITaxon:9606
+UniProtKB	Q96B36	AKT1S1	GO:0045792	negative regulation of cell size	Proline-rich AKT1 substrate 1	NCBITaxon:9606
+UniProtKB	Q5T5M0	AQP7	GO:0009992	cellular water homeostasis	cDNA FLJ52444, highly similar to Aquaporin-7	NCBITaxon:9606
+UniProtKB	Q14563	SEMA3A	GO:0048841	regulation of axon extension involved in axon guidance	Semaphorin-3A	NCBITaxon:9606
+UniProtKB	Q14563	SEMA3A	GO:0048843	negative regulation of axon extension involved in axon guidance	Semaphorin-3A	NCBITaxon:9606
+UniProtKB	O75051	PLXNA2	GO:0048841	regulation of axon extension involved in axon guidance	Plexin-A2	NCBITaxon:9606
+UniProtKB	Q15078	CDK5R1	GO:0030517	negative regulation of axon extension	Cyclin-dependent kinase 5 activator 1	NCBITaxon:9606
+UniProtKB	P56704	WNT3A	GO:0048697	positive regulation of collateral sprouting in absence of injury	Protein Wnt-3a	NCBITaxon:9606
+UniProtKB	P56704	WNT3A	GO:0048843	negative regulation of axon extension involved in axon guidance	Protein Wnt-3a	NCBITaxon:9606
+UniProtKB	O00458	IFRD1	GO:0030517	negative regulation of axon extension	Interferon-related developmental regulator 1	NCBITaxon:9606
+UniProtKB	O00458	IFRD1	GO:0048671	negative regulation of collateral sprouting	Interferon-related developmental regulator 1	NCBITaxon:9606
+UniProtKB	O94813	SLIT2	GO:0030517	negative regulation of axon extension	Slit homolog 2 protein	NCBITaxon:9606
+UniProtKB	Q15375	EPHA7	GO:0048671	negative regulation of collateral sprouting	Ephrin type-A receptor 7	NCBITaxon:9606
+UniProtKB	Q9H2P0	ADNP	GO:0045773	positive regulation of axon extension	Activity-dependent neuroprotector homeobox protein	NCBITaxon:9606
+UniProtKB	Q09472	EP300	GO:0045773	positive regulation of axon extension	Histone acetyltransferase p300	NCBITaxon:9606
+UniProtKB	Q09472	EP300	GO:0045793	positive regulation of cell size	Histone acetyltransferase p300	NCBITaxon:9606
+UniProtKB	A0A087WUK1	RYK	GO:0048843	negative regulation of axon extension involved in axon guidance	Tyrosine-protein kinase RYK	NCBITaxon:9606
+UniProtKB	Q9UBY8	CLN8	GO:0008361	regulation of cell size	Protein CLN8	NCBITaxon:9606
+UniProtKB	Q9UBY5	LPAR3	GO:0048672	positive regulation of collateral sprouting	Lysophosphatidic acid receptor 3	NCBITaxon:9606
+UniProtKB	Q8NI36	WDR36	GO:0030516	regulation of axon extension	WD repeat-containing protein 36	NCBITaxon:9606
+UniProtKB	P20073	ANXA7	GO:0009992	cellular water homeostasis	Annexin A7	NCBITaxon:9606
+UniProtKB	Q8NG68	TTL	GO:0030516	regulation of axon extension	Tubulin--tyrosine ligase	NCBITaxon:9606
+UniProtKB	Q8NBI3	DRAXIN	GO:0030517	negative regulation of axon extension	Draxin	NCBITaxon:9606
+UniProtKB	P53667	LIMK1	GO:0045773	positive regulation of axon extension	LIM domain kinase 1	NCBITaxon:9606
+UniProtKB	Q9H3T2	SEMA6C	GO:0048843	negative regulation of axon extension involved in axon guidance	Semaphorin-6C	NCBITaxon:9606
+UniProtKB	Q9H2X9	SLC12A5	GO:0006884	cell volume homeostasis	Solute carrier family 12 member 5	NCBITaxon:9606
+UniProtKB	P53990	IST1	GO:0048672	positive regulation of collateral sprouting	IST1 homolog	NCBITaxon:9606
+UniProtKB	P16871	IL7R	GO:0008361	regulation of cell size	Interleukin-7 receptor subunit alpha	NCBITaxon:9606
+UniProtKB	P43034	PAFAH1B1	GO:0045773	positive regulation of axon extension	Platelet-activating factor acetylhydrolase IB subunit alpha	NCBITaxon:9606
+UniProtKB	H0YB78	SLC12A7	GO:0006884	cell volume homeostasis	Solute carrier family 12 member 7	NCBITaxon:9606
+UniProtKB	Q9NRI5	DISC1	GO:0045773	positive regulation of axon extension	Disrupted in schizophrenia 1 protein	NCBITaxon:9606
+UniProtKB	Q8N5D0	WDTC1	GO:0008361	regulation of cell size	WD and tetratricopeptide repeats protein 1	NCBITaxon:9606
+UniProtKB	Q8N0X7	SPG20	GO:0048698	negative regulation of collateral sprouting in absence of injury	Spartin	NCBITaxon:9606
+UniProtKB	P02751	FN1	GO:0045773	positive regulation of axon extension	Fibronectin	NCBITaxon:9606
+UniProtKB	Q8NFY4	SEMA6D	GO:0048843	negative regulation of axon extension involved in axon guidance	Semaphorin-6D	NCBITaxon:9606
+UniProtKB	Q99572	P2RX7	GO:0045794	negative regulation of cell volume	P2X purinoceptor 7	NCBITaxon:9606
+UniProtKB	O14520	AQP7	GO:0009992	cellular water homeostasis	Aquaporin-7	NCBITaxon:9606
+UniProtKB	Q9Y4D7	PLXND1	GO:0048841	regulation of axon extension involved in axon guidance	Plexin-D1	NCBITaxon:9606
+UniProtKB	P23560	BDNF	GO:0048672	positive regulation of collateral sprouting	Brain-derived neurotrophic factor	NCBITaxon:9606
+UniProtKB	P25713	MT3	GO:0030517	negative regulation of axon extension	Metallothionein-3	NCBITaxon:9606
+UniProtKB	P25713	MT3	GO:0030517	negative regulation of axon extension	Metallothionein-3	NCBITaxon:9606
+UniProtKB	A0A096LP64	AQP7	GO:0009992	cellular water homeostasis	Aquaporin-7	NCBITaxon:9606
+UniProtKB	A0A096LP23	AQP7	GO:0009992	cellular water homeostasis	Aquaporin-7	NCBITaxon:9606
+UniProtKB	A0A096LNV7	AQP7	GO:0009992	cellular water homeostasis	Aquaporin-7	NCBITaxon:9606
+UniProtKB	A0A096LNU3	AQP7	GO:0009992	cellular water homeostasis	Aquaporin-7	NCBITaxon:9606
+UniProtKB	A0A096LNN5	AQP7	GO:0009992	cellular water homeostasis	Aquaporin-7	NCBITaxon:9606
+UniProtKB	A0A096LNK2	AQP7	GO:0009992	cellular water homeostasis	Aquaporin-7	NCBITaxon:9606
+UniProtKB	O76039	CDKL5	GO:0045773	positive regulation of axon extension	Cyclin-dependent kinase-like 5	NCBITaxon:9606
+UniProtKB	P15692	VEGFA	GO:0048842	positive regulation of axon extension involved in axon guidance	Vascular endothelial growth factor A	NCBITaxon:9606
+UniProtKB	P15498	VAV1	GO:0008361	regulation of cell size	Proto-oncogene vav	NCBITaxon:9606
+UniProtKB	P15498	VAV1	GO:0008361	regulation of cell size	Proto-oncogene vav	NCBITaxon:9606
+UniProtKB	P63000	RAC1	GO:0008361	regulation of cell size	Ras-related C3 botulinum toxin substrate 1	NCBITaxon:9606
+UniProtKB	P63000	RAC1	GO:0008361	regulation of cell size	Ras-related C3 botulinum toxin substrate 1	NCBITaxon:9606
+UniProtKB	Q8N131	TMEM123	GO:0070267	oncosis	Porimin	NCBITaxon:9606
+UniProtKB	Q8N131	TMEM123	GO:0070267	oncosis	Porimin	NCBITaxon:9606
+UniProtKB	Q8N122	RPTOR	GO:0008361	regulation of cell size	Regulatory-associated protein of mTOR	NCBITaxon:9606
+UniProtKB	Q13621	SLC12A1	GO:0006884	cell volume homeostasis	Solute carrier family 12 member 1	NCBITaxon:9606
+UniProtKB	Q13591	SEMA5A	GO:0048842	positive regulation of axon extension involved in axon guidance	Semaphorin-5A	NCBITaxon:9606
+UniProtKB	Q13591	SEMA5A	GO:0048843	negative regulation of axon extension involved in axon guidance	Semaphorin-5A	NCBITaxon:9606
+UniProtKB	Q13591	SEMA5A	GO:0048843	negative regulation of axon extension involved in axon guidance	Semaphorin-5A	NCBITaxon:9606
+UniProtKB	Q13520	AQP6	GO:0009992	cellular water homeostasis	Aquaporin-6	NCBITaxon:9606
+UniProtKB	Q13439	GOLGA4	GO:0045773	positive regulation of axon extension	Golgin subfamily A member 4	NCBITaxon:9606
+UniProtKB	Q13275	SEMA3F	GO:0048843	negative regulation of axon extension involved in axon guidance	Semaphorin-3F	NCBITaxon:9606
+UniProtKB	Q13214	SEMA3B	GO:0048843	negative regulation of axon extension involved in axon guidance	Semaphorin-3B	NCBITaxon:9606
+UniProtKB	Q9NTN9	SEMA4G	GO:0048843	negative regulation of axon extension involved in axon guidance	Semaphorin-4G	NCBITaxon:9606
+UniProtKB	Q9NSV5	DKFZp434D2030	GO:0009992	cellular water homeostasis	Putative uncharacterized protein DKFZp434D2030	NCBITaxon:9606
+UniProtKB	Q9NS98	SEMA3G	GO:0048843	negative regulation of axon extension involved in axon guidance	Semaphorin-3G	NCBITaxon:9606
+UniProtKB	P00519	ABL1	GO:0030516	regulation of axon extension	Tyrosine-protein kinase ABL1	NCBITaxon:9606
+UniProtKB	Q9NQC3	RTN4	GO:0030517	negative regulation of axon extension	Reticulon-4	NCBITaxon:9606
+UniProtKB	Q9NPR2	SEMA4B	GO:0048843	negative regulation of axon extension involved in axon guidance	Semaphorin-4B	NCBITaxon:9606
+UniProtKB	Q8TB45	DEPTOR	GO:0045792	negative regulation of cell size	DEP domain-containing mTOR-interacting protein	NCBITaxon:9606
+UniProtKB	P02649	APOE	GO:0030516	regulation of axon extension	Apolipoprotein E	NCBITaxon:9606
+UniProtKB	K7N7A8	K7N7A8	GO:0009992	cellular water homeostasis	Uncharacterized protein	NCBITaxon:9606
+UniProtKB	P15311	EZR	GO:0008361	regulation of cell size	Ezrin	NCBITaxon:9606
+UniProtKB	Q0VGL1	LAMTOR4	GO:0008361	regulation of cell size	Ragulator complex protein LAMTOR4	NCBITaxon:9606
+UniProtKB	P05305	EDN1	GO:0045793	positive regulation of cell size	Endothelin-1	NCBITaxon:9606
+UniProtKB	Q7Z7M0	MEGF8	GO:0048842	positive regulation of axon extension involved in axon guidance	Multiple epidermal growth factor-like domains protein 8	NCBITaxon:9606
+UniProtKB	O60486	PLXNC1	GO:0048841	regulation of axon extension involved in axon guidance	Plexin-C1	NCBITaxon:9606
+UniProtKB	O60469	DSCAM	GO:0048842	positive regulation of axon extension involved in axon guidance	Down syndrome cell adhesion molecule	NCBITaxon:9606
+UniProtKB	Q9BZR6	RTN4R	GO:0030517	negative regulation of axon extension	Reticulon-4 receptor	NCBITaxon:9606
+UniProtKB	A0AV02	SLC12A8	GO:0006884	cell volume homeostasis	Solute carrier family 12 member 8	NCBITaxon:9606
+UniProtKB	Q14247	CTTN	GO:0030516	regulation of axon extension	Src substrate cortactin	NCBITaxon:9606
+UniProtKB	Q92913	FGF13	GO:0048671	negative regulation of collateral sprouting	Fibroblast growth factor 13	NCBITaxon:9606
+UniProtKB	Q92913	FGF13	GO:0048671	negative regulation of collateral sprouting	Fibroblast growth factor 13	NCBITaxon:9606
+UniProtKB	Q92854	SEMA4D	GO:0048672	positive regulation of collateral sprouting	Semaphorin-4D	NCBITaxon:9606
+UniProtKB	Q92854	SEMA4D	GO:0048843	negative regulation of axon extension involved in axon guidance	Semaphorin-4D	NCBITaxon:9606
+UniProtKB	Q12791	KCNMA1	GO:0045794	negative regulation of cell volume	Calcium-activated potassium channel subunit alpha-1	NCBITaxon:9606
+UniProtKB	Q92823	NRCAM	GO:0030516	regulation of axon extension	Neuronal cell adhesion molecule	NCBITaxon:9606
+UniProtKB	Q92482	AQP3	GO:0009992	cellular water homeostasis	Aquaporin-3	NCBITaxon:9606
+UniProtKB	Q9UHW9	SLC12A6	GO:0006884	cell volume homeostasis	Solute carrier family 12 member 6	NCBITaxon:9606
+UniProtKB	Q99985	SEMA3C	GO:0048843	negative regulation of axon extension involved in axon guidance	Semaphorin-3C	NCBITaxon:9606
+UniProtKB	Q99784	OLFM1	GO:0030516	regulation of axon extension	Noelin	NCBITaxon:9606
+UniProtKB	P13631	RARG	GO:0008361	regulation of cell size	Retinoic acid receptor gamma	NCBITaxon:9606
+UniProtKB	H0Y3H5	AQP4	GO:0009992	cellular water homeostasis	Aquaporin-4	NCBITaxon:9606
+UniProtKB	Q9UKW4	VAV3	GO:0008361	regulation of cell size	Guanine nucleotide exchange factor VAV3	NCBITaxon:9606
+UniProtKB	Q9UKW4	VAV3	GO:0008361	regulation of cell size	Guanine nucleotide exchange factor VAV3	NCBITaxon:9606
+UniProtKB	Q4KMQ2	ANO6	GO:0045794	negative regulation of cell volume	Anoctamin-6	NCBITaxon:9606
+UniProtKB	P08567	PLEK	GO:0060305	regulation of cell diameter	Pleckstrin	NCBITaxon:9606
+UniProtKB	Q9Y666	SLC12A7	GO:0006884	cell volume homeostasis	Solute carrier family 12 member 7	NCBITaxon:9606
+UniProtKB	P30301	MIP	GO:0009992	cellular water homeostasis	Lens fiber major intrinsic protein	NCBITaxon:9606
+UniProtKB	A0MZ66	SHTN1	GO:0045773	positive regulation of axon extension	Shootin-1	NCBITaxon:9606
+UniProtKB	Q9UIW2	PLXNA1	GO:0048841	regulation of axon extension involved in axon guidance	Plexin-A1	NCBITaxon:9606
+UniProtKB	H0YK62	AQP9	GO:0009992	cellular water homeostasis	Aquaporin-9	NCBITaxon:9606
+UniProtKB	O75326	SEMA7A	GO:0045773	positive regulation of axon extension	Semaphorin-7A	NCBITaxon:9606
+UniProtKB	O75326	SEMA7A	GO:0048843	negative regulation of axon extension involved in axon guidance	Semaphorin-7A	NCBITaxon:9606
+UniProtKB	Q9UPN3	MACF1	GO:0045773	positive regulation of axon extension	Microtubule-actin cross-linking factor 1, isoforms 1/2/3/5	NCBITaxon:9606
+UniProtKB	O75122	CLASP2	GO:0030516	regulation of axon extension	CLIP-associating protein 2	NCBITaxon:9606
+UniProtKB	Q9Y252	RNF6	GO:0030517	negative regulation of axon extension	E3 ubiquitin-protein ligase RNF6	NCBITaxon:9606
+UniProtKB	B7Z4U2	AQP7	GO:0009992	cellular water homeostasis	Aquaporin-7	NCBITaxon:9606
+UniProtKB	Q6IBS0	TWF2	GO:0045773	positive regulation of axon extension	Twinfilin-2	NCBITaxon:9606
+UniProtKB	P32004	L1CAM	GO:0045773	positive regulation of axon extension	Neural cell adhesion molecule L1	NCBITaxon:9606
+UniProtKB	Q9UP95	SLC12A4	GO:0006884	cell volume homeostasis	Solute carrier family 12 member 4	NCBITaxon:9606
+UniProtKB	P60484	PTEN	GO:0045792	negative regulation of cell size	Phosphatidylinositol 3,4,5-trisphosphate 3-phosphatase and dual-specificity protein phosphatase PTEN	NCBITaxon:9606
+UniProtKB	Q9HCM2	PLXNA4	GO:0048841	regulation of axon extension involved in axon guidance	Plexin-A4	NCBITaxon:9606
+UniProtKB	Q9HBA0	TRPV4	GO:0006884	cell volume homeostasis	Transient receptor potential cation channel subfamily V member 4	NCBITaxon:9606
+UniProtKB	P55087	AQP4	GO:0009992	cellular water homeostasis	Aquaporin-4	NCBITaxon:9606
+UniProtKB	P55064	AQP5	GO:0009992	cellular water homeostasis	Aquaporin-5	NCBITaxon:9606
+UniProtKB	P55017	SLC12A3	GO:0006884	cell volume homeostasis	Solute carrier family 12 member 3	NCBITaxon:9606
+UniProtKB	P55011	SLC12A2	GO:0006884	cell volume homeostasis	Solute carrier family 12 member 2	NCBITaxon:9606
+UniProtKB	Q9H165	BCL11A	GO:0030517	negative regulation of axon extension	B-cell lymphoma/leukemia 11A	NCBITaxon:9606
+UniProtKB	Q9H165	BCL11A	GO:0048671	negative regulation of collateral sprouting	B-cell lymphoma/leukemia 11A	NCBITaxon:9606
+UniProtKB	Q9H165	BCL11A	GO:0048672	positive regulation of collateral sprouting	B-cell lymphoma/leukemia 11A	NCBITaxon:9606
+UniProtKB	O43504	LAMTOR5	GO:0008361	regulation of cell size	Ragulator complex protein LAMTOR5	NCBITaxon:9606
+UniProtKB	O43315	AQP9	GO:0009992	cellular water homeostasis	Aquaporin-9	NCBITaxon:9606
+UniProtKB	Q9H3S1	SEMA4A	GO:0048843	negative regulation of axon extension involved in axon guidance	Semaphorin-4A	NCBITaxon:9606
+UniProtKB	Q9H3T3	SEMA6B	GO:0048843	negative regulation of axon extension involved in axon guidance	Semaphorin-6B	NCBITaxon:9606
+UniProtKB	Q9H2E6	SEMA6A	GO:0048843	negative regulation of axon extension involved in axon guidance	Semaphorin-6A	NCBITaxon:9606
+UniProtKB	Q684P5	RAP1GAP2	GO:0008361	regulation of cell size	Rap1 GTPase-activating protein 2	NCBITaxon:9606
+UniProtKB	Q684P5	RAP1GAP2	GO:0008361	regulation of cell size	Rap1 GTPase-activating protein 2	NCBITaxon:9606
+UniProtKB	P56539	CAV3	GO:0045792	negative regulation of cell size	Caveolin-3	NCBITaxon:9606
+UniProtKB	Q5T5L3	AQP7	GO:0009992	cellular water homeostasis	Aquaporin-7	NCBITaxon:9606
+UniProtKB	V9PBN7	AQP4	GO:0009992	cellular water homeostasis	Aquaporin 4 isoform delta4	NCBITaxon:9606
+UniProtKB	Q9C0C4	SEMA4C	GO:0048843	negative regulation of axon extension involved in axon guidance	Semaphorin-4C	NCBITaxon:9606
+UniProtKB	O94778	AQP8	GO:0009992	cellular water homeostasis	Aquaporin-8	NCBITaxon:9606
+UniProtKB	Q6UXK2	ISLR2	GO:0045773	positive regulation of axon extension	Immunoglobulin superfamily containing leucine-rich repeat protein 2	NCBITaxon:9606
+UniProtKB	P41181	AQP2	GO:0009992	cellular water homeostasis	Aquaporin-2	NCBITaxon:9606
+UniProtKB	O15041	SEMA3E	GO:0048843	negative regulation of axon extension involved in axon guidance	Semaphorin-3E	NCBITaxon:9606
+UniProtKB	Q6P5T0	AQP7	GO:0009992	cellular water homeostasis	Aquaporin 7, isoform CRA_b	NCBITaxon:9606
+UniProtKB	Q9BYB0	SHANK3	GO:0045794	negative regulation of cell volume	SH3 and multiple ankyrin repeat domains protein 3	NCBITaxon:9606
+UniProtKB	Q9BXP2	SLC12A9	GO:0006884	cell volume homeostasis	Solute carrier family 12 member 9	NCBITaxon:9606
+UniProtKB	F8VPL3	AQP2	GO:0009992	cellular water homeostasis	Aquaporin-2	NCBITaxon:9606
+UniProtKB	Q8IWT6	LRRC8A	GO:0006884	cell volume homeostasis	Volume-regulated anion channel subunit LRRC8A	NCBITaxon:9606
+UniProtKB	Q8IWT6	LRRC8A	GO:0006884	cell volume homeostasis	Volume-regulated anion channel subunit LRRC8A	NCBITaxon:9606
+UniProtKB	F8W0S2	AQP2	GO:0009992	cellular water homeostasis	Aquaporin-2	NCBITaxon:9606
+UniProtKB	P50570	DNM2	GO:0030516	regulation of axon extension	Dynamin-2	NCBITaxon:9606
+UniProtKB	Q569H4	PRR16	GO:0045793	positive regulation of cell size	Protein Largen	NCBITaxon:9606
+UniProtKB	P35241	RDX	GO:0008361	regulation of cell size	Radixin	NCBITaxon:9606
+UniProtKB	P35241	RDX	GO:0008361	regulation of cell size	Radixin	NCBITaxon:9606
+UniProtKB	P35241	RDX	GO:0045792	negative regulation of cell size	Radixin	NCBITaxon:9606
+UniProtKB	P43146	DCC	GO:0048671	negative regulation of collateral sprouting	Netrin receptor DCC	NCBITaxon:9606
+UniProtKB	P29972	AQP1	GO:0006884	cell volume homeostasis	Aquaporin-1	NCBITaxon:9606
+UniProtKB	P29972	AQP1	GO:0009992	cellular water homeostasis	Aquaporin-1	NCBITaxon:9606
+UniProtKB	O95025	SEMA3D	GO:0048843	negative regulation of axon extension involved in axon guidance	Semaphorin-3D	NCBITaxon:9606
+UniProtKB	O14786	NRP1	GO:0048842	positive regulation of axon extension involved in axon guidance	Neuropilin-1	NCBITaxon:9606
+UniProtKB	O14745	SLC9A3R1	GO:0008361	regulation of cell size	Na(+)/H(+) exchange regulatory cofactor NHE-RF1	NCBITaxon:9606
+UniProtKB	Q9P283	SEMA5B	GO:0048843	negative regulation of axon extension involved in axon guidance	Semaphorin-5B	NCBITaxon:9606
+UniProtKB	O95754	SEMA4F	GO:0048843	negative regulation of axon extension involved in axon guidance	Semaphorin-4F	NCBITaxon:9606
+UniProtKB	O95631	NTN1	GO:0045773	positive regulation of axon extension	Netrin-1	NCBITaxon:9606
+UniProtKB	P26038	MSN	GO:0008361	regulation of cell size	Moesin	NCBITaxon:9606
+UniProtKB	P26038	MSN	GO:0008361	regulation of cell size	Moesin	NCBITaxon:9606
+SGD	Q07655	WHI4	GO:0008361	regulation of cell size	Putative RNA binding protein	NCBITaxon:559292
+SGD	Q01080	RPA49	GO:0008361	regulation of cell size	RNA polymerase I subunit A49	NCBITaxon:559292
+SGD	P53863	JJJ1	GO:0008361	regulation of cell size	Co-chaperone that stimulates the ATPase activity of Ssa1p	NCBITaxon:559292
+SGD	P0CD98	YLL053C	GO:0009992	cellular water homeostasis	Putative protein	NCBITaxon:559292
+SGD	P0CD90	AQY2	GO:0009992	cellular water homeostasis	Water channel that mediates water transport across cell membranes	NCBITaxon:559292
+SGD	P23900	FPS1	GO:0009992	cellular water homeostasis	Aquaglyceroporin, plasma membrane channel	NCBITaxon:559292
+SGD	P10823	GPA2	GO:0008361	regulation of cell size	Nucleotide binding alpha subunit of the heterotrimeric G protein	NCBITaxon:559292
+SGD	P47116	PTK2	GO:0008361	regulation of cell size	Serine/threonine protein kinase	NCBITaxon:559292
+SGD	P32432	SFP1	GO:0008361	regulation of cell size	Regulates transcription of ribosomal protein and biogenesis genes	NCBITaxon:559292
+SGD	P32432	SFP1	GO:0008361	regulation of cell size	Regulates transcription of ribosomal protein and biogenesis genes	NCBITaxon:559292
+SGD	P38631	FKS1	GO:0008361	regulation of cell size	Catalytic subunit of 1,3-beta-D-glucan synthase	NCBITaxon:559292
+SGD	P32944	SWE1	GO:0008361	regulation of cell size	Protein kinase that regulates the G2/M transition	NCBITaxon:559292
+SGD	P38889	SKN7	GO:0008361	regulation of cell size	Nuclear response regulator and transcription factor	NCBITaxon:559292
+SGD	Q12416	WHI5	GO:0008361	regulation of cell size	Repressor of G1 transcription	NCBITaxon:559292
+SGD	Q02796	LGE1	GO:0008361	regulation of cell size	Protein of unknown function	NCBITaxon:559292
+SGD	Q02796	LGE1	GO:0008361	regulation of cell size	Protein of unknown function	NCBITaxon:559292
+SGD	Q03280	TOM1	GO:0008361	regulation of cell size	E3 ubiquitin ligase of the hect-domain class	NCBITaxon:559292
+SGD	P25639	YCR061W	GO:0008361	regulation of cell size	Protein of unknown function	NCBITaxon:559292
+SGD	P11792	SCH9	GO:0008361	regulation of cell size	AGC family protein kinase	NCBITaxon:559292
+SGD	P00635	PHO5	GO:0008361	regulation of cell size	Repressible acid phosphatase	NCBITaxon:559292
+SGD	P53265	YGR111W	GO:0008361	regulation of cell size	Putative protein of unknown function	NCBITaxon:559292
+SGD	P0CD91	AQY1	GO:0009992	cellular water homeostasis	Spore-specific water channel	NCBITaxon:559292
+SGD	P38789	SSF1	GO:0008361	regulation of cell size	Constituent of 66S pre-ribosomal particles	NCBITaxon:559292
+SGD	P38768	PIH1	GO:0008361	regulation of cell size	Component of the conserved R2TP complex (Rvb1-Rvb2-Tah1-Pih1)	NCBITaxon:559292
+SGD	Q00772	SLT2	GO:0008361	regulation of cell size	Serine/threonine MAP kinase	NCBITaxon:559292
+SGD	P32767	KAP122	GO:0008361	regulation of cell size	Karyopherin beta	NCBITaxon:559292
+SGD	P53197	CDH1	GO:0008361	regulation of cell size	Activator of anaphase-promoting complex/cyclosome (APC/C)	NCBITaxon:559292
+SGD	P38689	PRS3	GO:0008361	regulation of cell size	5-phospho-ribosyl-1(alpha)-pyrophosphate synthetase	NCBITaxon:559292
+SGD	P38329	VHC1	GO:0006884	cell volume homeostasis	Vacuolar membrane cation-chloride cotransporter (CCC)	NCBITaxon:559292
+SGD	Q08471	MSA1	GO:0008361	regulation of cell size	Activator of G1-specific transcription factors MBF and SBF	NCBITaxon:559292
+SGD	Q08471	MSA1	GO:0008361	regulation of cell size	Activator of G1-specific transcription factors MBF and SBF	NCBITaxon:559292
+SGD	P43549	YFL054C	GO:0009992	cellular water homeostasis	Putative channel-like protein	NCBITaxon:559292
+SGD	P36116	VPS51	GO:0008361	regulation of cell size	Component of the GARP (Golgi-associated retrograde protein) complex	NCBITaxon:559292
+SGD	Q03656	SKY1	GO:0008361	regulation of cell size	SR protein kinase (SRPK)	NCBITaxon:559292
+SGD	P34234	LOT5	GO:0006884	cell volume homeostasis	Protein of unknown function	NCBITaxon:559292
+SGD	P06780	RHO1	GO:0008361	regulation of cell size	GTP-binding protein of the rho subfamily of Ras-like proteins	NCBITaxon:559292
+SGD	P04807	HXK2	GO:0008361	regulation of cell size	Hexokinase isoenzyme 2	NCBITaxon:559292
+SGD	P34761	WHI3	GO:0008361	regulation of cell size	RNA binding protein that sequesters CLN3 mRNA in cytoplasmic foci	NCBITaxon:559292
+SGD	P34761	WHI3	GO:0008361	regulation of cell size	RNA binding protein that sequesters CLN3 mRNA in cytoplasmic foci	NCBITaxon:559292
+SGD	P34761	WHI3	GO:0008361	regulation of cell size	RNA binding protein that sequesters CLN3 mRNA in cytoplasmic foci	NCBITaxon:559292
+SGD	P50106	RPA14	GO:0008361	regulation of cell size	RNA polymerase I subunit A14	NCBITaxon:559292
+SGD	P13365	CLN3	GO:0008361	regulation of cell size	G1 cyclin involved in cell cycle progression	NCBITaxon:559292
+PomBase	O60146	can1	GO:0006884	cell volume homeostasis		NCBITaxon:4896
+PomBase	P87050	cdr2	GO:0008361	regulation of cell size	serine/threonine protein kinase Cdr2	NCBITaxon:4896
+PomBase	P87050	cdr2	GO:0008361	regulation of cell size	serine/threonine protein kinase Cdr2	NCBITaxon:4896
+PomBase	O14050	msy2	GO:0006884	cell volume homeostasis	MS ion channel protein 2 (predicted)	NCBITaxon:4896
+PomBase	O74360	rga4	GO:0060305	regulation of cell diameter	Rho-type GTPase activating protein Rga4	NCBITaxon:4896
+PomBase	Q09690	pom1	GO:0008361	regulation of cell size	DYRK family protein kinase Pom1	NCBITaxon:4896
+PomBase	Q09690	pom1	GO:0008361	regulation of cell size	DYRK family protein kinase Pom1	NCBITaxon:4896
+PomBase	O74839	msy1	GO:0006884	cell volume homeostasis	MS calcium ion channel protein Msy1	NCBITaxon:4896
+PomBase	P04551	cdc2	GO:0008361	regulation of cell size	cyclin-dependent protein kinase Cdk1/Cdc2	NCBITaxon:4896
+PomBase	O94526	ptn1	GO:0009992	cellular water homeostasis	phosphatidylinositol-3,4,5-trisphosphate3-phosphatase Ptn1	NCBITaxon:4896
+PomBase	P06652	cdc25	GO:0008361	regulation of cell size	M phase inducer tyrosine phosphatase Cdc25	NCBITaxon:4896
+PomBase	P78968	pzh1	GO:0009992	cellular water homeostasis	serine/threonine protein phosphatase Pzh1	NCBITaxon:4896
+PomBase	P21696	gpd1	GO:0009992	cellular water homeostasis	glycerol-3-phosphate dehydrogenase Gpd1	NCBITaxon:4896

@@ -1,0 +1,1199 @@
+TAIR	Q9FG77	WRKY2	GO:0030010	establishment of cell polarity	AT5G56270	NCBITaxon:3702
+TAIR	Q6X7J5	WOX8	GO:0030010	establishment of cell polarity	AT5G45980	NCBITaxon:3702
+TAIR	Q84ZT9	WVD2	GO:0007163	establishment or maintenance of cell polarity	AT5G28646	NCBITaxon:3702
+TAIR	Q94JY4	BRK1	GO:0007163	establishment or maintenance of cell polarity	BRICK1	NCBITaxon:3702
+TAIR	F4JMQ3	ESP	GO:2000114	regulation of establishment of cell polarity	AT4G22970	NCBITaxon:3702
+TAIR	Q5IBC5	ESP	GO:2000114	regulation of establishment of cell polarity	AT4G22970	NCBITaxon:3702
+TAIR	Q7DMA9	PAS1	GO:0030010	establishment of cell polarity	AT3G54010	NCBITaxon:3702
+WB	Q5TKA3	acs-1	GO:0045197	establishment or maintenance of epithelial cell apical/basal polarity		NCBITaxon:6239
+WB	Q5TKA4	acs-1	GO:0045197	establishment or maintenance of epithelial cell apical/basal polarity		NCBITaxon:6239
+WB	Q9UAV8	acs-1	GO:0045197	establishment or maintenance of epithelial cell apical/basal polarity		NCBITaxon:6239
+WB	H2L0M0	pod-2	GO:0045197	establishment or maintenance of epithelial cell apical/basal polarity		NCBITaxon:6239
+WB	Q7KQ29	pod-2	GO:0045197	establishment or maintenance of epithelial cell apical/basal polarity		NCBITaxon:6239
+WB	Q9GZI3	pod-2	GO:0045197	establishment or maintenance of epithelial cell apical/basal polarity		NCBITaxon:6239
+WB	Q19266	pkc-3	GO:0007163	establishment or maintenance of cell polarity		NCBITaxon:6239
+WB	C1P622	let-767	GO:0045197	establishment or maintenance of epithelial cell apical/basal polarity		NCBITaxon:6239
+WB	Q09517	let-767	GO:0045197	establishment or maintenance of epithelial cell apical/basal polarity		NCBITaxon:6239
+WB	S6FCZ1	let-767	GO:0045197	establishment or maintenance of epithelial cell apical/basal polarity		NCBITaxon:6239
+WB	P34346	let-754	GO:2000114	regulation of establishment of cell polarity		NCBITaxon:6239
+WB	Q10459	mom-2	GO:0000132	establishment of mitotic spindle orientation		NCBITaxon:6239
+WB	Q10459	mom-2	GO:0000132	establishment of mitotic spindle orientation		NCBITaxon:6239
+WB	Q10459	mom-2	GO:0000132	establishment of mitotic spindle orientation		NCBITaxon:6239
+WB	Q10459	mom-2	GO:0030010	establishment of cell polarity		NCBITaxon:6239
+WB	Q18533	mls-2	GO:0000132	establishment of mitotic spindle orientation		NCBITaxon:6239
+WB	Q09510	mlc-4	GO:0030010	establishment of cell polarity		NCBITaxon:6239
+WB	O44743	let-607	GO:2000114	regulation of establishment of cell polarity		NCBITaxon:6239
+WB	D1MN68	gpb-1	GO:0000132	establishment of mitotic spindle orientation		NCBITaxon:6239
+WB	P17343	gpb-1	GO:0000132	establishment of mitotic spindle orientation		NCBITaxon:6239
+WB	Q9N2V6	gpa-16	GO:0000132	establishment of mitotic spindle orientation		NCBITaxon:6239
+WB	V6CK09	gpa-16	GO:0000132	establishment of mitotic spindle orientation		NCBITaxon:6239
+WB	V6CLF2	gpa-16	GO:0000132	establishment of mitotic spindle orientation		NCBITaxon:6239
+WB	G5ECN5	strd-1	GO:0007163	establishment or maintenance of cell polarity		NCBITaxon:6239
+WB	P30625	kin-2	GO:2000114	regulation of establishment of cell polarity		NCBITaxon:6239
+WB	Q9NDC9	lis-1	GO:0000132	establishment of mitotic spindle orientation		NCBITaxon:6239
+WB	Q9NDC9	lis-1	GO:0000132	establishment of mitotic spindle orientation		NCBITaxon:6239
+WB	Q27886	lin-44	GO:0007163	establishment or maintenance of cell polarity		NCBITaxon:6239
+WB	Q27355	lin-26	GO:0045197	establishment or maintenance of epithelial cell apical/basal polarity		NCBITaxon:6239
+WB	U4PC59	lin-26	GO:0045197	establishment or maintenance of epithelial cell apical/basal polarity		NCBITaxon:6239
+WB	U4PFD0	lin-26	GO:0045197	establishment or maintenance of epithelial cell apical/basal polarity		NCBITaxon:6239
+WB	A0A078BS14	lin-17	GO:0007163	establishment or maintenance of cell polarity		NCBITaxon:6239
+WB	G5EDV1	lin-17	GO:0007163	establishment or maintenance of cell polarity		NCBITaxon:6239
+WB	Q95Y45	lin-17	GO:0007163	establishment or maintenance of cell polarity		NCBITaxon:6239
+WB	Q21341	let-99	GO:0000132	establishment of mitotic spindle orientation		NCBITaxon:6239
+WB	Q7KPV0	gsa-1	GO:2000114	regulation of establishment of cell polarity		NCBITaxon:6239
+WB	V6CL61	gsa-1	GO:2000114	regulation of establishment of cell polarity		NCBITaxon:6239
+WB	Q7YWX7	mig-14	GO:0000132	establishment of mitotic spindle orientation		NCBITaxon:6239
+WB	G5EC49	mig-5	GO:0000132	establishment of mitotic spindle orientation		NCBITaxon:6239
+WB	Q22227	mig-5	GO:0000132	establishment of mitotic spindle orientation		NCBITaxon:6239
+WB	Q95ZQ0	mig-5	GO:0000132	establishment of mitotic spindle orientation		NCBITaxon:6239
+WB	G5EC49	mig-5	GO:0000132	establishment of mitotic spindle orientation		NCBITaxon:6239
+WB	Q22227	mig-5	GO:0000132	establishment of mitotic spindle orientation		NCBITaxon:6239
+WB	Q95ZQ0	mig-5	GO:0000132	establishment of mitotic spindle orientation		NCBITaxon:6239
+WB	G5EC49	mig-5	GO:0032878	regulation of establishment or maintenance of cell polarity		NCBITaxon:6239
+WB	Q22227	mig-5	GO:0032878	regulation of establishment or maintenance of cell polarity		NCBITaxon:6239
+WB	Q95ZQ0	mig-5	GO:0032878	regulation of establishment or maintenance of cell polarity		NCBITaxon:6239
+WB	G5EC49	mig-5	GO:0032878	regulation of establishment or maintenance of cell polarity		NCBITaxon:6239
+WB	Q22227	mig-5	GO:0032878	regulation of establishment or maintenance of cell polarity		NCBITaxon:6239
+WB	Q95ZQ0	mig-5	GO:0032878	regulation of establishment or maintenance of cell polarity		NCBITaxon:6239
+WB	G2HJZ1	mex-1	GO:0030010	establishment of cell polarity		NCBITaxon:6239
+WB	G5ECB9	mex-1	GO:0030010	establishment of cell polarity		NCBITaxon:6239
+WB	G5EBL2	mes-1	GO:0007163	establishment or maintenance of cell polarity		NCBITaxon:6239
+WB	O61967	let-413	GO:0007163	establishment or maintenance of cell polarity		NCBITaxon:6239
+WB	O61967	let-413	GO:0007163	establishment or maintenance of cell polarity		NCBITaxon:6239
+WB	O61967	let-413	GO:0045199	maintenance of epithelial cell apical/basal polarity		NCBITaxon:6239
+WB	G5EEI1	lgl-1	GO:0030010	establishment of cell polarity		NCBITaxon:6239
+WB	G5EEI1	lgl-1	GO:0051294	establishment of spindle orientation		NCBITaxon:6239
+WB	P34540	unc-116	GO:0030951	establishment or maintenance of microtubule cytoskeleton polarity		NCBITaxon:6239
+WB	P34540	unc-116	GO:0051296	establishment of meiotic spindle orientation		NCBITaxon:6239
+WB	B5BM35	pde-1	GO:2000114	regulation of establishment of cell polarity		NCBITaxon:6239
+WB	O18696	pde-1	GO:2000114	regulation of establishment of cell polarity		NCBITaxon:6239
+WB	Q09228	egl-27	GO:0007163	establishment or maintenance of cell polarity		NCBITaxon:6239
+WB	Q18239	dsh-2	GO:0000132	establishment of mitotic spindle orientation		NCBITaxon:6239
+WB	Q18239	dsh-2	GO:0000132	establishment of mitotic spindle orientation		NCBITaxon:6239
+WB	O16305	cmd-1	GO:0051296	establishment of meiotic spindle orientation		NCBITaxon:6239
+WB	O16305	cmd-1	GO:0051296	establishment of meiotic spindle orientation		NCBITaxon:6239
+WB	O16519	gad-1	GO:0000132	establishment of mitotic spindle orientation		NCBITaxon:6239
+WB	Q19020	dhc-1	GO:0051296	establishment of meiotic spindle orientation		NCBITaxon:6239
+WB	Q19020	dhc-1	GO:0051296	establishment of meiotic spindle orientation		NCBITaxon:6239
+WB	Q19848	vrk-1	GO:0007163	establishment or maintenance of cell polarity		NCBITaxon:6239
+WB	O17666	aspm-1	GO:0051296	establishment of meiotic spindle orientation		NCBITaxon:6239
+WB	O17666	aspm-1	GO:0051296	establishment of meiotic spindle orientation		NCBITaxon:6239
+WB	Q967F4	hmr-1	GO:0000132	establishment of mitotic spindle orientation		NCBITaxon:6239
+WB	Q967F4	hmr-1	GO:0000132	establishment of mitotic spindle orientation		NCBITaxon:6239
+WB	G5ECA5	cam-1	GO:0045200	establishment of neuroblast polarity		NCBITaxon:6239
+WB	G5EGK5	cam-1	GO:0045200	establishment of neuroblast polarity		NCBITaxon:6239
+WB	Q38G54	cam-1	GO:0045200	establishment of neuroblast polarity		NCBITaxon:6239
+WB	G5EE33	acy-3	GO:2000114	regulation of establishment of cell polarity		NCBITaxon:6239
+WB	Q09248	dnc-2	GO:0000132	establishment of mitotic spindle orientation		NCBITaxon:6239
+WB	E2JKY8	dnc-1	GO:0000132	establishment of mitotic spindle orientation		NCBITaxon:6239
+WB	E2JKZ0	dnc-1	GO:0000132	establishment of mitotic spindle orientation		NCBITaxon:6239
+WB	L8E938	dnc-1	GO:0000132	establishment of mitotic spindle orientation		NCBITaxon:6239
+WB	L8EC32	dnc-1	GO:0000132	establishment of mitotic spindle orientation		NCBITaxon:6239
+WB	Q23542	dnc-1	GO:0000132	establishment of mitotic spindle orientation		NCBITaxon:6239
+WB	G5ECY0	dlg-1	GO:0045197	establishment or maintenance of epithelial cell apical/basal polarity		NCBITaxon:6239
+WB	Q7Z124	dlg-1	GO:0045197	establishment or maintenance of epithelial cell apical/basal polarity		NCBITaxon:6239
+WB	O45717	nud-2	GO:0000132	establishment of mitotic spindle orientation		NCBITaxon:6239
+WB	P34690	tba-2	GO:0000132	establishment of mitotic spindle orientation		NCBITaxon:6239
+WB	H2L2E8	tba-1	GO:0000132	establishment of mitotic spindle orientation		NCBITaxon:6239
+WB	O18688	tba-1	GO:0000132	establishment of mitotic spindle orientation		NCBITaxon:6239
+WB	Q19319	cdh-4	GO:0007163	establishment or maintenance of cell polarity		NCBITaxon:6239
+WB	Q05062	cdc-42	GO:0000132	establishment of mitotic spindle orientation		NCBITaxon:6239
+WB	Q05062	cdc-42	GO:0007163	establishment or maintenance of cell polarity		NCBITaxon:6239
+WB	Q05062	cdc-42	GO:0007163	establishment or maintenance of cell polarity		NCBITaxon:6239
+WB	P91079	sptl-1	GO:0045197	establishment or maintenance of epithelial cell apical/basal polarity		NCBITaxon:6239
+WB	Q9NAN2	par-6	GO:0007163	establishment or maintenance of cell polarity		NCBITaxon:6239
+WB	N1NV25	par-5	GO:0000132	establishment of mitotic spindle orientation		NCBITaxon:6239
+WB	P41932	par-5	GO:0000132	establishment of mitotic spindle orientation		NCBITaxon:6239
+WB	Q9GN62	par-4	GO:0007163	establishment or maintenance of cell polarity		NCBITaxon:6239
+WB	Q9GN62	par-4	GO:0007163	establishment or maintenance of cell polarity		NCBITaxon:6239
+WB	Q9GN62	par-4	GO:0030010	establishment of cell polarity		NCBITaxon:6239
+WB	Q17353	par-3	GO:0000132	establishment of mitotic spindle orientation		NCBITaxon:6239
+WB	U4PBE2	par-3	GO:0000132	establishment of mitotic spindle orientation		NCBITaxon:6239
+WB	U4PBE6	par-3	GO:0000132	establishment of mitotic spindle orientation		NCBITaxon:6239
+WB	U4PBR8	par-3	GO:0000132	establishment of mitotic spindle orientation		NCBITaxon:6239
+WB	U4PBS3	par-3	GO:0000132	establishment of mitotic spindle orientation		NCBITaxon:6239
+WB	U4PEL6	par-3	GO:0000132	establishment of mitotic spindle orientation		NCBITaxon:6239
+WB	U4PEM0	par-3	GO:0000132	establishment of mitotic spindle orientation		NCBITaxon:6239
+WB	U4PM75	par-3	GO:0000132	establishment of mitotic spindle orientation		NCBITaxon:6239
+WB	U4PM79	par-3	GO:0000132	establishment of mitotic spindle orientation		NCBITaxon:6239
+WB	U4PRG6	par-3	GO:0000132	establishment of mitotic spindle orientation		NCBITaxon:6239
+WB	U4PRH0	par-3	GO:0000132	establishment of mitotic spindle orientation		NCBITaxon:6239
+WB	Q17353	par-3	GO:0007163	establishment or maintenance of cell polarity		NCBITaxon:6239
+WB	U4PBE2	par-3	GO:0007163	establishment or maintenance of cell polarity		NCBITaxon:6239
+WB	U4PBE6	par-3	GO:0007163	establishment or maintenance of cell polarity		NCBITaxon:6239
+WB	U4PBR8	par-3	GO:0007163	establishment or maintenance of cell polarity		NCBITaxon:6239
+WB	U4PBS3	par-3	GO:0007163	establishment or maintenance of cell polarity		NCBITaxon:6239
+WB	U4PEL6	par-3	GO:0007163	establishment or maintenance of cell polarity		NCBITaxon:6239
+WB	U4PEM0	par-3	GO:0007163	establishment or maintenance of cell polarity		NCBITaxon:6239
+WB	U4PM75	par-3	GO:0007163	establishment or maintenance of cell polarity		NCBITaxon:6239
+WB	U4PM79	par-3	GO:0007163	establishment or maintenance of cell polarity		NCBITaxon:6239
+WB	U4PRG6	par-3	GO:0007163	establishment or maintenance of cell polarity		NCBITaxon:6239
+WB	U4PRH0	par-3	GO:0007163	establishment or maintenance of cell polarity		NCBITaxon:6239
+WB	Q17353	par-3	GO:0030010	establishment of cell polarity		NCBITaxon:6239
+WB	U4PBE2	par-3	GO:0030010	establishment of cell polarity		NCBITaxon:6239
+WB	U4PBE6	par-3	GO:0030010	establishment of cell polarity		NCBITaxon:6239
+WB	U4PBR8	par-3	GO:0030010	establishment of cell polarity		NCBITaxon:6239
+WB	U4PBS3	par-3	GO:0030010	establishment of cell polarity		NCBITaxon:6239
+WB	U4PEL6	par-3	GO:0030010	establishment of cell polarity		NCBITaxon:6239
+WB	U4PEM0	par-3	GO:0030010	establishment of cell polarity		NCBITaxon:6239
+WB	U4PM75	par-3	GO:0030010	establishment of cell polarity		NCBITaxon:6239
+WB	U4PM79	par-3	GO:0030010	establishment of cell polarity		NCBITaxon:6239
+WB	U4PRG6	par-3	GO:0030010	establishment of cell polarity		NCBITaxon:6239
+WB	U4PRH0	par-3	GO:0030010	establishment of cell polarity		NCBITaxon:6239
+WB	H1ZUX3	par-2	GO:0000132	establishment of mitotic spindle orientation		NCBITaxon:6239
+WB	H2L089	par-2	GO:0000132	establishment of mitotic spindle orientation		NCBITaxon:6239
+WB	Q965F9	par-2	GO:0000132	establishment of mitotic spindle orientation		NCBITaxon:6239
+WB	H1ZUX3	par-2	GO:0030010	establishment of cell polarity		NCBITaxon:6239
+WB	H2L089	par-2	GO:0030010	establishment of cell polarity		NCBITaxon:6239
+WB	Q965F9	par-2	GO:0030010	establishment of cell polarity		NCBITaxon:6239
+WB	Q9TW45	par-1	GO:0007163	establishment or maintenance of cell polarity		NCBITaxon:6239
+WB	Q9TW45	par-1	GO:0030010	establishment of cell polarity		NCBITaxon:6239
+WB	G5EE56	src-1	GO:0000132	establishment of mitotic spindle orientation		NCBITaxon:6239
+WB	W6RRW6	src-1	GO:0000132	establishment of mitotic spindle orientation		NCBITaxon:6239
+WB	W6RTE9	src-1	GO:0000132	establishment of mitotic spindle orientation		NCBITaxon:6239
+WB	W6SBD5	src-1	GO:0000132	establishment of mitotic spindle orientation		NCBITaxon:6239
+WB	G5EE56	src-1	GO:0000132	establishment of mitotic spindle orientation		NCBITaxon:6239
+WB	W6RRW6	src-1	GO:0000132	establishment of mitotic spindle orientation		NCBITaxon:6239
+WB	W6RTE9	src-1	GO:0000132	establishment of mitotic spindle orientation		NCBITaxon:6239
+WB	W6SBD5	src-1	GO:0000132	establishment of mitotic spindle orientation		NCBITaxon:6239
+WB	Q8I132	ooc-3	GO:0000132	establishment of mitotic spindle orientation		NCBITaxon:6239
+WB	Q9XVW6	ooc-3	GO:0000132	establishment of mitotic spindle orientation		NCBITaxon:6239
+WB	Q8I132	ooc-3	GO:0007163	establishment or maintenance of cell polarity		NCBITaxon:6239
+WB	Q9XVW6	ooc-3	GO:0007163	establishment or maintenance of cell polarity		NCBITaxon:6239
+WB	Q9GSX9	ric-8	GO:2000114	regulation of establishment of cell polarity		NCBITaxon:6239
+WB	U4PF95	ric-8	GO:2000114	regulation of establishment of cell polarity		NCBITaxon:6239
+WB	U4PS45	ric-8	GO:2000114	regulation of establishment of cell polarity		NCBITaxon:6239
+WB	Q9BKT9	npp-13	GO:0000132	establishment of mitotic spindle orientation		NCBITaxon:6239
+WB	X5M8Y9	npp-13	GO:0000132	establishment of mitotic spindle orientation		NCBITaxon:6239
+WB	O01576	npp-11	GO:0000132	establishment of mitotic spindle orientation		NCBITaxon:6239
+WB	Q9XWK3	npp-4	GO:0000132	establishment of mitotic spindle orientation		NCBITaxon:6239
+WB	Q21436	npp-3	GO:0000132	establishment of mitotic spindle orientation		NCBITaxon:6239
+WB	Q21295	npp-1	GO:0000132	establishment of mitotic spindle orientation		NCBITaxon:6239
+WB	Q9U3B9	npp-1	GO:0000132	establishment of mitotic spindle orientation		NCBITaxon:6239
+WB	Q9U3C1	npp-1	GO:0000132	establishment of mitotic spindle orientation		NCBITaxon:6239
+WB	Q21295	npp-1	GO:0000132	establishment of mitotic spindle orientation		NCBITaxon:6239
+WB	Q9U3B9	npp-1	GO:0000132	establishment of mitotic spindle orientation		NCBITaxon:6239
+WB	Q9U3C1	npp-1	GO:0000132	establishment of mitotic spindle orientation		NCBITaxon:6239
+WB	Q17635	ndc-80	GO:0000132	establishment of mitotic spindle orientation		NCBITaxon:6239
+WB	A5PEX5	lin-7	GO:0045199	maintenance of epithelial cell apical/basal polarity		NCBITaxon:6239
+WB	Q9U245	lin-7	GO:0045199	maintenance of epithelial cell apical/basal polarity		NCBITaxon:6239
+WB	P45970	lin-5	GO:0051296	establishment of meiotic spindle orientation		NCBITaxon:6239
+WB	P45970	lin-5	GO:0051296	establishment of meiotic spindle orientation		NCBITaxon:6239
+WB	G5EDD8	skr-2	GO:0000132	establishment of mitotic spindle orientation		NCBITaxon:6239
+WB	Q18100	sax-7	GO:0000132	establishment of mitotic spindle orientation		NCBITaxon:6239
+WB	Q4PIU9	sax-7	GO:0000132	establishment of mitotic spindle orientation		NCBITaxon:6239
+WB	Q53U86	sax-7	GO:0000132	establishment of mitotic spindle orientation		NCBITaxon:6239
+WB	Q53U87	sax-7	GO:0000132	establishment of mitotic spindle orientation		NCBITaxon:6239
+WB	W6RRX6	sax-7	GO:0000132	establishment of mitotic spindle orientation		NCBITaxon:6239
+WB	W6RTH3	sax-7	GO:0000132	establishment of mitotic spindle orientation		NCBITaxon:6239
+WB	Q2L6W9	sax-1	GO:0007163	establishment or maintenance of cell polarity		NCBITaxon:6239
+WB	Q19469	sad-1	GO:0007163	establishment or maintenance of cell polarity		NCBITaxon:6239
+WB	Q19469	sad-1	GO:0030010	establishment of cell polarity		NCBITaxon:6239
+FB	P17210	Khc	GO:0008103	oocyte microtubule cytoskeleton polarization	Kinesin heavy chain	NCBITaxon:7227
+FB	P17210	Khc	GO:0030011	maintenance of cell polarity	Kinesin heavy chain	NCBITaxon:7227
+FB	A1Z9X0	aPKC	GO:0016332	establishment or maintenance of polarity of embryonic epithelium	atypical protein kinase C	NCBITaxon:7227
+FB	A1Z9X0	aPKC	GO:0045197	establishment or maintenance of epithelial cell apical/basal polarity	atypical protein kinase C	NCBITaxon:7227
+FB	A1Z9X0	aPKC	GO:0045196	establishment or maintenance of neuroblast polarity	atypical protein kinase C	NCBITaxon:7227
+FB	A1Z9X0	aPKC	GO:0045197	establishment or maintenance of epithelial cell apical/basal polarity	atypical protein kinase C	NCBITaxon:7227
+FB	A1Z9X0	aPKC	GO:0007163	establishment or maintenance of cell polarity	atypical protein kinase C	NCBITaxon:7227
+FB	A1Z9X0	aPKC	GO:0030011	maintenance of cell polarity	atypical protein kinase C	NCBITaxon:7227
+FB	A1Z9X0	aPKC	GO:0045197	establishment or maintenance of epithelial cell apical/basal polarity	atypical protein kinase C	NCBITaxon:7227
+FB	A1Z9X0	aPKC	GO:0045196	establishment or maintenance of neuroblast polarity	atypical protein kinase C	NCBITaxon:7227
+FB	A1Z9X0	aPKC	GO:0007163	establishment or maintenance of cell polarity	atypical protein kinase C	NCBITaxon:7227
+FB	A1Z9X0	aPKC	GO:0045196	establishment or maintenance of neuroblast polarity	atypical protein kinase C	NCBITaxon:7227
+FB	A1Z9X0	aPKC	GO:0016334	establishment or maintenance of polarity of follicular epithelium	atypical protein kinase C	NCBITaxon:7227
+FB	A1Z9X0	aPKC	GO:0016332	establishment or maintenance of polarity of embryonic epithelium	atypical protein kinase C	NCBITaxon:7227
+FB	A1Z9X0	aPKC	GO:0090163	establishment of epithelial cell planar polarity	atypical protein kinase C	NCBITaxon:7227
+FB	A1Z9X0	aPKC	GO:0090163	establishment of epithelial cell planar polarity	atypical protein kinase C	NCBITaxon:7227
+FB	A1Z9X0	aPKC	GO:0000132	establishment of mitotic spindle orientation	atypical protein kinase C	NCBITaxon:7227
+FB	A1Z9X0	aPKC	GO:0045198	establishment of epithelial cell apical/basal polarity	atypical protein kinase C	NCBITaxon:7227
+FB	P21525	kay	GO:0007464	R3/R4 cell fate commitment	kayak	NCBITaxon:7227
+FB	P21525	kay	GO:0007464	R3/R4 cell fate commitment	kayak	NCBITaxon:7227
+FB	P18289	Jra	GO:0007464	R3/R4 cell fate commitment	Jun-related antigen	NCBITaxon:7227
+FB	Q9VPH0	in	GO:0007163	establishment or maintenance of cell polarity	inturned	NCBITaxon:7227
+FB	P37276	Dhc64C	GO:0045197	establishment or maintenance of epithelial cell apical/basal polarity	Dynein heavy chain 64C	NCBITaxon:7227
+FB	P37276	Dhc64C	GO:0045198	establishment of epithelial cell apical/basal polarity	Dynein heavy chain 64C	NCBITaxon:7227
+FB	P48555	Rala	GO:0007464	R3/R4 cell fate commitment	Ras-like protein A	NCBITaxon:7227
+FB	P42287	grk	GO:0008070	maternal determination of dorsal/ventral axis, ovarian follicular epithelium, germ-line encoded	gurken	NCBITaxon:7227
+FB	P42287	grk	GO:0008069	dorsal/ventral axis specification, ovarian follicular epithelium	gurken	NCBITaxon:7227
+FB	P42287	grk	GO:0008069	dorsal/ventral axis specification, ovarian follicular epithelium	gurken	NCBITaxon:7227
+FB	P42287	grk	GO:0030714	anterior/posterior axis specification, follicular epithelium	gurken	NCBITaxon:7227
+FB	P42287	grk	GO:0008069	dorsal/ventral axis specification, ovarian follicular epithelium	gurken	NCBITaxon:7227
+FB	P42287	grk	GO:0030714	anterior/posterior axis specification, follicular epithelium	gurken	NCBITaxon:7227
+FB	P42287	grk	GO:0016325	oocyte microtubule cytoskeleton organization	gurken	NCBITaxon:7227
+FB	P13496	DCTN1-p150	GO:0045198	establishment of epithelial cell apical/basal polarity	Dynactin 1, p150 subunit	NCBITaxon:7227
+FB	P20353	Galphai	GO:0051294	establishment of spindle orientation	G protein alpha i subunit	NCBITaxon:7227
+FB	P20353	Galphai	GO:0051294	establishment of spindle orientation	G protein alpha i subunit	NCBITaxon:7227
+FB	P13368	sev	GO:0042067	establishment of ommatidial planar polarity	sevenless	NCBITaxon:7227
+FB	P21520	sca	GO:0016318	ommatidial rotation	scabrous	NCBITaxon:7227
+FB	P42519	S	GO:0016318	ommatidial rotation	Star	NCBITaxon:7227
+FB	P10181	ro	GO:0042067	establishment of ommatidial planar polarity	rough	NCBITaxon:7227
+FB	P08646	Ras85D	GO:0035088	establishment or maintenance of apical/basal cell polarity	Ras oncogene at 85D	NCBITaxon:7227
+FB	Q9V780	Lap1	GO:0007163	establishment or maintenance of cell polarity	Lap1	NCBITaxon:7227
+FB	Q9V780	Lap1	GO:0007163	establishment or maintenance of cell polarity	Lap1	NCBITaxon:7227
+FB	P51022	pnt	GO:0007464	R3/R4 cell fate commitment	pointed	NCBITaxon:7227
+FB	P31007	dlg1	GO:0016334	establishment or maintenance of polarity of follicular epithelium	discs large 1	NCBITaxon:7227
+FB	P31007	dlg1	GO:0016336	establishment or maintenance of polarity of larval imaginal disc epithelium	discs large 1	NCBITaxon:7227
+FB	P31007	dlg1	GO:0016332	establishment or maintenance of polarity of embryonic epithelium	discs large 1	NCBITaxon:7227
+FB	P31007	dlg1	GO:0016332	establishment or maintenance of polarity of embryonic epithelium	discs large 1	NCBITaxon:7227
+FB	P31007	dlg1	GO:0016336	establishment or maintenance of polarity of larval imaginal disc epithelium	discs large 1	NCBITaxon:7227
+FB	P31007	dlg1	GO:0045197	establishment or maintenance of epithelial cell apical/basal polarity	discs large 1	NCBITaxon:7227
+FB	P31007	dlg1	GO:0045196	establishment or maintenance of neuroblast polarity	discs large 1	NCBITaxon:7227
+FB	P31007	dlg1	GO:0045197	establishment or maintenance of epithelial cell apical/basal polarity	discs large 1	NCBITaxon:7227
+FB	P31007	dlg1	GO:0045197	establishment or maintenance of epithelial cell apical/basal polarity	discs large 1	NCBITaxon:7227
+FB	P31007	dlg1	GO:0051294	establishment of spindle orientation	discs large 1	NCBITaxon:7227
+FB	P31007	dlg1	GO:0000132	establishment of mitotic spindle orientation	discs large 1	NCBITaxon:7227
+FB	A1Z6W3	pk	GO:0042067	establishment of ommatidial planar polarity	prickle	NCBITaxon:7227
+FB	A1Z6W3	pk	GO:0007163	establishment or maintenance of cell polarity	prickle	NCBITaxon:7227
+FB	A1Z6W3	pk	GO:0007163	establishment or maintenance of cell polarity	prickle	NCBITaxon:7227
+FB	P11346	Raf	GO:0008069	dorsal/ventral axis specification, ovarian follicular epithelium	Raf oncogene	NCBITaxon:7227
+FB	P25158	osk	GO:0008103	oocyte microtubule cytoskeleton polarization	oskar	NCBITaxon:7227
+FB	Q7KRY7	scrib	GO:0016336	establishment or maintenance of polarity of larval imaginal disc epithelium	scribbled	NCBITaxon:7227
+FB	Q7KRY7	scrib	GO:0016332	establishment or maintenance of polarity of embryonic epithelium	scribbled	NCBITaxon:7227
+FB	Q7KRY7	scrib	GO:0016334	establishment or maintenance of polarity of follicular epithelium	scribbled	NCBITaxon:7227
+FB	Q7KRY7	scrib	GO:0045197	establishment or maintenance of epithelial cell apical/basal polarity	scribbled	NCBITaxon:7227
+FB	Q7KRY7	scrib	GO:0045197	establishment or maintenance of epithelial cell apical/basal polarity	scribbled	NCBITaxon:7227
+FB	Q7KRY7	scrib	GO:0045197	establishment or maintenance of epithelial cell apical/basal polarity	scribbled	NCBITaxon:7227
+FB	Q7KRY7	scrib	GO:0035088	establishment or maintenance of apical/basal cell polarity	scribbled	NCBITaxon:7227
+FB	Q7KRY7	scrib	GO:0045198	establishment of epithelial cell apical/basal polarity	scribbled	NCBITaxon:7227
+FB	Q7KRY7	scrib	GO:0042067	establishment of ommatidial planar polarity	scribbled	NCBITaxon:7227
+FB	Q7KRY7	scrib	GO:0007464	R3/R4 cell fate commitment	scribbled	NCBITaxon:7227
+FB	Q08473	sqd	GO:0008069	dorsal/ventral axis specification, ovarian follicular epithelium	squid	NCBITaxon:7227
+FB	Q08473	sqd	GO:0016325	oocyte microtubule cytoskeleton organization	squid	NCBITaxon:7227
+FB	Q24318	Dp	GO:0008069	dorsal/ventral axis specification, ovarian follicular epithelium	DP transcription factor	NCBITaxon:7227
+FB	Q24117	ctp	GO:0000132	establishment of mitotic spindle orientation	cut up	NCBITaxon:7227
+FB	P45594	tsr	GO:0042067	establishment of ommatidial planar polarity	twinstar	NCBITaxon:7227
+FB	O01346	egh	GO:0042248	maintenance of polarity of follicular epithelium	egghead	NCBITaxon:7227
+FB	O01346	egh	GO:0016325	oocyte microtubule cytoskeleton organization	egghead	NCBITaxon:7227
+FB	P46150	Moe	GO:0045197	establishment or maintenance of epithelial cell apical/basal polarity	Moesin	NCBITaxon:7227
+FB	P46150	Moe	GO:0016336	establishment or maintenance of polarity of larval imaginal disc epithelium	Moesin	NCBITaxon:7227
+FB	P46150	Moe	GO:0035088	establishment or maintenance of apical/basal cell polarity	Moesin	NCBITaxon:7227
+FB	P46150	Moe	GO:0000132	establishment of mitotic spindle orientation	Moesin	NCBITaxon:7227
+FB	P18431	sgg	GO:0090163	establishment of epithelial cell planar polarity	shaggy	NCBITaxon:7227
+FB	P18431	sgg	GO:0090163	establishment of epithelial cell planar polarity	shaggy	NCBITaxon:7227
+FB	Q24298	shg	GO:0007163	establishment or maintenance of cell polarity	shotgun	NCBITaxon:7227
+FB	Q24298	shg	GO:0016318	ommatidial rotation	shotgun	NCBITaxon:7227
+FB	Q9VJB6	CadN2	GO:0016318	ommatidial rotation	Cadherin-N2	NCBITaxon:7227
+FB	P49858	cni	GO:0008069	dorsal/ventral axis specification, ovarian follicular epithelium	cornichon	NCBITaxon:7227
+FB	P29742	Chc	GO:0008103	oocyte microtubule cytoskeleton polarization	Clathrin heavy chain	NCBITaxon:7227
+FB	Q9VQM4	gkt	GO:0045197	establishment or maintenance of epithelial cell apical/basal polarity	glaikit	NCBITaxon:7227
+FB	Q24157	brn	GO:0042248	maintenance of polarity of follicular epithelium	brainiac	NCBITaxon:7227
+FB	P40589	Wnt4	GO:0042067	establishment of ommatidial planar polarity	Wnt oncogene analog 4	NCBITaxon:7227
+FB	Q9V8R9	cora	GO:0007163	establishment or maintenance of cell polarity	coracle	NCBITaxon:7227
+FB	P16568	BicD	GO:0016325	oocyte microtubule cytoskeleton organization	Bicaudal D	NCBITaxon:7227
+FB	P16568	BicD	GO:0008103	oocyte microtubule cytoskeleton polarization	Bicaudal D	NCBITaxon:7227
+FB	P16568	BicD	GO:0016325	oocyte microtubule cytoskeleton organization	Bicaudal D	NCBITaxon:7227
+FB	P08879	awd	GO:0016334	establishment or maintenance of polarity of follicular epithelium	abnormal wing discs	NCBITaxon:7227
+FB	O77438	fz3	GO:0007163	establishment or maintenance of cell polarity	frizzled 3	NCBITaxon:7227
+FB	Q9VC45	asp	GO:0000132	establishment of mitotic spindle orientation	abnormal spindle	NCBITaxon:7227
+FB	P18824	arm	GO:0007163	establishment or maintenance of cell polarity	armadillo	NCBITaxon:7227
+FB	P54269	caup	GO:0045317	equator specification	caupolican	NCBITaxon:7227
+FB	Q24248	ara	GO:0045317	equator specification	araucan	NCBITaxon:7227
+FB	P40793	Cdc42	GO:0030011	maintenance of cell polarity	Cdc42	NCBITaxon:7227
+FB	P40793	Cdc42	GO:0045200	establishment of neuroblast polarity	Cdc42	NCBITaxon:7227
+FB	P40792	Rac1	GO:0035320	imaginal disc-derived wing hair site selection	Rac1	NCBITaxon:7227
+FB	P40792	Rac1	GO:0042067	establishment of ommatidial planar polarity	Rac1	NCBITaxon:7227
+FB	P42283	lola	GO:0007464	R3/R4 cell fate commitment	longitudinals lacking	NCBITaxon:7227
+FB	Q01842	aop	GO:0007464	R3/R4 cell fate commitment	anterior open	NCBITaxon:7227
+FB	P22464	AnxB9	GO:0030011	maintenance of cell polarity	Annexin B9	NCBITaxon:7227
+FB	A1Z9P3	Shroom	GO:0030950	establishment or maintenance of actin cytoskeleton polarity	Shroom	NCBITaxon:7227
+FB	Q99323	zip	GO:0045200	establishment of neuroblast polarity	zipper	NCBITaxon:7227
+FB	P04412	Egfr	GO:0008071	maternal determination of dorsal/ventral axis, ovarian follicular epithelium, soma encoded	Epidermal growth factor receptor	NCBITaxon:7227
+FB	P04412	Egfr	GO:0016318	ommatidial rotation	Epidermal growth factor receptor	NCBITaxon:7227
+FB	P04412	Egfr	GO:0016318	ommatidial rotation	Epidermal growth factor receptor	NCBITaxon:7227
+FB	P04412	Egfr	GO:0035088	establishment or maintenance of apical/basal cell polarity	Epidermal growth factor receptor	NCBITaxon:7227
+FB	Q9NBD7	chb	GO:0016325	oocyte microtubule cytoskeleton organization	chromosome bows	NCBITaxon:7227
+FB	Q94887	Nrx-IV	GO:0007163	establishment or maintenance of cell polarity	Neurexin IV	NCBITaxon:7227
+FB	P16375	svp	GO:0007464	R3/R4 cell fate commitment	seven up	NCBITaxon:7227
+FB	Q24210	CASK	GO:0007163	establishment or maintenance of cell polarity	CASK ortholog	NCBITaxon:7227
+FB	Q9VW71	kug	GO:0042247	establishment of planar polarity of follicular epithelium	kugelei	NCBITaxon:7227
+FB	Q9VW71	kug	GO:0030950	establishment or maintenance of actin cytoskeleton polarity	kugelei	NCBITaxon:7227
+FB	Q24524	sn	GO:0007163	establishment or maintenance of cell polarity	singed	NCBITaxon:7227
+FB	P54360	fj	GO:0042067	establishment of ommatidial planar polarity	four-jointed	NCBITaxon:7227
+FB	P54360	fj	GO:0045198	establishment of epithelial cell apical/basal polarity	four-jointed	NCBITaxon:7227
+FB	P54360	fj	GO:0042067	establishment of ommatidial planar polarity	four-jointed	NCBITaxon:7227
+FB	P51140	dsh	GO:0042067	establishment of ommatidial planar polarity	dishevelled	NCBITaxon:7227
+FB	P51140	dsh	GO:0007163	establishment or maintenance of cell polarity	dishevelled	NCBITaxon:7227
+FB	P51140	dsh	GO:0016318	ommatidial rotation	dishevelled	NCBITaxon:7227
+FB	P51140	dsh	GO:0045198	establishment of epithelial cell apical/basal polarity	dishevelled	NCBITaxon:7227
+FB	P51140	dsh	GO:0007464	R3/R4 cell fate commitment	dishevelled	NCBITaxon:7227
+FB	P51140	dsh	GO:0042067	establishment of ommatidial planar polarity	dishevelled	NCBITaxon:7227
+FB	P51140	dsh	GO:0090163	establishment of epithelial cell planar polarity	dishevelled	NCBITaxon:7227
+FB	Q24292	ds	GO:0042067	establishment of ommatidial planar polarity	dachsous	NCBITaxon:7227
+FB	Q24292	ds	GO:0016318	ommatidial rotation	dachsous	NCBITaxon:7227
+FB	Q24292	ds	GO:0045317	equator specification	dachsous	NCBITaxon:7227
+FB	Q24292	ds	GO:0045198	establishment of epithelial cell apical/basal polarity	dachsous	NCBITaxon:7227
+FB	Q24292	ds	GO:0042067	establishment of ommatidial planar polarity	dachsous	NCBITaxon:7227
+FB	Q24292	ds	GO:0030010	establishment of cell polarity	dachsous	NCBITaxon:7227
+FB	P10041	Dl	GO:0016318	ommatidial rotation	Delta	NCBITaxon:7227
+FB	P10041	Dl	GO:0042067	establishment of ommatidial planar polarity	Delta	NCBITaxon:7227
+FB	P10041	Dl	GO:0007464	R3/R4 cell fate commitment	Delta	NCBITaxon:7227
+FB	Q7JXV9	Vps25	GO:0045199	maintenance of epithelial cell apical/basal polarity	Vacuolar protein sorting 25	NCBITaxon:7227
+FB	Q7JXV9	Vps25	GO:0045199	maintenance of epithelial cell apical/basal polarity	Vacuolar protein sorting 25	NCBITaxon:7227
+FB	P07207	N	GO:0042067	establishment of ommatidial planar polarity	Notch	NCBITaxon:7227
+FB	P07207	N	GO:0042067	establishment of ommatidial planar polarity	Notch	NCBITaxon:7227
+FB	P07207	N	GO:0007464	R3/R4 cell fate commitment	Notch	NCBITaxon:7227
+FB	P29349	csw	GO:0008069	dorsal/ventral axis specification, ovarian follicular epithelium	corkscrew	NCBITaxon:7227
+FB	P29310	14-3-3zeta	GO:0008103	oocyte microtubule cytoskeleton polarization	14-3-3zeta	NCBITaxon:7227
+FB	Q7KN62	TER94	GO:0008103	oocyte microtubule cytoskeleton polarization	TER94	NCBITaxon:7227
+FB	P36872	tws	GO:0045201	maintenance of neuroblast polarity	twins	NCBITaxon:7227
+FB	Q24592	hop	GO:0045317	equator specification	hopscotch	NCBITaxon:7227
+FB	Q24592	hop	GO:0042067	establishment of ommatidial planar polarity	hopscotch	NCBITaxon:7227
+FB	Q24592	hop	GO:0045317	equator specification	hopscotch	NCBITaxon:7227
+FB	Q24592	hop	GO:0016318	ommatidial rotation	hopscotch	NCBITaxon:7227
+FB	P12370	Pka-C1	GO:0008103	oocyte microtubule cytoskeleton polarization	Protein kinase, cAMP-dependent, catalytic subunit 1	NCBITaxon:7227
+FB	Q9V3Q6	Tak1	GO:0016318	ommatidial rotation	TGF-beta activated kinase 1	NCBITaxon:7227
+FB	Q9VNS0	mael	GO:0016325	oocyte microtubule cytoskeleton organization	maelstrom	NCBITaxon:7227
+FB	P08645	Rap1	GO:0042067	establishment of ommatidial planar polarity	Rap1 GTPase	NCBITaxon:7227
+FB	P23696	mts	GO:0090162	establishment of epithelial cell polarity	microtubule star	NCBITaxon:7227
+FB	O44783	sty	GO:0016318	ommatidial rotation	sprouty	NCBITaxon:7227
+FB	P18105	nod	GO:0051296	establishment of meiotic spindle orientation	no distributive disjunction	NCBITaxon:7227
+FB	P09615	wg	GO:0016318	ommatidial rotation	wingless	NCBITaxon:7227
+FB	Q9VFP2	rdx	GO:0042067	establishment of ommatidial planar polarity	roadkill	NCBITaxon:7227
+FB	P49028	mago	GO:0008103	oocyte microtubule cytoskeleton polarization	mago nashi	NCBITaxon:7227
+FB	P49028	mago	GO:0016325	oocyte microtubule cytoskeleton organization	mago nashi	NCBITaxon:7227
+FB	P49028	mago	GO:0008103	oocyte microtubule cytoskeleton polarization	mago nashi	NCBITaxon:7227
+FB	P10040	crb	GO:0007163	establishment or maintenance of cell polarity	crumbs	NCBITaxon:7227
+FB	P10040	crb	GO:0045198	establishment of epithelial cell apical/basal polarity	crumbs	NCBITaxon:7227
+FB	P10040	crb	GO:0045197	establishment or maintenance of epithelial cell apical/basal polarity	crumbs	NCBITaxon:7227
+FB	P10040	crb	GO:0016334	establishment or maintenance of polarity of follicular epithelium	crumbs	NCBITaxon:7227
+FB	P10040	crb	GO:0045197	establishment or maintenance of epithelial cell apical/basal polarity	crumbs	NCBITaxon:7227
+FB	P10040	crb	GO:0016332	establishment or maintenance of polarity of embryonic epithelium	crumbs	NCBITaxon:7227
+FB	P10040	crb	GO:0007163	establishment or maintenance of cell polarity	crumbs	NCBITaxon:7227
+FB	P10040	crb	GO:0035088	establishment or maintenance of apical/basal cell polarity	crumbs	NCBITaxon:7227
+FB	P10040	crb	GO:0035090	maintenance of apical/basal cell polarity	crumbs	NCBITaxon:7227
+FB	P48148	Rho1	GO:0016318	ommatidial rotation	Rho1	NCBITaxon:7227
+FB	P48148	Rho1	GO:0016318	ommatidial rotation	Rho1	NCBITaxon:7227
+FB	P48148	Rho1	GO:0045199	maintenance of epithelial cell apical/basal polarity	Rho1	NCBITaxon:7227
+FB	P48148	Rho1	GO:0030950	establishment or maintenance of actin cytoskeleton polarity	Rho1	NCBITaxon:7227
+FB	P48554	Rac2	GO:0008103	oocyte microtubule cytoskeleton polarization	Rac2	NCBITaxon:7227
+FB	O76324	dco	GO:0042067	establishment of ommatidial planar polarity	discs overgrown	NCBITaxon:7227
+FB	O76324	dco	GO:0042067	establishment of ommatidial planar polarity	discs overgrown	NCBITaxon:7227
+FB	P20482	cnc	GO:0008103	oocyte microtubule cytoskeleton polarization	cap-n-collar	NCBITaxon:7227
+FB	Q9VQ36	frtz	GO:0035320	imaginal disc-derived wing hair site selection	fritz	NCBITaxon:7227
+FB	Q9V3C1	Vhl	GO:0016334	establishment or maintenance of polarity of follicular epithelium	von Hippel-Lindau	NCBITaxon:7227
+FB	Q6J5K9	armi	GO:0016325	oocyte microtubule cytoskeleton organization	armitage	NCBITaxon:7227
+FB	Q00805	aos	GO:0042067	establishment of ommatidial planar polarity	argos	NCBITaxon:7227
+FB	Q00805	aos	GO:0016318	ommatidial rotation	argos	NCBITaxon:7227
+FB	P46867	Klp68D	GO:0030951	establishment or maintenance of microtubule cytoskeleton polarity	Kinesin-like protein at 68D	NCBITaxon:7227
+FB	Q9V5N8	stan	GO:0016318	ommatidial rotation	starry night	NCBITaxon:7227
+FB	Q9V5N8	stan	GO:0042067	establishment of ommatidial planar polarity	starry night	NCBITaxon:7227
+FB	Q9V5N8	stan	GO:0042067	establishment of ommatidial planar polarity	starry night	NCBITaxon:7227
+FB	Q9V5N8	stan	GO:0007464	R3/R4 cell fate commitment	starry night	NCBITaxon:7227
+FB	Q9V5N8	stan	GO:0016318	ommatidial rotation	starry night	NCBITaxon:7227
+FB	Q86S05	lig	GO:0008069	dorsal/ventral axis specification, ovarian follicular epithelium	lingerer	NCBITaxon:7227
+FB	Q9VCX1	loco	GO:0008069	dorsal/ventral axis specification, ovarian follicular epithelium	locomotion defects	NCBITaxon:7227
+FB	Q9VZ23	Ran	GO:0000132	establishment of mitotic spindle orientation	Ran	NCBITaxon:7227
+FB	Q9VZ23	Ran	GO:0000132	establishment of mitotic spindle orientation	Ran	NCBITaxon:7227
+FB	Q9VZ23	Ran	GO:0000132	establishment of mitotic spindle orientation	Ran	NCBITaxon:7227
+FB	P92177	14-3-3epsilon	GO:0008103	oocyte microtubule cytoskeleton polarization	14-3-3epsilon	NCBITaxon:7227
+FB	Q9NB04	Patj	GO:0007163	establishment or maintenance of cell polarity	Patj	NCBITaxon:7227
+FB	Q9NB04	Patj	GO:0016334	establishment or maintenance of polarity of follicular epithelium	Patj	NCBITaxon:7227
+FB	Q9NB04	Patj	GO:0045196	establishment or maintenance of neuroblast polarity	Patj	NCBITaxon:7227
+FB	Q9NB04	Patj	GO:0016332	establishment or maintenance of polarity of embryonic epithelium	Patj	NCBITaxon:7227
+FB	Q9NB04	Patj	GO:0007163	establishment or maintenance of cell polarity	Patj	NCBITaxon:7227
+FB	Q9NB04	Patj	GO:0035088	establishment or maintenance of apical/basal cell polarity	Patj	NCBITaxon:7227
+FB	Q9V3C0	abs	GO:0030010	establishment of cell polarity	abstrakt	NCBITaxon:7227
+FB	Q9W358	ric8a	GO:0007163	establishment or maintenance of cell polarity	ric8a	NCBITaxon:7227
+FB	Q960Z0	Klp10A	GO:0051296	establishment of meiotic spindle orientation	Kinesin-like protein at 10A	NCBITaxon:7227
+FB	Q9VDW6	Dys	GO:0030010	establishment of cell polarity	Dystrophin	NCBITaxon:7227
+FB	Q24145	Shark	GO:0045199	maintenance of epithelial cell apical/basal polarity	SH2 ankyrin repeat kinase	NCBITaxon:7227
+FB	P35875	Parp	GO:0008069	dorsal/ventral axis specification, ovarian follicular epithelium	Poly-(ADP-ribose) polymerase	NCBITaxon:7227
+FB	P35220	alpha-Cat	GO:0007163	establishment or maintenance of cell polarity	alpha Catenin	NCBITaxon:7227
+FB	O18334	Rab6	GO:0008103	oocyte microtubule cytoskeleton polarization	Rab6	NCBITaxon:7227
+FB	Q9VN14	Cont	GO:0045197	establishment or maintenance of epithelial cell apical/basal polarity	Contactin	NCBITaxon:7227
+FB	P16905	Pka-R1	GO:0008103	oocyte microtubule cytoskeleton polarization	Protein kinase, cAMP-dependent, regulatory subunit type 1	NCBITaxon:7227
+FB	P13002	grh	GO:0007464	R3/R4 cell fate commitment	grainy head	NCBITaxon:7227
+FB	P08111	l(2)gl	GO:0016336	establishment or maintenance of polarity of larval imaginal disc epithelium	lethal (2) giant larvae	NCBITaxon:7227
+FB	P08111	l(2)gl	GO:0016334	establishment or maintenance of polarity of follicular epithelium	lethal (2) giant larvae	NCBITaxon:7227
+FB	P08111	l(2)gl	GO:0016332	establishment or maintenance of polarity of embryonic epithelium	lethal (2) giant larvae	NCBITaxon:7227
+FB	P08111	l(2)gl	GO:0016332	establishment or maintenance of polarity of embryonic epithelium	lethal (2) giant larvae	NCBITaxon:7227
+FB	P08111	l(2)gl	GO:0045197	establishment or maintenance of epithelial cell apical/basal polarity	lethal (2) giant larvae	NCBITaxon:7227
+FB	P08111	l(2)gl	GO:0045196	establishment or maintenance of neuroblast polarity	lethal (2) giant larvae	NCBITaxon:7227
+FB	P08111	l(2)gl	GO:0045197	establishment or maintenance of epithelial cell apical/basal polarity	lethal (2) giant larvae	NCBITaxon:7227
+FB	P08111	l(2)gl	GO:0045200	establishment of neuroblast polarity	lethal (2) giant larvae	NCBITaxon:7227
+FB	P08111	l(2)gl	GO:0045197	establishment or maintenance of epithelial cell apical/basal polarity	lethal (2) giant larvae	NCBITaxon:7227
+FB	P08111	l(2)gl	GO:0016325	oocyte microtubule cytoskeleton organization	lethal (2) giant larvae	NCBITaxon:7227
+FB	P08111	l(2)gl	GO:0045196	establishment or maintenance of neuroblast polarity	lethal (2) giant larvae	NCBITaxon:7227
+FB	P08111	l(2)gl	GO:0090163	establishment of epithelial cell planar polarity	lethal (2) giant larvae	NCBITaxon:7227
+FB	P08111	l(2)gl	GO:0000132	establishment of mitotic spindle orientation	lethal (2) giant larvae	NCBITaxon:7227
+FB	P08111	l(2)gl	GO:0090163	establishment of epithelial cell planar polarity	lethal (2) giant larvae	NCBITaxon:7227
+FB	P18537	fz	GO:0007163	establishment or maintenance of cell polarity	frizzled	NCBITaxon:7227
+FB	P18537	fz	GO:0035320	imaginal disc-derived wing hair site selection	frizzled	NCBITaxon:7227
+FB	P18537	fz	GO:0042067	establishment of ommatidial planar polarity	frizzled	NCBITaxon:7227
+FB	P18537	fz	GO:0016318	ommatidial rotation	frizzled	NCBITaxon:7227
+FB	P18537	fz	GO:0030010	establishment of cell polarity	frizzled	NCBITaxon:7227
+FB	P18537	fz	GO:0042067	establishment of ommatidial planar polarity	frizzled	NCBITaxon:7227
+FB	P18537	fz	GO:0042067	establishment of ommatidial planar polarity	frizzled	NCBITaxon:7227
+FB	P18537	fz	GO:0016318	ommatidial rotation	frizzled	NCBITaxon:7227
+FB	P18537	fz	GO:0042067	establishment of ommatidial planar polarity	frizzled	NCBITaxon:7227
+FB	P18537	fz	GO:0045198	establishment of epithelial cell apical/basal polarity	frizzled	NCBITaxon:7227
+FB	P18537	fz	GO:0042067	establishment of ommatidial planar polarity	frizzled	NCBITaxon:7227
+FB	P18537	fz	GO:0007464	R3/R4 cell fate commitment	frizzled	NCBITaxon:7227
+FB	P18537	fz	GO:0007464	R3/R4 cell fate commitment	frizzled	NCBITaxon:7227
+FB	P18537	fz	GO:0042067	establishment of ommatidial planar polarity	frizzled	NCBITaxon:7227
+FB	P18537	fz	GO:0007163	establishment or maintenance of cell polarity	frizzled	NCBITaxon:7227
+FB	P18537	fz	GO:0042067	establishment of ommatidial planar polarity	frizzled	NCBITaxon:7227
+FB	P18537	fz	GO:0042067	establishment of ommatidial planar polarity	frizzled	NCBITaxon:7227
+FB	P18537	fz	GO:0007464	R3/R4 cell fate commitment	frizzled	NCBITaxon:7227
+FB	O16868	fy	GO:0007163	establishment or maintenance of cell polarity	fuzzy	NCBITaxon:7227
+FB	P33450	ft	GO:0045317	equator specification	fat	NCBITaxon:7227
+FB	P33450	ft	GO:0042067	establishment of ommatidial planar polarity	fat	NCBITaxon:7227
+FB	P33450	ft	GO:0042067	establishment of ommatidial planar polarity	fat	NCBITaxon:7227
+FB	P33450	ft	GO:0016318	ommatidial rotation	fat	NCBITaxon:7227
+FB	P33450	ft	GO:0045317	equator specification	fat	NCBITaxon:7227
+FB	P33450	ft	GO:0045198	establishment of epithelial cell apical/basal polarity	fat	NCBITaxon:7227
+FB	P33450	ft	GO:0042067	establishment of ommatidial planar polarity	fat	NCBITaxon:7227
+FB	P33450	ft	GO:0042067	establishment of ommatidial planar polarity	fat	NCBITaxon:7227
+FB	O15943	CadN	GO:0016318	ommatidial rotation	Cadherin-N	NCBITaxon:7227
+ZFIN	Q90423	hoxb1b	GO:0000132	establishment of mitotic spindle orientation	homeobox B1b	NCBITaxon:7955
+ZFIN	E9QHF1	hoxb1b	GO:0000132	establishment of mitotic spindle orientation	homeobox B1b	NCBITaxon:7955
+ZFIN	A3KNJ6	hoxb1b	GO:0000132	establishment of mitotic spindle orientation	homeobox B1b	NCBITaxon:7955
+ZFIN	F1R5E5	rras	GO:0045199	maintenance of epithelial cell apical/basal polarity	related RAS viral (r-ras) oncogene homolog	NCBITaxon:7955
+ZFIN	Q4V9D8	rras	GO:0045199	maintenance of epithelial cell apical/basal polarity	related RAS viral (r-ras) oncogene homolog	NCBITaxon:7955
+ZFIN	Q5XIZ2	rras	GO:0045199	maintenance of epithelial cell apical/basal polarity	related RAS viral (r-ras) oncogene homolog	NCBITaxon:7955
+ZFIN	F1RE22	crb2b	GO:0045197	establishment or maintenance of epithelial cell apical/basal polarity	crumbs family member 2b	NCBITaxon:7955
+ZFIN	Q1A5L1	crb2b	GO:0045197	establishment or maintenance of epithelial cell apical/basal polarity	crumbs family member 2b	NCBITaxon:7955
+ZFIN	I3VKD7	crb2b	GO:0045197	establishment or maintenance of epithelial cell apical/basal polarity	crumbs family member 2b	NCBITaxon:7955
+ZFIN	Q7T1R3	pard3	GO:0045197	establishment or maintenance of epithelial cell apical/basal polarity	par-3 family cell polarity regulator	NCBITaxon:7955
+ZFIN	A2BEM5	pard3	GO:0045197	establishment or maintenance of epithelial cell apical/basal polarity	par-3 family cell polarity regulator	NCBITaxon:7955
+ZFIN	Q6QUY1	pard3	GO:0045197	establishment or maintenance of epithelial cell apical/basal polarity	par-3 family cell polarity regulator	NCBITaxon:7955
+ZFIN	A2BEM7	pard3	GO:0045197	establishment or maintenance of epithelial cell apical/basal polarity	par-3 family cell polarity regulator	NCBITaxon:7955
+ZFIN	Q6QUY2	pard3	GO:0045197	establishment or maintenance of epithelial cell apical/basal polarity	par-3 family cell polarity regulator	NCBITaxon:7955
+ZFIN	A2BEM6	pard3	GO:0045197	establishment or maintenance of epithelial cell apical/basal polarity	par-3 family cell polarity regulator	NCBITaxon:7955
+ZFIN	A9JSY2	wdr43	GO:0000132	establishment of mitotic spindle orientation	WD repeat domain 43	NCBITaxon:7955
+ZFIN	Q8JHG6	wdr43	GO:0000132	establishment of mitotic spindle orientation	WD repeat domain 43	NCBITaxon:7955
+ZFIN	A9JR96	wdr43	GO:0000132	establishment of mitotic spindle orientation	WD repeat domain 43	NCBITaxon:7955
+ZFIN	A1L136	wdr43	GO:0000132	establishment of mitotic spindle orientation	WD repeat domain 43	NCBITaxon:7955
+ZFIN	E7F8Q6	amot	GO:0007163	establishment or maintenance of cell polarity	angiomotin	NCBITaxon:7955
+ZFIN	E9QFX4	amot	GO:0007163	establishment or maintenance of cell polarity	angiomotin	NCBITaxon:7955
+ZFIN	F1QXB1	cdh1	GO:0003370	cell-cell adhesion involved in mesendodermal cell migration	cadherin 1, type 1, E-cadherin (epithelial)	NCBITaxon:7955
+ZFIN	E9QFA9	cdh1	GO:0003370	cell-cell adhesion involved in mesendodermal cell migration	cadherin 1, type 1, E-cadherin (epithelial)	NCBITaxon:7955
+ZFIN	Q90Z37	cdh1	GO:0003370	cell-cell adhesion involved in mesendodermal cell migration	cadherin 1, type 1, E-cadherin (epithelial)	NCBITaxon:7955
+ZFIN	Q08BR0	ccdc151	GO:0000132	establishment of mitotic spindle orientation	coiled-coil domain containing 151	NCBITaxon:7955
+ZFIN	F1QFD6	ccdc151	GO:0000132	establishment of mitotic spindle orientation	coiled-coil domain containing 151	NCBITaxon:7955
+ZFIN	Q6R005	dlg4b	GO:0045197	establishment or maintenance of epithelial cell apical/basal polarity	discs, large homolog 4b (Drosophila)	NCBITaxon:7955
+ZFIN	F8W3G8	dlg4b	GO:0045197	establishment or maintenance of epithelial cell apical/basal polarity	discs, large homolog 4b (Drosophila)	NCBITaxon:7955
+ZFIN	F1Q6A0	dlg4b	GO:0045197	establishment or maintenance of epithelial cell apical/basal polarity	discs, large homolog 4b (Drosophila)	NCBITaxon:7955
+ZFIN	Q6PNC5	epb41l5	GO:0035088	establishment or maintenance of apical/basal cell polarity	erythrocyte membrane protein band 4.1 like 5	NCBITaxon:7955
+ZFIN	F1QVV9	epb41l5	GO:0035088	establishment or maintenance of apical/basal cell polarity	erythrocyte membrane protein band 4.1 like 5	NCBITaxon:7955
+ZFIN	Q6NYK4	epb41l5	GO:0035088	establishment or maintenance of apical/basal cell polarity	erythrocyte membrane protein band 4.1 like 5	NCBITaxon:7955
+ZFIN	F1Q9F0	epb41l5	GO:0035088	establishment or maintenance of apical/basal cell polarity	erythrocyte membrane protein band 4.1 like 5	NCBITaxon:7955
+ZFIN	Q8JFS8	epb41l5	GO:0035088	establishment or maintenance of apical/basal cell polarity	erythrocyte membrane protein band 4.1 like 5	NCBITaxon:7955
+ZFIN	Q8AW25	epb41l5	GO:0035088	establishment or maintenance of apical/basal cell polarity	erythrocyte membrane protein band 4.1 like 5	NCBITaxon:7955
+ZFIN	F1R2U6	epb41l5	GO:0035088	establishment or maintenance of apical/basal cell polarity	erythrocyte membrane protein band 4.1 like 5	NCBITaxon:7955
+ZFIN	Q8AWY0	epb41l5	GO:0035088	establishment or maintenance of apical/basal cell polarity	erythrocyte membrane protein band 4.1 like 5	NCBITaxon:7955
+ZFIN	Q8AW26	epb41l5	GO:0035088	establishment or maintenance of apical/basal cell polarity	erythrocyte membrane protein band 4.1 like 5	NCBITaxon:7955
+ZFIN	Q6PNC5	epb41l5	GO:0045197	establishment or maintenance of epithelial cell apical/basal polarity	erythrocyte membrane protein band 4.1 like 5	NCBITaxon:7955
+ZFIN	F1QVV9	epb41l5	GO:0045197	establishment or maintenance of epithelial cell apical/basal polarity	erythrocyte membrane protein band 4.1 like 5	NCBITaxon:7955
+ZFIN	Q6NYK4	epb41l5	GO:0045197	establishment or maintenance of epithelial cell apical/basal polarity	erythrocyte membrane protein band 4.1 like 5	NCBITaxon:7955
+ZFIN	F1Q9F0	epb41l5	GO:0045197	establishment or maintenance of epithelial cell apical/basal polarity	erythrocyte membrane protein band 4.1 like 5	NCBITaxon:7955
+ZFIN	Q8JFS8	epb41l5	GO:0045197	establishment or maintenance of epithelial cell apical/basal polarity	erythrocyte membrane protein band 4.1 like 5	NCBITaxon:7955
+ZFIN	Q8AW25	epb41l5	GO:0045197	establishment or maintenance of epithelial cell apical/basal polarity	erythrocyte membrane protein band 4.1 like 5	NCBITaxon:7955
+ZFIN	F1R2U6	epb41l5	GO:0045197	establishment or maintenance of epithelial cell apical/basal polarity	erythrocyte membrane protein band 4.1 like 5	NCBITaxon:7955
+ZFIN	Q8AWY0	epb41l5	GO:0045197	establishment or maintenance of epithelial cell apical/basal polarity	erythrocyte membrane protein band 4.1 like 5	NCBITaxon:7955
+ZFIN	Q8AW26	epb41l5	GO:0045197	establishment or maintenance of epithelial cell apical/basal polarity	erythrocyte membrane protein band 4.1 like 5	NCBITaxon:7955
+ZFIN	Q6PNC5	epb41l5	GO:0045199	maintenance of epithelial cell apical/basal polarity	erythrocyte membrane protein band 4.1 like 5	NCBITaxon:7955
+ZFIN	F1QVV9	epb41l5	GO:0045199	maintenance of epithelial cell apical/basal polarity	erythrocyte membrane protein band 4.1 like 5	NCBITaxon:7955
+ZFIN	Q6NYK4	epb41l5	GO:0045199	maintenance of epithelial cell apical/basal polarity	erythrocyte membrane protein band 4.1 like 5	NCBITaxon:7955
+ZFIN	F1Q9F0	epb41l5	GO:0045199	maintenance of epithelial cell apical/basal polarity	erythrocyte membrane protein band 4.1 like 5	NCBITaxon:7955
+ZFIN	Q8JFS8	epb41l5	GO:0045199	maintenance of epithelial cell apical/basal polarity	erythrocyte membrane protein band 4.1 like 5	NCBITaxon:7955
+ZFIN	Q8AW25	epb41l5	GO:0045199	maintenance of epithelial cell apical/basal polarity	erythrocyte membrane protein band 4.1 like 5	NCBITaxon:7955
+ZFIN	F1R2U6	epb41l5	GO:0045199	maintenance of epithelial cell apical/basal polarity	erythrocyte membrane protein band 4.1 like 5	NCBITaxon:7955
+ZFIN	Q8AWY0	epb41l5	GO:0045199	maintenance of epithelial cell apical/basal polarity	erythrocyte membrane protein band 4.1 like 5	NCBITaxon:7955
+ZFIN	Q8AW26	epb41l5	GO:0045199	maintenance of epithelial cell apical/basal polarity	erythrocyte membrane protein band 4.1 like 5	NCBITaxon:7955
+ZFIN	B0R0I1	mmp14b	GO:0030010	establishment of cell polarity	matrix metallopeptidase 14b (membrane-inserted)	NCBITaxon:7955
+ZFIN	B3DFR2	mmp14b	GO:0030010	establishment of cell polarity	matrix metallopeptidase 14b (membrane-inserted)	NCBITaxon:7955
+ZFIN	Q7T2J1	mmp14b	GO:0030010	establishment of cell polarity	matrix metallopeptidase 14b (membrane-inserted)	NCBITaxon:7955
+ZFIN	Q7T2J2	mmp14a	GO:0030010	establishment of cell polarity	matrix metallopeptidase 14a (membrane-inserted)	NCBITaxon:7955
+ZFIN	F1Q899	mmp14a	GO:0030010	establishment of cell polarity	matrix metallopeptidase 14a (membrane-inserted)	NCBITaxon:7955
+ZFIN	Q66IB0	lin7c	GO:0045199	maintenance of epithelial cell apical/basal polarity	lin-7 homolog C (C. elegans)	NCBITaxon:7955
+ZFIN	Q2M5E9	lin7b	GO:0045199	maintenance of epithelial cell apical/basal polarity	lin-7 homolog B (C. elegans)	NCBITaxon:7955
+ZFIN	Q503Z5	lin7b	GO:0045199	maintenance of epithelial cell apical/basal polarity	lin-7 homolog B (C. elegans)	NCBITaxon:7955
+ZFIN	F1RDK3	lin7b	GO:0045199	maintenance of epithelial cell apical/basal polarity	lin-7 homolog B (C. elegans)	NCBITaxon:7955
+ZFIN	F1QBB5	lin7b	GO:0045199	maintenance of epithelial cell apical/basal polarity	lin-7 homolog B (C. elegans)	NCBITaxon:7955
+ZFIN	Q6NXB2	pdzd11	GO:0045199	maintenance of epithelial cell apical/basal polarity	PDZ domain containing 11	NCBITaxon:7955
+ZFIN	A8WG12	pdzd11	GO:0045199	maintenance of epithelial cell apical/basal polarity	PDZ domain containing 11	NCBITaxon:7955
+ZFIN	E7FAT1	dlg1	GO:0045197	establishment or maintenance of epithelial cell apical/basal polarity	discs, large homolog 1 (Drosophila)	NCBITaxon:7955
+ZFIN	Q5PYH6	dlg1	GO:0045197	establishment or maintenance of epithelial cell apical/basal polarity	discs, large homolog 1 (Drosophila)	NCBITaxon:7955
+ZFIN	F1QI57	dlg1	GO:0045197	establishment or maintenance of epithelial cell apical/basal polarity	discs, large homolog 1 (Drosophila)	NCBITaxon:7955
+ZFIN	F1Q9T1	rictorb	GO:0030010	establishment of cell polarity	RPTOR independent companion of MTOR, complex 2b	NCBITaxon:7955
+ZFIN	E7F0Y5	rictorb	GO:0030010	establishment of cell polarity	RPTOR independent companion of MTOR, complex 2b	NCBITaxon:7955
+ZFIN	F1Q9T1	rictorb	GO:0030950	establishment or maintenance of actin cytoskeleton polarity	RPTOR independent companion of MTOR, complex 2b	NCBITaxon:7955
+ZFIN	E7F0Y5	rictorb	GO:0030950	establishment or maintenance of actin cytoskeleton polarity	RPTOR independent companion of MTOR, complex 2b	NCBITaxon:7955
+ZFIN	Q803Q2	ndel1b	GO:0000132	establishment of mitotic spindle orientation	nudE neurodevelopment protein 1-like 1b	NCBITaxon:7955
+ZFIN	B2GRS6	ndel1b	GO:0000132	establishment of mitotic spindle orientation	nudE neurodevelopment protein 1-like 1b	NCBITaxon:7955
+ZFIN	A5JEM5	ndel1b	GO:0000132	establishment of mitotic spindle orientation	nudE neurodevelopment protein 1-like 1b	NCBITaxon:7955
+ZFIN	Q6P0R8	shtn1	GO:0061163	endoplasmic reticulum polarization	shootin 1	NCBITaxon:7955
+ZFIN	A4QP50	shtn1	GO:0061163	endoplasmic reticulum polarization	shootin 1	NCBITaxon:7955
+ZFIN	Q6P0R8	shtn1	GO:2000114	regulation of establishment of cell polarity	shootin 1	NCBITaxon:7955
+ZFIN	A4QP50	shtn1	GO:2000114	regulation of establishment of cell polarity	shootin 1	NCBITaxon:7955
+ZFIN	Q90XF2	prkci	GO:0016332	establishment or maintenance of polarity of embryonic epithelium	protein kinase C, iota	NCBITaxon:7955
+ZFIN	Q6DI53	prkci	GO:0016332	establishment or maintenance of polarity of embryonic epithelium	protein kinase C, iota	NCBITaxon:7955
+ZFIN	Q90XF2	prkci	GO:0000132	establishment of mitotic spindle orientation	protein kinase C, iota	NCBITaxon:7955
+ZFIN	Q6DI53	prkci	GO:0000132	establishment of mitotic spindle orientation	protein kinase C, iota	NCBITaxon:7955
+ZFIN	Q90XF2	prkci	GO:0000132	establishment of mitotic spindle orientation	protein kinase C, iota	NCBITaxon:7955
+ZFIN	Q6DI53	prkci	GO:0000132	establishment of mitotic spindle orientation	protein kinase C, iota	NCBITaxon:7955
+ZFIN	Q90XF2	prkci	GO:0045199	maintenance of epithelial cell apical/basal polarity	protein kinase C, iota	NCBITaxon:7955
+ZFIN	Q6DI53	prkci	GO:0045199	maintenance of epithelial cell apical/basal polarity	protein kinase C, iota	NCBITaxon:7955
+ZFIN	G1K2E7	cdh2	GO:0045198	establishment of epithelial cell apical/basal polarity	cadherin 2, type 1, N-cadherin (neuronal)	NCBITaxon:7955
+ZFIN	A0A0B5JK11	cdh2	GO:0045198	establishment of epithelial cell apical/basal polarity	cadherin 2, type 1, N-cadherin (neuronal)	NCBITaxon:7955
+ZFIN	Q1L8K3	cdh2	GO:0045198	establishment of epithelial cell apical/basal polarity	cadherin 2, type 1, N-cadherin (neuronal)	NCBITaxon:7955
+ZFIN	Q90275	cdh2	GO:0045198	establishment of epithelial cell apical/basal polarity	cadherin 2, type 1, N-cadherin (neuronal)	NCBITaxon:7955
+ZFIN	E2CYN3	rock2b	GO:2000114	regulation of establishment of cell polarity	rho-associated, coiled-coil containing protein kinase 2b	NCBITaxon:7955
+ZFIN	F1R417	rock2b	GO:2000114	regulation of establishment of cell polarity	rho-associated, coiled-coil containing protein kinase 2b	NCBITaxon:7955
+ZFIN	Q5RH75	rock2b	GO:2000114	regulation of establishment of cell polarity	rho-associated, coiled-coil containing protein kinase 2b	NCBITaxon:7955
+ZFIN	E7FDG0	rock2b	GO:2000114	regulation of establishment of cell polarity	rho-associated, coiled-coil containing protein kinase 2b	NCBITaxon:7955
+ZFIN	B0R131	dlg3	GO:0045197	establishment or maintenance of epithelial cell apical/basal polarity	discs, large homolog 3 (Drosophila)	NCBITaxon:7955
+ZFIN	F1QS98	dlg3	GO:0045197	establishment or maintenance of epithelial cell apical/basal polarity	discs, large homolog 3 (Drosophila)	NCBITaxon:7955
+ZFIN	A5PKT0	dlg3	GO:0045197	establishment or maintenance of epithelial cell apical/basal polarity	discs, large homolog 3 (Drosophila)	NCBITaxon:7955
+ZFIN	F8W5C1	dlg3	GO:0045197	establishment or maintenance of epithelial cell apical/basal polarity	discs, large homolog 3 (Drosophila)	NCBITaxon:7955
+ZFIN	A7E2L4	gnb2l1	GO:2000114	regulation of establishment of cell polarity	guanine nucleotide binding protein (G protein), beta polypeptide 2-like 1	NCBITaxon:7955
+ZFIN	O42248	gnb2l1	GO:2000114	regulation of establishment of cell polarity	guanine nucleotide binding protein (G protein), beta polypeptide 2-like 1	NCBITaxon:7955
+ZFIN	E7FEV0	wdr81	GO:0000132	establishment of mitotic spindle orientation	WD repeat domain 81	NCBITaxon:7955
+ZFIN	Q98TS8	fn1a	GO:0045198	establishment of epithelial cell apical/basal polarity	fibronectin 1a	NCBITaxon:7955
+ZFIN	B3DGZ1	fn1a	GO:0045198	establishment of epithelial cell apical/basal polarity	fibronectin 1a	NCBITaxon:7955
+ZFIN	Q98TS9	fn1a	GO:0045198	establishment of epithelial cell apical/basal polarity	fibronectin 1a	NCBITaxon:7955
+ZFIN	O93405	fn1a	GO:0045198	establishment of epithelial cell apical/basal polarity	fibronectin 1a	NCBITaxon:7955
+ZFIN	B0S602	fn1a	GO:0045198	establishment of epithelial cell apical/basal polarity	fibronectin 1a	NCBITaxon:7955
+ZFIN	F1RBP8	fn1a	GO:0045198	establishment of epithelial cell apical/basal polarity	fibronectin 1a	NCBITaxon:7955
+ZFIN	O93406	fn1a	GO:0045198	establishment of epithelial cell apical/basal polarity	fibronectin 1a	NCBITaxon:7955
+ZFIN	Q1A5L2	crb2a	GO:0045197	establishment or maintenance of epithelial cell apical/basal polarity	crumbs family member 2a	NCBITaxon:7955
+ZFIN	B3DGM6	crb2a	GO:0045197	establishment or maintenance of epithelial cell apical/basal polarity	crumbs family member 2a	NCBITaxon:7955
+ZFIN	Q1A5L2	crb2a	GO:0045197	establishment or maintenance of epithelial cell apical/basal polarity	crumbs family member 2a	NCBITaxon:7955
+ZFIN	B3DGM6	crb2a	GO:0045197	establishment or maintenance of epithelial cell apical/basal polarity	crumbs family member 2a	NCBITaxon:7955
+ZFIN	Q1A5L2	crb2a	GO:0045197	establishment or maintenance of epithelial cell apical/basal polarity	crumbs family member 2a	NCBITaxon:7955
+ZFIN	B3DGM6	crb2a	GO:0045197	establishment or maintenance of epithelial cell apical/basal polarity	crumbs family member 2a	NCBITaxon:7955
+ZFIN	F1QR10	rictora	GO:0030010	establishment of cell polarity	RPTOR independent companion of MTOR, complex 2 a	NCBITaxon:7955
+ZFIN	F1QVY9	rictora	GO:0030010	establishment of cell polarity	RPTOR independent companion of MTOR, complex 2 a	NCBITaxon:7955
+ZFIN	F1QR10	rictora	GO:0030950	establishment or maintenance of actin cytoskeleton polarity	RPTOR independent companion of MTOR, complex 2 a	NCBITaxon:7955
+ZFIN	F1QVY9	rictora	GO:0030950	establishment or maintenance of actin cytoskeleton polarity	RPTOR independent companion of MTOR, complex 2 a	NCBITaxon:7955
+ZFIN	A4QP34	antxr2a	GO:0000132	establishment of mitotic spindle orientation	anthrax toxin receptor 2a	NCBITaxon:7955
+ZFIN	Q19VG7	antxr2a	GO:0000132	establishment of mitotic spindle orientation	anthrax toxin receptor 2a	NCBITaxon:7955
+ZFIN	E7F960	antxr2a	GO:0000132	establishment of mitotic spindle orientation	anthrax toxin receptor 2a	NCBITaxon:7955
+ZFIN	A4QP34	antxr2a	GO:0000132	establishment of mitotic spindle orientation	anthrax toxin receptor 2a	NCBITaxon:7955
+ZFIN	Q19VG7	antxr2a	GO:0000132	establishment of mitotic spindle orientation	anthrax toxin receptor 2a	NCBITaxon:7955
+ZFIN	E7F960	antxr2a	GO:0000132	establishment of mitotic spindle orientation	anthrax toxin receptor 2a	NCBITaxon:7955
+ZFIN	B0S7K0	si:dkeyp-118g6.5	GO:0030010	establishment of cell polarity	si:dkeyp-118g6.5	NCBITaxon:7955
+ZFIN	B0S7K0	si:dkeyp-118g6.5	GO:0030950	establishment or maintenance of actin cytoskeleton polarity	si:dkeyp-118g6.5	NCBITaxon:7955
+ZFIN	A7MD70	spdl1	GO:0000132	establishment of mitotic spindle orientation	spindle apparatus coiled-coil protein 1	NCBITaxon:7955
+ZFIN	F1QF58	spdl1	GO:0000132	establishment of mitotic spindle orientation	spindle apparatus coiled-coil protein 1	NCBITaxon:7955
+ZFIN	E7EYH6	spdl1	GO:0000132	establishment of mitotic spindle orientation	spindle apparatus coiled-coil protein 1	NCBITaxon:7955
+ZFIN	Q90Y37	rock2a	GO:2000114	regulation of establishment of cell polarity	rho-associated, coiled-coil containing protein kinase 2a	NCBITaxon:7955
+ZFIN	Q803D2	pafah1b1b	GO:0000132	establishment of mitotic spindle orientation	platelet-activating factor acetylhydrolase 1b, regulatory subunit 1b	NCBITaxon:7955
+ZFIN	Q7T394	pafah1b1a	GO:0000132	establishment of mitotic spindle orientation	platelet-activating factor acetylhydrolase 1b, regulatory subunit 1a	NCBITaxon:7955
+ZFIN	B2GQS8	pafah1b1a	GO:0000132	establishment of mitotic spindle orientation	platelet-activating factor acetylhydrolase 1b, regulatory subunit 1a	NCBITaxon:7955
+ZFIN	Q7T394	pafah1b1a	GO:0000132	establishment of mitotic spindle orientation	platelet-activating factor acetylhydrolase 1b, regulatory subunit 1a	NCBITaxon:7955
+ZFIN	B2GQS8	pafah1b1a	GO:0000132	establishment of mitotic spindle orientation	platelet-activating factor acetylhydrolase 1b, regulatory subunit 1a	NCBITaxon:7955
+ZFIN	Q0P470	llgl1	GO:0051294	establishment of spindle orientation	lethal giant larvae homolog 1 (Drosophila)	NCBITaxon:7955
+ZFIN	I0BWE2	llgl1	GO:0051294	establishment of spindle orientation	lethal giant larvae homolog 1 (Drosophila)	NCBITaxon:7955
+ZFIN	F1QPI4	llgl1	GO:0051294	establishment of spindle orientation	lethal giant larvae homolog 1 (Drosophila)	NCBITaxon:7955
+ZFIN	E9QDL6	llgl1	GO:0051294	establishment of spindle orientation	lethal giant larvae homolog 1 (Drosophila)	NCBITaxon:7955
+ZFIN	E7FD67	llgl1	GO:0051294	establishment of spindle orientation	lethal giant larvae homolog 1 (Drosophila)	NCBITaxon:7955
+ZFIN	Q0P470	llgl1	GO:0032878	regulation of establishment or maintenance of cell polarity	lethal giant larvae homolog 1 (Drosophila)	NCBITaxon:7955
+ZFIN	I0BWE2	llgl1	GO:0032878	regulation of establishment or maintenance of cell polarity	lethal giant larvae homolog 1 (Drosophila)	NCBITaxon:7955
+ZFIN	F1QPI4	llgl1	GO:0032878	regulation of establishment or maintenance of cell polarity	lethal giant larvae homolog 1 (Drosophila)	NCBITaxon:7955
+ZFIN	E9QDL6	llgl1	GO:0032878	regulation of establishment or maintenance of cell polarity	lethal giant larvae homolog 1 (Drosophila)	NCBITaxon:7955
+ZFIN	E7FD67	llgl1	GO:0032878	regulation of establishment or maintenance of cell polarity	lethal giant larvae homolog 1 (Drosophila)	NCBITaxon:7955
+ZFIN	Q6DGZ1	b9d2	GO:0007163	establishment or maintenance of cell polarity	B9 protein domain 2	NCBITaxon:7955
+ZFIN	E9QF92	dctn2	GO:0035088	establishment or maintenance of apical/basal cell polarity	dynactin 2 (p50)	NCBITaxon:7955
+ZFIN	Q7T3H1	dctn2	GO:0035088	establishment or maintenance of apical/basal cell polarity	dynactin 2 (p50)	NCBITaxon:7955
+ZFIN	E7FB97	dctn2	GO:0035088	establishment or maintenance of apical/basal cell polarity	dynactin 2 (p50)	NCBITaxon:7955
+ZFIN	F1QA97	dctn2	GO:0035088	establishment or maintenance of apical/basal cell polarity	dynactin 2 (p50)	NCBITaxon:7955
+ZFIN	Q1L8E9	crb1	GO:0045197	establishment or maintenance of epithelial cell apical/basal polarity	crumbs family member 1, photoreceptor morphogenesis associated	NCBITaxon:7955
+ZFIN	B3DJP2	crb1	GO:0045197	establishment or maintenance of epithelial cell apical/basal polarity	crumbs family member 1, photoreceptor morphogenesis associated	NCBITaxon:7955
+ZFIN	Q1L927	crb1	GO:0045197	establishment or maintenance of epithelial cell apical/basal polarity	crumbs family member 1, photoreceptor morphogenesis associated	NCBITaxon:7955
+ZFIN	Q1A5L3	crb1	GO:0045197	establishment or maintenance of epithelial cell apical/basal polarity	crumbs family member 1, photoreceptor morphogenesis associated	NCBITaxon:7955
+ZFIN	Q7ZZ35	scrib	GO:0000132	establishment of mitotic spindle orientation	scribbled planar cell polarity protein	NCBITaxon:7955
+ZFIN	Q4H4B6	scrib	GO:0000132	establishment of mitotic spindle orientation	scribbled planar cell polarity protein	NCBITaxon:7955
+ZFIN	Q7ZZ35	scrib	GO:0035089	establishment of apical/basal cell polarity	scribbled planar cell polarity protein	NCBITaxon:7955
+ZFIN	Q4H4B6	scrib	GO:0035089	establishment of apical/basal cell polarity	scribbled planar cell polarity protein	NCBITaxon:7955
+ZFIN	R4GEI9	si:dkey-25o16.4	GO:0051294	establishment of spindle orientation	si:dkey-25o16.4	NCBITaxon:7955
+ZFIN	E9QBF3	ndc80	GO:0000132	establishment of mitotic spindle orientation	NDC80 kinetochore complex component	NCBITaxon:7955
+ZFIN	E7FG74	ndc80	GO:0000132	establishment of mitotic spindle orientation	NDC80 kinetochore complex component	NCBITaxon:7955
+ZFIN	Q6DRJ7	ndc80	GO:0000132	establishment of mitotic spindle orientation	NDC80 kinetochore complex component	NCBITaxon:7955
+ZFIN	Q6IQN5	rac2	GO:0032878	regulation of establishment or maintenance of cell polarity	ras-related C3 botulinum toxin substrate 2 (rho family, small GTP binding protein Rac2)	NCBITaxon:7955
+ZFIN	A2BHI1	rac2	GO:0032878	regulation of establishment or maintenance of cell polarity	ras-related C3 botulinum toxin substrate 2 (rho family, small GTP binding protein Rac2)	NCBITaxon:7955
+ZFIN	Q52WX9	rac2	GO:0032878	regulation of establishment or maintenance of cell polarity	ras-related C3 botulinum toxin substrate 2 (rho family, small GTP binding protein Rac2)	NCBITaxon:7955
+ZFIN	Q6IQN5	rac2	GO:0032878	regulation of establishment or maintenance of cell polarity	ras-related C3 botulinum toxin substrate 2 (rho family, small GTP binding protein Rac2)	NCBITaxon:7955
+ZFIN	A2BHI1	rac2	GO:0032878	regulation of establishment or maintenance of cell polarity	ras-related C3 botulinum toxin substrate 2 (rho family, small GTP binding protein Rac2)	NCBITaxon:7955
+ZFIN	Q52WX9	rac2	GO:0032878	regulation of establishment or maintenance of cell polarity	ras-related C3 botulinum toxin substrate 2 (rho family, small GTP binding protein Rac2)	NCBITaxon:7955
+ZFIN	Q8UVJ6	vangl2	GO:0030010	establishment of cell polarity	VANGL planar cell polarity protein 2	NCBITaxon:7955
+ZFIN	Q8UVJ6	vangl2	GO:0000132	establishment of mitotic spindle orientation	VANGL planar cell polarity protein 2	NCBITaxon:7955
+ZFIN	Q8UVJ6	vangl2	GO:0000132	establishment of mitotic spindle orientation	VANGL planar cell polarity protein 2	NCBITaxon:7955
+ZFIN	Q8UVJ6	vangl2	GO:0000132	establishment of mitotic spindle orientation	VANGL planar cell polarity protein 2	NCBITaxon:7955
+ZFIN	G1K2W2	llgl2	GO:0051294	establishment of spindle orientation	lethal giant larvae homolog 2 (Drosophila)	NCBITaxon:7955
+ZFIN	Q7SZE3	llgl2	GO:0051294	establishment of spindle orientation	lethal giant larvae homolog 2 (Drosophila)	NCBITaxon:7955
+ZFIN	B7ZVM2	llgl2	GO:0051294	establishment of spindle orientation	lethal giant larvae homolog 2 (Drosophila)	NCBITaxon:7955
+ZFIN	G1K2W2	llgl2	GO:0032878	regulation of establishment or maintenance of cell polarity	lethal giant larvae homolog 2 (Drosophila)	NCBITaxon:7955
+ZFIN	Q7SZE3	llgl2	GO:0032878	regulation of establishment or maintenance of cell polarity	lethal giant larvae homolog 2 (Drosophila)	NCBITaxon:7955
+ZFIN	B7ZVM2	llgl2	GO:0032878	regulation of establishment or maintenance of cell polarity	lethal giant larvae homolog 2 (Drosophila)	NCBITaxon:7955
+ZFIN	F8W3X7	dlg1l	GO:0045197	establishment or maintenance of epithelial cell apical/basal polarity	discs, large (Drosophila) homolog 1, like	NCBITaxon:7955
+ZFIN	Q5PYH5	dlg1l	GO:0045197	establishment or maintenance of epithelial cell apical/basal polarity	discs, large (Drosophila) homolog 1, like	NCBITaxon:7955
+ZFIN	E7F796	dlg1l	GO:0045197	establishment or maintenance of epithelial cell apical/basal polarity	discs, large (Drosophila) homolog 1, like	NCBITaxon:7955
+ZFIN	F8W5M1	dlg1l	GO:0045197	establishment or maintenance of epithelial cell apical/basal polarity	discs, large (Drosophila) homolog 1, like	NCBITaxon:7955
+ZFIN	F1QY87	dlg2	GO:0045197	establishment or maintenance of epithelial cell apical/basal polarity	discs, large homolog 2 (Drosophila)	NCBITaxon:7955
+ZFIN	Q5PYH7	dlg2	GO:0045197	establishment or maintenance of epithelial cell apical/basal polarity	discs, large homolog 2 (Drosophila)	NCBITaxon:7955
+ZFIN	B3DGT8	prickle1a	GO:0000132	establishment of mitotic spindle orientation	prickle homolog 1a	NCBITaxon:7955
+ZFIN	F1Q6J9	prickle1a	GO:0000132	establishment of mitotic spindle orientation	prickle homolog 1a	NCBITaxon:7955
+ZFIN	Q6WGK5	prickle1a	GO:0000132	establishment of mitotic spindle orientation	prickle homolog 1a	NCBITaxon:7955
+ZFIN	Q7ZZC5	prickle1a	GO:0000132	establishment of mitotic spindle orientation	prickle homolog 1a	NCBITaxon:7955
+ZFIN	B3DJ94	gpc4	GO:0003379	establishment of cell polarity involved in gastrulation cell migration	glypican 4	NCBITaxon:7955
+ZFIN	F1QKN6	gpc4	GO:0003379	establishment of cell polarity involved in gastrulation cell migration	glypican 4	NCBITaxon:7955
+ZFIN	Q90Z52	gpc4	GO:0003379	establishment of cell polarity involved in gastrulation cell migration	glypican 4	NCBITaxon:7955
+ZFIN	Q1LVF4	mpp5a	GO:0016332	establishment or maintenance of polarity of embryonic epithelium	membrane protein, palmitoylated 5a (MAGUK p55 subfamily member 5)	NCBITaxon:7955
+ZFIN	B3DIW9	mpp5a	GO:0016332	establishment or maintenance of polarity of embryonic epithelium	membrane protein, palmitoylated 5a (MAGUK p55 subfamily member 5)	NCBITaxon:7955
+ZFIN	Q8JHF4	mpp5a	GO:0016332	establishment or maintenance of polarity of embryonic epithelium	membrane protein, palmitoylated 5a (MAGUK p55 subfamily member 5)	NCBITaxon:7955
+ZFIN	Q1LVF4	mpp5a	GO:0045199	maintenance of epithelial cell apical/basal polarity	membrane protein, palmitoylated 5a (MAGUK p55 subfamily member 5)	NCBITaxon:7955
+ZFIN	B3DIW9	mpp5a	GO:0045199	maintenance of epithelial cell apical/basal polarity	membrane protein, palmitoylated 5a (MAGUK p55 subfamily member 5)	NCBITaxon:7955
+ZFIN	Q8JHF4	mpp5a	GO:0045199	maintenance of epithelial cell apical/basal polarity	membrane protein, palmitoylated 5a (MAGUK p55 subfamily member 5)	NCBITaxon:7955
+ZFIN	Q1LVF4	mpp5a	GO:0035088	establishment or maintenance of apical/basal cell polarity	membrane protein, palmitoylated 5a (MAGUK p55 subfamily member 5)	NCBITaxon:7955
+ZFIN	B3DIW9	mpp5a	GO:0035088	establishment or maintenance of apical/basal cell polarity	membrane protein, palmitoylated 5a (MAGUK p55 subfamily member 5)	NCBITaxon:7955
+ZFIN	Q8JHF4	mpp5a	GO:0035088	establishment or maintenance of apical/basal cell polarity	membrane protein, palmitoylated 5a (MAGUK p55 subfamily member 5)	NCBITaxon:7955
+ZFIN	Q1LVF4	mpp5a	GO:0035088	establishment or maintenance of apical/basal cell polarity	membrane protein, palmitoylated 5a (MAGUK p55 subfamily member 5)	NCBITaxon:7955
+ZFIN	B3DIW9	mpp5a	GO:0035088	establishment or maintenance of apical/basal cell polarity	membrane protein, palmitoylated 5a (MAGUK p55 subfamily member 5)	NCBITaxon:7955
+ZFIN	Q8JHF4	mpp5a	GO:0035088	establishment or maintenance of apical/basal cell polarity	membrane protein, palmitoylated 5a (MAGUK p55 subfamily member 5)	NCBITaxon:7955
+ZFIN	Q1LVF4	mpp5a	GO:0045197	establishment or maintenance of epithelial cell apical/basal polarity	membrane protein, palmitoylated 5a (MAGUK p55 subfamily member 5)	NCBITaxon:7955
+ZFIN	B3DIW9	mpp5a	GO:0045197	establishment or maintenance of epithelial cell apical/basal polarity	membrane protein, palmitoylated 5a (MAGUK p55 subfamily member 5)	NCBITaxon:7955
+ZFIN	Q8JHF4	mpp5a	GO:0045197	establishment or maintenance of epithelial cell apical/basal polarity	membrane protein, palmitoylated 5a (MAGUK p55 subfamily member 5)	NCBITaxon:7955
+ZFIN	E7F9X9	rock1	GO:2000114	regulation of establishment of cell polarity	Rho-associated, coiled-coil containing protein kinase 1	NCBITaxon:7955
+ZFIN	I6QEC4	wtip	GO:0000132	establishment of mitotic spindle orientation	Wilms tumor 1 interacting protein	NCBITaxon:7955
+ZFIN	I6QEC4	wtip	GO:0000132	establishment of mitotic spindle orientation	Wilms tumor 1 interacting protein	NCBITaxon:7955
+ZFIN	B2GPL0	ndel1a	GO:0000132	establishment of mitotic spindle orientation	nudE neurodevelopment protein 1-like 1a	NCBITaxon:7955
+ZFIN	A5JEM4	ndel1a	GO:0000132	establishment of mitotic spindle orientation	nudE neurodevelopment protein 1-like 1a	NCBITaxon:7955
+ZFIN	Q7SXI6	ndel1a	GO:0000132	establishment of mitotic spindle orientation	nudE neurodevelopment protein 1-like 1a	NCBITaxon:7955
+ZFIN	Q9DDJ8	stat3	GO:0030010	establishment of cell polarity	signal transducer and activator of transcription 3 (acute-phase response factor)	NCBITaxon:7955
+ZFIN	Q6NV46	stat3	GO:0030010	establishment of cell polarity	signal transducer and activator of transcription 3 (acute-phase response factor)	NCBITaxon:7955
+ZFIN	Q7ZTS5	stat3	GO:0030010	establishment of cell polarity	signal transducer and activator of transcription 3 (acute-phase response factor)	NCBITaxon:7955
+ZFIN	O93599	stat3	GO:0030010	establishment of cell polarity	signal transducer and activator of transcription 3 (acute-phase response factor)	NCBITaxon:7955
+ZFIN	C0SPC7	stat3	GO:0030010	establishment of cell polarity	signal transducer and activator of transcription 3 (acute-phase response factor)	NCBITaxon:7955
+ZFIN	Q6PC63	lin7a	GO:0045199	maintenance of epithelial cell apical/basal polarity	lin-7 homolog A (C. elegans)	NCBITaxon:7955
+ZFIN	F1R114	nde1	GO:0000132	establishment of mitotic spindle orientation	nudE neurodevelopment protein 1	NCBITaxon:7955
+ZFIN	Q4V8W6	nde1	GO:0000132	establishment of mitotic spindle orientation	nudE neurodevelopment protein 1	NCBITaxon:7955
+ZFIN	B3DH42	wnt11	GO:0000132	establishment of mitotic spindle orientation	wingless-type MMTV integration site family, member 11	NCBITaxon:7955
+ZFIN	B8JM95	wnt11	GO:0000132	establishment of mitotic spindle orientation	wingless-type MMTV integration site family, member 11	NCBITaxon:7955
+ZFIN	O73864	wnt11	GO:0000132	establishment of mitotic spindle orientation	wingless-type MMTV integration site family, member 11	NCBITaxon:7955
+ZFIN	A0A0B5JS77	wnt11	GO:0000132	establishment of mitotic spindle orientation	wingless-type MMTV integration site family, member 11	NCBITaxon:7955
+ZFIN	F1QVN7	ift88	GO:0000132	establishment of mitotic spindle orientation	intraflagellar transport 88 homolog	NCBITaxon:7955
+ZFIN	F1QW32	ift88	GO:0000132	establishment of mitotic spindle orientation	intraflagellar transport 88 homolog	NCBITaxon:7955
+ZFIN	Q6RUQ9	ift88	GO:0000132	establishment of mitotic spindle orientation	intraflagellar transport 88 homolog	NCBITaxon:7955
+ZFIN	Q2VF28	ift88	GO:0000132	establishment of mitotic spindle orientation	intraflagellar transport 88 homolog	NCBITaxon:7955
+ZFIN	B0UYB0	ift88	GO:0000132	establishment of mitotic spindle orientation	intraflagellar transport 88 homolog	NCBITaxon:7955
+ZFIN	Q56HA8	ift88	GO:0000132	establishment of mitotic spindle orientation	intraflagellar transport 88 homolog	NCBITaxon:7955
+ZFIN	F1QVN7	ift88	GO:0000132	establishment of mitotic spindle orientation	intraflagellar transport 88 homolog	NCBITaxon:7955
+ZFIN	F1QW32	ift88	GO:0000132	establishment of mitotic spindle orientation	intraflagellar transport 88 homolog	NCBITaxon:7955
+ZFIN	Q6RUQ9	ift88	GO:0000132	establishment of mitotic spindle orientation	intraflagellar transport 88 homolog	NCBITaxon:7955
+ZFIN	Q2VF28	ift88	GO:0000132	establishment of mitotic spindle orientation	intraflagellar transport 88 homolog	NCBITaxon:7955
+ZFIN	B0UYB0	ift88	GO:0000132	establishment of mitotic spindle orientation	intraflagellar transport 88 homolog	NCBITaxon:7955
+ZFIN	Q56HA8	ift88	GO:0000132	establishment of mitotic spindle orientation	intraflagellar transport 88 homolog	NCBITaxon:7955
+UniProtKB	Q12870	TCF15	GO:0045198	establishment of epithelial cell apical/basal polarity	Transcription factor 15	NCBITaxon:9606
+UniProtKB	Q68CZ1	RPGRIP1L	GO:0007163	establishment or maintenance of cell polarity	Protein fantom	NCBITaxon:9606
+UniProtKB	P23528	CFL1	GO:0030010	establishment of cell polarity	Cofilin-1	NCBITaxon:9606
+UniProtKB	E9PN83	DLG2	GO:0045197	establishment or maintenance of epithelial cell apical/basal polarity	Disks large homolog 2	NCBITaxon:9606
+UniProtKB	J3KRK9	NDEL1	GO:0000132	establishment of mitotic spindle orientation	Nuclear distribution protein nudE-like 1	NCBITaxon:9606
+UniProtKB	Q6P1M3	LLGL2	GO:0032878	regulation of establishment or maintenance of cell polarity	Lethal(2) giant larvae protein homolog 2	NCBITaxon:9606
+UniProtKB	Q6P1M3	LLGL2	GO:0051294	establishment of spindle orientation	Lethal(2) giant larvae protein homolog 2	NCBITaxon:9606
+UniProtKB	Q7L099	RUFY3	GO:2000114	regulation of establishment of cell polarity	Protein RUFY3	NCBITaxon:9606
+UniProtKB	E9PPI2	BRSK2	GO:0030010	establishment of cell polarity	Serine/threonine-protein kinase BRSK2	NCBITaxon:9606
+UniProtKB	J3KT16	NDEL1	GO:0000132	establishment of mitotic spindle orientation	Nuclear distribution protein nudE-like 1	NCBITaxon:9606
+UniProtKB	J3KNK0	BRSK1	GO:0030010	establishment of cell polarity	Serine/threonine-protein kinase BRSK1	NCBITaxon:9606
+UniProtKB	J3KN23	LIN7A	GO:0045199	maintenance of epithelial cell apical/basal polarity	Protein lin-7 homolog A	NCBITaxon:9606
+UniProtKB	K7EN26	BRSK1	GO:0030010	establishment of cell polarity	Serine/threonine-protein kinase BRSK1	NCBITaxon:9606
+UniProtKB	K7EM68	BRSK1	GO:0030010	establishment of cell polarity	Serine/threonine-protein kinase BRSK1	NCBITaxon:9606
+UniProtKB	E9PRL2	DLG2	GO:0045197	establishment or maintenance of epithelial cell apical/basal polarity	Disks large homolog 2	NCBITaxon:9606
+UniProtKB	A0A0C4DGH9	BRSK2	GO:0030010	establishment of cell polarity	Serine/threonine-protein kinase BRSK2	NCBITaxon:9606
+UniProtKB	E9PQT9	DLG2	GO:0045197	establishment or maintenance of epithelial cell apical/basal polarity	Disks large homolog 2	NCBITaxon:9606
+UniProtKB	A0A0C4DFT3	DLG1	GO:0045197	establishment or maintenance of epithelial cell apical/basal polarity	Disks large homolog 1	NCBITaxon:9606
+UniProtKB	E9PPV7	DLG2	GO:0045197	establishment or maintenance of epithelial cell apical/basal polarity	Disks large homolog 2	NCBITaxon:9606
+UniProtKB	E9PRX3	DLG2	GO:0045197	establishment or maintenance of epithelial cell apical/basal polarity	Disks large homolog 2	NCBITaxon:9606
+UniProtKB	Q7KZI7	MARK2	GO:0030010	establishment of cell polarity	Serine/threonine-protein kinase MARK2	NCBITaxon:9606
+UniProtKB	Q7KZI7	MARK2	GO:0030010	establishment of cell polarity	Serine/threonine-protein kinase MARK2	NCBITaxon:9606
+UniProtKB	Q7KZI7	MARK2	GO:0045197	establishment or maintenance of epithelial cell apical/basal polarity	Serine/threonine-protein kinase MARK2	NCBITaxon:9606
+UniProtKB	P61158	ACTR3	GO:0007163	establishment or maintenance of cell polarity	Actin-related protein 3	NCBITaxon:9606
+UniProtKB	O43291	SPINT2	GO:0007163	establishment or maintenance of cell polarity	Kunitz-type protease inhibitor 2	NCBITaxon:9606
+UniProtKB	D6REE7	ROCK2	GO:2000114	regulation of establishment of cell polarity	Rho-associated protein kinase 2	NCBITaxon:9606
+UniProtKB	P62330	ARF6	GO:0090162	establishment of epithelial cell polarity	ADP-ribosylation factor 6	NCBITaxon:9606
+UniProtKB	J3KNQ4	PARVA	GO:0007163	establishment or maintenance of cell polarity	Parvin, alpha, isoform CRA_c	NCBITaxon:9606
+UniProtKB	Q9BX67	JAM3	GO:0030010	establishment of cell polarity	Junctional adhesion molecule C	NCBITaxon:9606
+UniProtKB	O15520	FGF10	GO:0000132	establishment of mitotic spindle orientation	Fibroblast growth factor 10	NCBITaxon:9606
+UniProtKB	Q14980	NUMA1	GO:0000132	establishment of mitotic spindle orientation	Nuclear mitotic apparatus protein 1	NCBITaxon:9606
+UniProtKB	A6NGQ2	OOEP	GO:0035088	establishment or maintenance of apical/basal cell polarity	Oocyte-expressed protein homolog	NCBITaxon:9606
+UniProtKB	P60953	CDC42	GO:0035088	establishment or maintenance of apical/basal cell polarity	Cell division control protein 42 homolog	NCBITaxon:9606
+UniProtKB	P48059	LIMS1	GO:0007163	establishment or maintenance of cell polarity	LIM and senescent cell antigen-like-containing domain protein 1	NCBITaxon:9606
+UniProtKB	P30291	WEE1	GO:0030010	establishment of cell polarity	Wee1-like protein kinase	NCBITaxon:9606
+UniProtKB	Q8TDM6	DLG5	GO:0045197	establishment or maintenance of epithelial cell apical/basal polarity	Disks large homolog 5	NCBITaxon:9606
+UniProtKB	Q13308	PTK7	GO:0045198	establishment of epithelial cell apical/basal polarity	Inactive tyrosine-protein kinase 7	NCBITaxon:9606
+UniProtKB	Q13418	ILK	GO:0045197	establishment or maintenance of epithelial cell apical/basal polarity	Integrin-linked protein kinase	NCBITaxon:9606
+UniProtKB	Q7Z494	NPHP3	GO:0007163	establishment or maintenance of cell polarity	Nephrocystin-3	NCBITaxon:9606
+UniProtKB	P08069	IGF1R	GO:0030010	establishment of cell polarity	Insulin-like growth factor 1 receptor	NCBITaxon:9606
+UniProtKB	O00755	WNT7A	GO:0030010	establishment of cell polarity	Protein Wnt-7a	NCBITaxon:9606
+UniProtKB	P81274	GPSM2	GO:0000132	establishment of mitotic spindle orientation	G-protein-signaling modulator 2	NCBITaxon:9606
+UniProtKB	Q8WXH0	SYNE2	GO:0007163	establishment or maintenance of cell polarity	Nesprin-2	NCBITaxon:9606
+UniProtKB	P41221	WNT5A	GO:0045198	establishment of epithelial cell apical/basal polarity	Protein Wnt-5a	NCBITaxon:9606
+UniProtKB	P35221	CTNNA1	GO:0007163	establishment or maintenance of cell polarity	Catenin alpha-1	NCBITaxon:9606
+UniProtKB	P05019	IGF1	GO:0032878	regulation of establishment or maintenance of cell polarity	Insulin-like growth factor I	NCBITaxon:9606
+UniProtKB	P25391	LAMA1	GO:0045198	establishment of epithelial cell apical/basal polarity	Laminin subunit alpha-1	NCBITaxon:9606
+UniProtKB	E9PF63	ROCK2	GO:2000114	regulation of establishment of cell polarity	Non-specific serine/threonine protein kinase	NCBITaxon:9606
+UniProtKB	A0A075B6F8	MCPH1	GO:0000132	establishment of mitotic spindle orientation	Microcephalin	NCBITaxon:9606
+UniProtKB	J3KR49	CLASP2	GO:0007163	establishment or maintenance of cell polarity	CLIP-associating protein 2	NCBITaxon:9606
+UniProtKB	O43739	CYTH3	GO:0090162	establishment of epithelial cell polarity	Cytohesin-3	NCBITaxon:9606
+UniProtKB	P41743	PRKCI	GO:0035089	establishment of apical/basal cell polarity	Protein kinase C iota type	NCBITaxon:9606
+UniProtKB	P51956	NEK3	GO:0030010	establishment of cell polarity	Serine/threonine-protein kinase Nek3	NCBITaxon:9606
+UniProtKB	Q99626	CDX2	GO:0045197	establishment or maintenance of epithelial cell apical/basal polarity	Homeobox protein CDX-2	NCBITaxon:9606
+UniProtKB	P50458	LHX2	GO:0045199	maintenance of epithelial cell apical/basal polarity	LIM/homeobox protein Lhx2	NCBITaxon:9606
+UniProtKB	Q6R327	RICTOR	GO:2000114	regulation of establishment of cell polarity	Rapamycin-insensitive companion of mTOR	NCBITaxon:9606
+UniProtKB	Q9Y2A7	NCKAP1	GO:0030950	establishment or maintenance of actin cytoskeleton polarity	Nck-associated protein 1	NCBITaxon:9606
+UniProtKB	P98161	PKD1	GO:0030010	establishment of cell polarity	Polycystin-1	NCBITaxon:9606
+UniProtKB	P23771	GATA3	GO:2000114	regulation of establishment of cell polarity	Trans-acting T-cell-specific transcription factor GATA-3	NCBITaxon:9606
+UniProtKB	P35579	MYH9	GO:0001768	establishment of T cell polarity	Myosin-9	NCBITaxon:9606
+UniProtKB	Q99502	EYA1	GO:0000132	establishment of mitotic spindle orientation	Eyes absent homolog 1	NCBITaxon:9606
+UniProtKB	Q99502	EYA1	GO:0035088	establishment or maintenance of apical/basal cell polarity	Eyes absent homolog 1	NCBITaxon:9606
+UniProtKB	P46821	MAP1B	GO:0061162	establishment of monopolar cell polarity	Microtubule-associated protein 1B	NCBITaxon:9606
+UniProtKB	O43609	SPRY1	GO:0000132	establishment of mitotic spindle orientation	Protein sprouty homolog 1	NCBITaxon:9606
+UniProtKB	O43597	SPRY2	GO:0000132	establishment of mitotic spindle orientation	Protein sprouty homolog 2	NCBITaxon:9606
+UniProtKB	Q9H4P4	RNF41	GO:2000114	regulation of establishment of cell polarity	E3 ubiquitin-protein ligase NRDP1	NCBITaxon:9606
+UniProtKB	P78352	DLG4	GO:0045197	establishment or maintenance of epithelial cell apical/basal polarity	Disks large homolog 4	NCBITaxon:9606
+UniProtKB	P10114	RAP2A	GO:0045198	establishment of epithelial cell apical/basal polarity	Ras-related protein Rap-2a	NCBITaxon:9606
+UniProtKB	Q96EA4	SPDL1	GO:0000132	establishment of mitotic spindle orientation	Protein Spindly	NCBITaxon:9606
+UniProtKB	Q96R06	SPAG5	GO:0051294	establishment of spindle orientation	Sperm-associated antigen 5	NCBITaxon:9606
+UniProtKB	Q96Q89	KIF20B	GO:2000114	regulation of establishment of cell polarity	Kinesin-like protein KIF20B	NCBITaxon:9606
+UniProtKB	Q16658	FSCN1	GO:0035089	establishment of apical/basal cell polarity	Fascin	NCBITaxon:9606
+UniProtKB	A6NIZ0	NDEL1	GO:0000132	establishment of mitotic spindle orientation	Nuclear distribution protein nudE-like 1	NCBITaxon:9606
+UniProtKB	Q96RT1	ERBB2IP	GO:0045197	establishment or maintenance of epithelial cell apical/basal polarity	Protein LAP2	NCBITaxon:9606
+UniProtKB	Q15831	STK11	GO:0030010	establishment of cell polarity	Serine/threonine-protein kinase STK11	NCBITaxon:9606
+UniProtKB	B7Z264	DLG2	GO:0045197	establishment or maintenance of epithelial cell apical/basal polarity	cDNA FLJ53314, highly similar to Discs large homolog 2	NCBITaxon:9606
+UniProtKB	Q14678	KANK1	GO:2000114	regulation of establishment of cell polarity	KN motif and ankyrin repeat domain-containing protein 1	NCBITaxon:9606
+UniProtKB	Q14517	FAT1	GO:0007163	establishment or maintenance of cell polarity	Protocadherin Fat 1	NCBITaxon:9606
+UniProtKB	S4R3R4	LIN7B	GO:0045199	maintenance of epithelial cell apical/basal polarity	Protein lin-7 homolog B	NCBITaxon:9606
+UniProtKB	E7EQD7	DLG1	GO:0045197	establishment or maintenance of epithelial cell apical/basal polarity	Disks large homolog 1	NCBITaxon:9606
+UniProtKB	P06396	GSN	GO:1903903	regulation of establishment of T cell polarity	Gelsolin	NCBITaxon:9606
+UniProtKB	Q05513	PRKCZ	GO:0030010	establishment of cell polarity	Protein kinase C zeta type	NCBITaxon:9606
+UniProtKB	P18085	ARF4	GO:0045197	establishment or maintenance of epithelial cell apical/basal polarity	ADP-ribosylation factor 4	NCBITaxon:9606
+UniProtKB	Q15465	SHH	GO:0030010	establishment of cell polarity	Sonic hedgehog protein	NCBITaxon:9606
+UniProtKB	Q15438	CYTH1	GO:0090162	establishment of epithelial cell polarity	Cytohesin-1	NCBITaxon:9606
+UniProtKB	Q9P2Q2	FRMD4A	GO:0090162	establishment of epithelial cell polarity	FERM domain-containing protein 4A	NCBITaxon:9606
+UniProtKB	Q92974	ARHGEF2	GO:0000132	establishment of mitotic spindle orientation	Rho guanine nucleotide exchange factor 2	NCBITaxon:9606
+UniProtKB	Q9ULK5	VANGL2	GO:0045197	establishment or maintenance of epithelial cell apical/basal polarity	Vang-like protein 2	NCBITaxon:9606
+UniProtKB	Q12946	FOXF1	GO:0045198	establishment of epithelial cell apical/basal polarity	Forkhead box protein F1	NCBITaxon:9606
+UniProtKB	O95876	WDPCP	GO:2000114	regulation of establishment of cell polarity	WD repeat-containing and planar cell polarity effector protein fritz homolog	NCBITaxon:9606
+UniProtKB	Q9Y2L6	FRMD4B	GO:0090162	establishment of epithelial cell polarity	FERM domain-containing protein 4B	NCBITaxon:9606
+UniProtKB	O15078	CEP290	GO:0007163	establishment or maintenance of cell polarity	Centrosomal protein of 290 kDa	NCBITaxon:9606
+UniProtKB	O00506	STK25	GO:0007163	establishment or maintenance of cell polarity	Serine/threonine-protein kinase 25	NCBITaxon:9606
+UniProtKB	Q8IY63	AMOTL1	GO:0003365	establishment of cell polarity involved in ameboidal cell migration	Angiomotin-like protein 1	NCBITaxon:9606
+UniProtKB	Q1MX18	INSC	GO:0000132	establishment of mitotic spindle orientation	Protein inscuteable homolog	NCBITaxon:9606
+UniProtKB	Q2KJY2	KIF26B	GO:0030010	establishment of cell polarity	Kinesin-like protein KIF26B	NCBITaxon:9606
+UniProtKB	Q7Z3G6	PRICKLE2	GO:0045197	establishment or maintenance of epithelial cell apical/basal polarity	Prickle-like protein 2	NCBITaxon:9606
+UniProtKB	Q9H4A6	GOLPH3	GO:0090164	asymmetric Golgi ribbon formation	Golgi phosphoprotein 3	NCBITaxon:9606
+UniProtKB	P61160	ACTR2	GO:0007163	establishment or maintenance of cell polarity	Actin-related protein 2	NCBITaxon:9606
+UniProtKB	K7EKP9	DLG4	GO:0045197	establishment or maintenance of epithelial cell apical/basal polarity	Disks large homolog 4	NCBITaxon:9606
+UniProtKB	P61224	RAP1B	GO:2000114	regulation of establishment of cell polarity	Ras-related protein Rap-1b	NCBITaxon:9606
+UniProtKB	P54762	EPHB1	GO:0030010	establishment of cell polarity	Ephrin type-B receptor 1	NCBITaxon:9606
+UniProtKB	O96014	WNT11	GO:0045199	maintenance of epithelial cell apical/basal polarity	Protein Wnt-11	NCBITaxon:9606
+UniProtKB	P61026	RAB10	GO:0045200	establishment of neuroblast polarity	Ras-related protein Rab-10	NCBITaxon:9606
+UniProtKB	Q9UPN3	MACF1	GO:0007163	establishment or maintenance of cell polarity	Microtubule-actin cross-linking factor 1, isoforms 1/2/3/5	NCBITaxon:9606
+UniProtKB	Q6R327	RICTOR	GO:0030010	establishment of cell polarity	Rapamycin-insensitive companion of mTOR	NCBITaxon:9606
+UniProtKB	Q6R327	RICTOR	GO:0030950	establishment or maintenance of actin cytoskeleton polarity	Rapamycin-insensitive companion of mTOR	NCBITaxon:9606
+UniProtKB	Q4VCS5	AMOT	GO:0003365	establishment of cell polarity involved in ameboidal cell migration	Angiomotin	NCBITaxon:9606
+UniProtKB	Q13459	MYO9B	GO:0030010	establishment of cell polarity	Unconventional myosin-IXb	NCBITaxon:9606
+UniProtKB	C9JFJ0	ROCK2	GO:2000114	regulation of establishment of cell polarity	Rho-associated protein kinase 2	NCBITaxon:9606
+UniProtKB	Q14DU5	ROCK2	GO:2000114	regulation of establishment of cell polarity	Rho-associated protein kinase 2	NCBITaxon:9606
+UniProtKB	Q92608	DOCK2	GO:0001768	establishment of T cell polarity	Dedicator of cytokinesis protein 2	NCBITaxon:9606
+UniProtKB	Q5IJ48	CRB2	GO:0045199	maintenance of epithelial cell apical/basal polarity	Protein crumbs homolog 2	NCBITaxon:9606
+UniProtKB	P09693	CD3G	GO:0007163	establishment or maintenance of cell polarity	T-cell surface glycoprotein CD3 gamma chain	NCBITaxon:9606
+UniProtKB	P16157	ANK1	GO:0045199	maintenance of epithelial cell apical/basal polarity	Ankyrin-1	NCBITaxon:9606
+UniProtKB	P16150	SPN	GO:0007163	establishment or maintenance of cell polarity	Leukosialin	NCBITaxon:9606
+UniProtKB	P40123	CAP2	GO:0007163	establishment or maintenance of cell polarity	Adenylyl cyclase-associated protein 2	NCBITaxon:9606
+UniProtKB	Q96N67	DOCK7	GO:0045200	establishment of neuroblast polarity	Dedicator of cytokinesis protein 7	NCBITaxon:9606
+UniProtKB	Q96SN8	CDK5RAP2	GO:0000132	establishment of mitotic spindle orientation	CDK5 regulatory subunit-associated protein 2	NCBITaxon:9606
+UniProtKB	P02545	LMNA	GO:0030951	establishment or maintenance of microtubule cytoskeleton polarity	Prelamin-A/C	NCBITaxon:9606
+UniProtKB	P19634	SLC9A1	GO:0030011	maintenance of cell polarity	Sodium/hydrogen exchanger 1	NCBITaxon:9606
+UniProtKB	B4E2H8	DLG1	GO:0045197	establishment or maintenance of epithelial cell apical/basal polarity	cDNA FLJ58166, highly similar to Disks large homolog 1	NCBITaxon:9606
+UniProtKB	H7C325	DLG2	GO:0045197	establishment or maintenance of epithelial cell apical/basal polarity	Disks large homolog 2	NCBITaxon:9606
+UniProtKB	H7C166	DLG1	GO:0045197	establishment or maintenance of epithelial cell apical/basal polarity	Disks large homolog 1	NCBITaxon:9606
+UniProtKB	Q02763	TEK	GO:0032878	regulation of establishment or maintenance of cell polarity	Angiopoietin-1 receptor	NCBITaxon:9606
+UniProtKB	P63244	GNB2L1	GO:2000114	regulation of establishment of cell polarity	Guanine nucleotide-binding protein subunit beta-2-like 1	NCBITaxon:9606
+UniProtKB	P63172	DYNLT1	GO:0000132	establishment of mitotic spindle orientation	Dynein light chain Tctex-type 1	NCBITaxon:9606
+UniProtKB	Q8N205	SYNE4	GO:0045198	establishment of epithelial cell apical/basal polarity	Nesprin-4	NCBITaxon:9606
+UniProtKB	Q8N205	SYNE4	GO:0045198	establishment of epithelial cell apical/basal polarity	Nesprin-4	NCBITaxon:9606
+UniProtKB	E9PIJ9	DLG2	GO:0045197	establishment or maintenance of epithelial cell apical/basal polarity	Disks large homolog 2	NCBITaxon:9606
+UniProtKB	E9PIW2	DLG2	GO:0045197	establishment or maintenance of epithelial cell apical/basal polarity	Disks large homolog 2	NCBITaxon:9606
+UniProtKB	J3KSF2	NDEL1	GO:0000132	establishment of mitotic spindle orientation	Nuclear distribution protein nudE-like 1	NCBITaxon:9606
+UniProtKB	P56706	WNT7B	GO:0016332	establishment or maintenance of polarity of embryonic epithelium	Protein Wnt-7b	NCBITaxon:9606
+UniProtKB	Q5T4F7	SFRP5	GO:0007163	establishment or maintenance of cell polarity	Secreted frizzled-related protein 5	NCBITaxon:9606
+UniProtKB	Q13464	ROCK1	GO:2000114	regulation of establishment of cell polarity	Rho-associated protein kinase 1	NCBITaxon:9606
+UniProtKB	Q86SQ7	SDCCAG8	GO:0030010	establishment of cell polarity	Serologically defined colon cancer antigen 8	NCBITaxon:9606
+UniProtKB	P00540	MOS	GO:0051296	establishment of meiotic spindle orientation	Proto-oncogene serine/threonine-protein kinase mos	NCBITaxon:9606
+UniProtKB	Q15334	LLGL1	GO:0032878	regulation of establishment or maintenance of cell polarity	Lethal(2) giant larvae protein homolog 1	NCBITaxon:9606
+UniProtKB	Q15334	LLGL1	GO:0051294	establishment of spindle orientation	Lethal(2) giant larvae protein homolog 1	NCBITaxon:9606
+UniProtKB	Q8TEW0	PARD3	GO:0007163	establishment or maintenance of cell polarity	Partitioning defective 3 homolog	NCBITaxon:9606
+UniProtKB	Q8TEW0	PARD3	GO:0007163	establishment or maintenance of cell polarity	Partitioning defective 3 homolog	NCBITaxon:9606
+UniProtKB	Q8TEW0	PARD3	GO:0090162	establishment of epithelial cell polarity	Partitioning defective 3 homolog	NCBITaxon:9606
+UniProtKB	Q8TES7	FBF1	GO:0090162	establishment of epithelial cell polarity	Fas-binding factor 1	NCBITaxon:9606
+UniProtKB	Q15061	WDR43	GO:0000132	establishment of mitotic spindle orientation	WD repeat-containing protein 43	NCBITaxon:9606
+UniProtKB	Q8TDC3	BRSK1	GO:0030010	establishment of cell polarity	Serine/threonine-protein kinase BRSK1	NCBITaxon:9606
+UniProtKB	Q8TDC3	BRSK1	GO:0030010	establishment of cell polarity	Serine/threonine-protein kinase BRSK1	NCBITaxon:9606
+UniProtKB	Q6ZSU2	DLG2	GO:0045197	establishment or maintenance of epithelial cell apical/basal polarity	cDNA FLJ45207 fis, clone BRCAN2010665, highly similar to Channel associated protein of synapse-110	NCBITaxon:9606
+UniProtKB	Q9NXR1	NDE1	GO:0000132	establishment of mitotic spindle orientation	Nuclear distribution protein nudE homolog 1	NCBITaxon:9606
+UniProtKB	Q9NVD7	PARVA	GO:0007163	establishment or maintenance of cell polarity	Alpha-parvin	NCBITaxon:9606
+UniProtKB	Q9NUP9	LIN7C	GO:0045199	maintenance of epithelial cell apical/basal polarity	Protein lin-7 homolog C	NCBITaxon:9606
+UniProtKB	P15311	EZR	GO:0045198	establishment of epithelial cell apical/basal polarity	Ezrin	NCBITaxon:9606
+UniProtKB	P15311	EZR	GO:0045198	establishment of epithelial cell apical/basal polarity	Ezrin	NCBITaxon:9606
+UniProtKB	Q7Z460	CLASP1	GO:0007163	establishment or maintenance of cell polarity	CLIP-associating protein 1	NCBITaxon:9606
+UniProtKB	Q7Z460	CLASP1	GO:0051294	establishment of spindle orientation	CLIP-associating protein 1	NCBITaxon:9606
+UniProtKB	Q7Z460	CLASP1	GO:0051294	establishment of spindle orientation	CLIP-associating protein 1	NCBITaxon:9606
+UniProtKB	Q7Z460	CLASP1	GO:0051294	establishment of spindle orientation	CLIP-associating protein 1	NCBITaxon:9606
+UniProtKB	Q7Z460	CLASP1	GO:0090162	establishment of epithelial cell polarity	CLIP-associating protein 1	NCBITaxon:9606
+UniProtKB	Q9BQL6	FERMT1	GO:0090162	establishment of epithelial cell polarity	Fermitin family homolog 1	NCBITaxon:9606
+UniProtKB	Q9Y4B5	MTCL1	GO:0045197	establishment or maintenance of epithelial cell apical/basal polarity	Microtubule cross-linking factor 1	NCBITaxon:9606
+UniProtKB	Q9Y4B5	MTCL1	GO:0045197	establishment or maintenance of epithelial cell apical/basal polarity	Microtubule cross-linking factor 1	NCBITaxon:9606
+UniProtKB	Q9Y4B5	MTCL1	GO:0045197	establishment or maintenance of epithelial cell apical/basal polarity	Microtubule cross-linking factor 1	NCBITaxon:9606
+UniProtKB	Q5EBL8	PDZD11	GO:0045199	maintenance of epithelial cell apical/basal polarity	PDZ domain-containing protein 11	NCBITaxon:9606
+UniProtKB	C9JFF9	DLG2	GO:0045197	establishment or maintenance of epithelial cell apical/basal polarity	Disks large homolog 2	NCBITaxon:9606
+UniProtKB	J3QLE1	MTCL1	GO:0045197	establishment or maintenance of epithelial cell apical/basal polarity	Microtubule cross-linking factor 1	NCBITaxon:9606
+UniProtKB	J3QLD0	NDEL1	GO:0000132	establishment of mitotic spindle orientation	Nuclear distribution protein nudE-like 1	NCBITaxon:9606
+UniProtKB	J3QL92	MTCL1	GO:0045197	establishment or maintenance of epithelial cell apical/basal polarity	Microtubule cross-linking factor 1	NCBITaxon:9606
+UniProtKB	J3QL85	NDEL1	GO:0000132	establishment of mitotic spindle orientation	Nuclear distribution protein nudE-like 1	NCBITaxon:9606
+UniProtKB	J3QL31	NDEL1	GO:0000132	establishment of mitotic spindle orientation	Nuclear distribution protein nudE-like 1	NCBITaxon:9606
+UniProtKB	Q5T2T1	MPP7	GO:0030010	establishment of cell polarity	MAGUK p55 subfamily member 7	NCBITaxon:9606
+UniProtKB	C9JYG3	DLG4	GO:0045197	establishment or maintenance of epithelial cell apical/basal polarity	Disks large homolog 4	NCBITaxon:9606
+UniProtKB	C9JWP9	DLG4	GO:0045197	establishment or maintenance of epithelial cell apical/basal polarity	Disks large homolog 4	NCBITaxon:9606
+UniProtKB	C9JUA9	DLG1	GO:0045197	establishment or maintenance of epithelial cell apical/basal polarity	Disks large homolog 1	NCBITaxon:9606
+UniProtKB	Q9BYG5	PARD6B	GO:0007163	establishment or maintenance of cell polarity	Partitioning defective 6 homolog beta	NCBITaxon:9606
+UniProtKB	F2Z2L0	DLG1	GO:0045197	establishment or maintenance of epithelial cell apical/basal polarity	Disks large homolog 1	NCBITaxon:9606
+UniProtKB	C9JN61	DLG1	GO:0045197	establishment or maintenance of epithelial cell apical/basal polarity	Disks large homolog 1	NCBITaxon:9606
+UniProtKB	J3QSD2	NDEL1	GO:0000132	establishment of mitotic spindle orientation	Nuclear distribution protein nudE-like 1	NCBITaxon:9606
+UniProtKB	J3QRZ1	NDEL1	GO:0000132	establishment of mitotic spindle orientation	Nuclear distribution protein nudE-like 1	NCBITaxon:9606
+UniProtKB	J3QRD2	NDEL1	GO:0000132	establishment of mitotic spindle orientation	Nuclear distribution protein nudE-like 1	NCBITaxon:9606
+UniProtKB	Q14160	SCRIB	GO:0035089	establishment of apical/basal cell polarity	Protein scribble homolog	NCBITaxon:9606
+UniProtKB	Q14008	CKAP5	GO:0030951	establishment or maintenance of microtubule cytoskeleton polarity	Cytoskeleton-associated protein 5	NCBITaxon:9606
+UniProtKB	P82279	CRB1	GO:0007163	establishment or maintenance of cell polarity	Protein crumbs homolog 1	NCBITaxon:9606
+UniProtKB	Q14289	PTK2B	GO:2000114	regulation of establishment of cell polarity	Protein-tyrosine kinase 2-beta	NCBITaxon:9606
+UniProtKB	Q14254	FLOT2	GO:1903905	positive regulation of establishment of T cell polarity	Flotillin-2	NCBITaxon:9606
+UniProtKB	Q14244	MAP7	GO:0007163	establishment or maintenance of cell polarity	Ensconsin	NCBITaxon:9606
+UniProtKB	Q92913	FGF13	GO:0045200	establishment of neuroblast polarity	Fibroblast growth factor 13	NCBITaxon:9606
+UniProtKB	Q12959	DLG1	GO:0007163	establishment or maintenance of cell polarity	Disks large homolog 1	NCBITaxon:9606
+UniProtKB	Q12959	DLG1	GO:0045197	establishment or maintenance of epithelial cell apical/basal polarity	Disks large homolog 1	NCBITaxon:9606
+UniProtKB	Q92796	DLG3	GO:0045197	establishment or maintenance of epithelial cell apical/basal polarity	Disks large homolog 3	NCBITaxon:9606
+UniProtKB	Q92614	MYO18A	GO:0090164	asymmetric Golgi ribbon formation	Unconventional myosin-XVIIIa	NCBITaxon:9606
+UniProtKB	Q92538	GBF1	GO:0061162	establishment of monopolar cell polarity	Golgi-specific brefeldin A-resistance guanine nucleotide exchange factor 1	NCBITaxon:9606
+UniProtKB	O00585	CCL21	GO:0001768	establishment of T cell polarity	C-C motif chemokine 21	NCBITaxon:9606
+UniProtKB	O00522	KRIT1	GO:2000114	regulation of establishment of cell polarity	Krev interaction trapped protein 1	NCBITaxon:9606
+UniProtKB	Q99731	CCL19	GO:0001768	establishment of T cell polarity	C-C motif chemokine 19	NCBITaxon:9606
+UniProtKB	P13236	CCL4	GO:0007163	establishment or maintenance of cell polarity	C-C motif chemokine 4	NCBITaxon:9606
+UniProtKB	Q96L92	SNX27	GO:0001770	establishment of natural killer cell polarity	Sorting nexin-27	NCBITaxon:9606
+UniProtKB	Q9Y6D6	ARFGEF1	GO:2000114	regulation of establishment of cell polarity	Brefeldin A-inhibited guanine nucleotide-exchange protein 1	NCBITaxon:9606
+UniProtKB	Q9Y696	CLIC4	GO:0035088	establishment or maintenance of apical/basal cell polarity	Chloride intracellular channel protein 4	NCBITaxon:9606
+UniProtKB	Q9Y5S2	CDC42BPB	GO:0007163	establishment or maintenance of cell polarity	Serine/threonine-protein kinase MRCK beta	NCBITaxon:9606
+UniProtKB	A0MZ66	SHTN1	GO:0061163	endoplasmic reticulum polarization	Shootin-1	NCBITaxon:9606
+UniProtKB	A0MZ66	SHTN1	GO:2000114	regulation of establishment of cell polarity	Shootin-1	NCBITaxon:9606
+UniProtKB	Q5JUW8	DLG3	GO:0045197	establishment or maintenance of epithelial cell apical/basal polarity	Discs, large homolog 3 (Neuroendocrine-dlg, Drosophila), isoform CRA_b	NCBITaxon:9606
+UniProtKB	H0YIA8	LIN7A	GO:0045199	maintenance of epithelial cell apical/basal polarity	Protein lin-7 homolog A	NCBITaxon:9606
+UniProtKB	H0YI92	LIN7A	GO:0045199	maintenance of epithelial cell apical/basal polarity	Protein lin-7 homolog A	NCBITaxon:9606
+UniProtKB	H0YES6	BRSK2	GO:0030010	establishment of cell polarity	Serine/threonine-protein kinase BRSK2	NCBITaxon:9606
+UniProtKB	H0YCS6	BRSK2	GO:0030010	establishment of cell polarity	Serine/threonine-protein kinase BRSK2	NCBITaxon:9606
+UniProtKB	O75122	CLASP2	GO:0007163	establishment or maintenance of cell polarity	CLIP-associating protein 2	NCBITaxon:9606
+UniProtKB	O75116	ROCK2	GO:2000114	regulation of establishment of cell polarity	Rho-associated protein kinase 2	NCBITaxon:9606
+UniProtKB	P32248	CCR7	GO:0001768	establishment of T cell polarity	C-C chemokine receptor type 7	NCBITaxon:9606
+UniProtKB	B7Z2T4	DLG2	GO:0045197	establishment or maintenance of epithelial cell apical/basal polarity	Disks large homolog 2	NCBITaxon:9606
+UniProtKB	Q15700	DLG2	GO:0045197	establishment or maintenance of epithelial cell apical/basal polarity	Disks large homolog 2	NCBITaxon:9606
+UniProtKB	A8MVA8	DLG2	GO:0045197	establishment or maintenance of epithelial cell apical/basal polarity	Disks large homolog 2	NCBITaxon:9606
+UniProtKB	A8MUT9	DLG2	GO:0045197	establishment or maintenance of epithelial cell apical/basal polarity	Disks large homolog 2	NCBITaxon:9606
+UniProtKB	A8MUT6	DLG1	GO:0045197	establishment or maintenance of epithelial cell apical/basal polarity	Disks large homolog 1	NCBITaxon:9606
+UniProtKB	Q99661	KIF2C	GO:0030951	establishment or maintenance of microtubule cytoskeleton polarity	Kinesin-like protein KIF2C	NCBITaxon:9606
+UniProtKB	Q7L804	RAB11FIP2	GO:0030010	establishment of cell polarity	Rab11 family-interacting protein 2	NCBITaxon:9606
+UniProtKB	Q01518	CAP1	GO:0007163	establishment or maintenance of cell polarity	Adenylyl cyclase-associated protein 1	NCBITaxon:9606
+UniProtKB	Q9HBI1	PARVB	GO:0071963	establishment or maintenance of cell polarity regulating cell shape	Beta-parvin	NCBITaxon:9606
+UniProtKB	Q9HAP6	LIN7B	GO:0045199	maintenance of epithelial cell apical/basal polarity	Protein lin-7 homolog B	NCBITaxon:9606
+UniProtKB	K7EQM6	DLG4	GO:0045197	establishment or maintenance of epithelial cell apical/basal polarity	Disks large homolog 4	NCBITaxon:9606
+UniProtKB	Q9H6U6	BCAS3	GO:2000114	regulation of establishment of cell polarity	Breast carcinoma-amplified sequence 3	NCBITaxon:9606
+UniProtKB	P55160	NCKAP1L	GO:0030011	maintenance of cell polarity	Nck-associated protein 1-like	NCBITaxon:9606
+UniProtKB	P49450	CENPA	GO:0000132	establishment of mitotic spindle orientation	Histone H3-like centromeric protein A	NCBITaxon:9606
+UniProtKB	Q9GZM8	NDEL1	GO:0000132	establishment of mitotic spindle orientation	Nuclear distribution protein nudE-like 1	NCBITaxon:9606
+UniProtKB	K7EKU8	DLG4	GO:0045197	establishment or maintenance of epithelial cell apical/basal polarity	Disks large homolog 4	NCBITaxon:9606
+UniProtKB	B5MCC5	DLG2	GO:0045197	establishment or maintenance of epithelial cell apical/basal polarity	cDNA FLJ54724, highly similar to Discs large homolog 2	NCBITaxon:9606
+UniProtKB	O43264	ZW10	GO:0000132	establishment of mitotic spindle orientation	Centromere/kinetochore protein zw10 homolog	NCBITaxon:9606
+UniProtKB	E9PRY3	BRSK2	GO:0030010	establishment of cell polarity	Serine/threonine-protein kinase BRSK2	NCBITaxon:9606
+UniProtKB	C9IYP1	DLG1	GO:0045197	establishment or maintenance of epithelial cell apical/basal polarity	Disks large homolog 1	NCBITaxon:9606
+UniProtKB	M0R2U1	LIN7B	GO:0045199	maintenance of epithelial cell apical/basal polarity	Protein lin-7 homolog B	NCBITaxon:9606
+UniProtKB	Q03001	DST	GO:0030011	maintenance of cell polarity	Dystonin	NCBITaxon:9606
+UniProtKB	Q05397	PTK2	GO:0030010	establishment of cell polarity	Focal adhesion kinase 1	NCBITaxon:9606
+UniProtKB	C9JCP6	DLG1	GO:0045197	establishment or maintenance of epithelial cell apical/basal polarity	Disks large homolog 1	NCBITaxon:9606
+UniProtKB	P41743	PRKCI	GO:0045197	establishment or maintenance of epithelial cell apical/basal polarity	Protein kinase C iota type	NCBITaxon:9606
+UniProtKB	P33151	CDH5	GO:2000114	regulation of establishment of cell polarity	Cadherin-5	NCBITaxon:9606
+UniProtKB	O15085	ARHGEF11	GO:0030010	establishment of cell polarity	Rho guanine nucleotide exchange factor 11	NCBITaxon:9606
+UniProtKB	G3V1D4	LIN7C	GO:0045199	maintenance of epithelial cell apical/basal polarity	Lin-7 homolog C (C. elegans), isoform CRA_b	NCBITaxon:9606
+UniProtKB	Q8IWQ3	BRSK2	GO:0030010	establishment of cell polarity	Serine/threonine-protein kinase BRSK2	NCBITaxon:9606
+UniProtKB	Q8IWQ3	BRSK2	GO:0030010	establishment of cell polarity	Serine/threonine-protein kinase BRSK2	NCBITaxon:9606
+UniProtKB	Q562E7	WDR81	GO:0000132	establishment of mitotic spindle orientation	WD repeat-containing protein 81	NCBITaxon:9606
+UniProtKB	P60953	CDC42	GO:0007163	establishment or maintenance of cell polarity	Cell division control protein 42 homolog	NCBITaxon:9606
+UniProtKB	Q8IX03	WWC1	GO:0030010	establishment of cell polarity	Protein KIBRA	NCBITaxon:9606
+UniProtKB	P43034	PAFAH1B1	GO:0000132	establishment of mitotic spindle orientation	Platelet-activating factor acetylhydrolase IB subunit alpha	NCBITaxon:9606
+UniProtKB	F8W750	DLG2	GO:0045197	establishment or maintenance of epithelial cell apical/basal polarity	Disks large homolog 2	NCBITaxon:9606
+UniProtKB	P29972	AQP1	GO:0030950	establishment or maintenance of actin cytoskeleton polarity	Aquaporin-1	NCBITaxon:9606
+UniProtKB	Q92949	FOXJ1	GO:0035089	establishment of apical/basal cell polarity	Forkhead box protein J1	NCBITaxon:9606
+UniProtKB	P42858	HTT	GO:0000132	establishment of mitotic spindle orientation	Huntingtin	NCBITaxon:9606
+UniProtKB	C9J110	DLG1	GO:0045197	establishment or maintenance of epithelial cell apical/basal polarity	Disks large homolog 1	NCBITaxon:9606
+UniProtKB	O14910	LIN7A	GO:0045199	maintenance of epithelial cell apical/basal polarity	Protein lin-7 homolog A	NCBITaxon:9606
+UniProtKB	O14909	DLG4	GO:0045197	establishment or maintenance of epithelial cell apical/basal polarity	Tax interaction protein 15	NCBITaxon:9606
+UniProtKB	O14777	NDC80	GO:0000132	establishment of mitotic spindle orientation	Kinetochore protein NDC80 homolog	NCBITaxon:9606
+UniProtKB	O14745	SLC9A3R1	GO:0045198	establishment of epithelial cell apical/basal polarity	Na(+)/H(+) exchange regulatory cofactor NHE-RF1	NCBITaxon:9606
+UniProtKB	P27816	MAP4	GO:0051294	establishment of spindle orientation	Microtubule-associated protein 4	NCBITaxon:9606
+UniProtKB	P27816	MAP4	GO:0051294	establishment of spindle orientation	Microtubule-associated protein 4	NCBITaxon:9606
+UniProtKB	P26038	MSN	GO:0045198	establishment of epithelial cell apical/basal polarity	Moesin	NCBITaxon:9606
+SGD	P36006	MYO3	GO:0007121	bipolar cellular bud site selection	One of two type I myosins	NCBITaxon:559292
+SGD	P24867	PCL1	GO:0032878	regulation of establishment or maintenance of cell polarity	Cyclin, interacts with cyclin-dependent kinase Pho85p	NCBITaxon:559292
+SGD	P24867	PCL1	GO:0032878	regulation of establishment or maintenance of cell polarity	Cyclin, interacts with cyclin-dependent kinase Pho85p	NCBITaxon:559292
+SGD	P41832	BNI1	GO:0000132	establishment of mitotic spindle orientation	Formin	NCBITaxon:559292
+SGD	Q04749	AVO2	GO:0030950	establishment or maintenance of actin cytoskeleton polarity	Component of a complex containing the Tor2p kinase and other proteins	NCBITaxon:559292
+SGD	P53955	SLM2	GO:0030950	establishment or maintenance of actin cytoskeleton polarity	Phosphoinositide PI4,5P(2) binding protein, forms a complex with Slm1p	NCBITaxon:559292
+SGD	P33314	BUD2	GO:0007163	establishment or maintenance of cell polarity	GTPase activating factor for Rsr1p/Bud1p	NCBITaxon:559292
+SGD	P33314	BUD2	GO:0007121	bipolar cellular bud site selection	GTPase activating factor for Rsr1p/Bud1p	NCBITaxon:559292
+SGD	P33314	BUD2	GO:0007120	axial cellular bud site selection	GTPase activating factor for Rsr1p/Bud1p	NCBITaxon:559292
+SGD	P33314	BUD2	GO:0007120	axial cellular bud site selection	GTPase activating factor for Rsr1p/Bud1p	NCBITaxon:559292
+SGD	Q03497	STE20	GO:0000282	cellular bud site selection	Cdc42p-activated signal transducing kinase	NCBITaxon:559292
+SGD	Q03497	STE20	GO:0007121	bipolar cellular bud site selection	Cdc42p-activated signal transducing kinase	NCBITaxon:559292
+SGD	Q03497	STE20	GO:0007121	bipolar cellular bud site selection	Cdc42p-activated signal transducing kinase	NCBITaxon:559292
+SGD	P32660	DNF1	GO:0007163	establishment or maintenance of cell polarity	Aminophospholipid translocase (flippase)	NCBITaxon:559292
+SGD	P39960	BEM2	GO:0030010	establishment of cell polarity	Rho GTPase activating protein (RhoGAP)	NCBITaxon:559292
+SGD	P40091	PEA2	GO:0007121	bipolar cellular bud site selection	Coiled-coil 12S polarisome subunit	NCBITaxon:559292
+SGD	P40091	PEA2	GO:0030010	establishment of cell polarity	Coiled-coil 12S polarisome subunit	NCBITaxon:559292
+SGD	P40091	PEA2	GO:0030010	establishment of cell polarity	Coiled-coil 12S polarisome subunit	NCBITaxon:559292
+SGD	P33338	SLA2	GO:0007121	bipolar cellular bud site selection	Adaptor protein that links actin to clathrin and endocytosis	NCBITaxon:559292
+SGD	P40075	SCS2	GO:0061163	endoplasmic reticulum polarization	Integral ER membrane protein, regulates phospholipid metabolism	NCBITaxon:559292
+SGD	P40073	SHO1	GO:0030010	establishment of cell polarity	Transmembrane osmosensor for filamentous growth and HOG pathways	NCBITaxon:559292
+SGD	P39969	BOI2	GO:0030010	establishment of cell polarity	Protein implicated in polar growth, functionally redundant with Boi1p	NCBITaxon:559292
+SGD	Q04005	ATC1	GO:0007121	bipolar cellular bud site selection	Nuclear protein	NCBITaxon:559292
+SGD	P53894	CBK1	GO:0007163	establishment or maintenance of cell polarity	Serine/threonine protein kinase of the the RAM signaling network	NCBITaxon:559292
+SGD	P53894	CBK1	GO:0030950	establishment or maintenance of actin cytoskeleton polarity	Serine/threonine protein kinase of the the RAM signaling network	NCBITaxon:559292
+SGD	P54786	ZDS2	GO:0030010	establishment of cell polarity	Protein with a role in regulating Swe1p-dependent polarized growth	NCBITaxon:559292
+SGD	P53086	KIP3	GO:0000132	establishment of mitotic spindle orientation	Kinesin-related antiparallel sliding motor protein	NCBITaxon:559292
+SGD	P53086	KIP3	GO:0000132	establishment of mitotic spindle orientation	Kinesin-related antiparallel sliding motor protein	NCBITaxon:559292
+SGD	P53086	KIP3	GO:0000132	establishment of mitotic spindle orientation	Kinesin-related antiparallel sliding motor protein	NCBITaxon:559292
+SGD	P39083	RGA1	GO:0030010	establishment of cell polarity	GTPase-activating protein for polarity-establishment protein Cdc42p	NCBITaxon:559292
+SGD	Q07887	LDB18	GO:0000132	establishment of mitotic spindle orientation	Component of the dynactin complex	NCBITaxon:559292
+SGD	P23201	SPA2	GO:0007121	bipolar cellular bud site selection	Component of the polarisome	NCBITaxon:559292
+SGD	P23201	SPA2	GO:0030010	establishment of cell polarity	Component of the polarisome	NCBITaxon:559292
+SGD	P23201	SPA2	GO:0030010	establishment of cell polarity	Component of the polarisome	NCBITaxon:559292
+SGD	P85052	BUD25	GO:0000282	cellular bud site selection	Protein involved in bud-site selection	NCBITaxon:559292
+SGD	P40061	TSC11	GO:0030010	establishment of cell polarity	Subunit of TORC2 (Tor2p-Lst8p-Avo1-Avo2-Tsc11p-Bit61p)	NCBITaxon:559292
+SGD	P40061	TSC11	GO:0030950	establishment or maintenance of actin cytoskeleton polarity	Subunit of TORC2 (Tor2p-Lst8p-Avo1-Avo2-Tsc11p-Bit61p)	NCBITaxon:559292
+SGD	P40061	TSC11	GO:0030950	establishment or maintenance of actin cytoskeleton polarity	Subunit of TORC2 (Tor2p-Lst8p-Avo1-Avo2-Tsc11p-Bit61p)	NCBITaxon:559292
+SGD	P40460	NDC80	GO:0000132	establishment of mitotic spindle orientation	Component of the kinetochore-associated Ndc80 complex	NCBITaxon:559292
+SGD	P38928	AXL2	GO:0007120	axial cellular bud site selection	Integral plasma membrane protein	NCBITaxon:559292
+SGD	P40414	TPM2	GO:0030010	establishment of cell polarity	Minor isoform of tropomyosin	NCBITaxon:559292
+SGD	P53924	DMA2	GO:0000132	establishment of mitotic spindle orientation	Ubiquitin-protein ligase (E3)	NCBITaxon:559292
+SGD	P53924	DMA2	GO:0000132	establishment of mitotic spindle orientation	Ubiquitin-protein ligase (E3)	NCBITaxon:559292
+SGD	P06781	RHO2	GO:0030010	establishment of cell polarity	Non-essential small GTPase of the Rho/Rac family of Ras-like proteins	NCBITaxon:559292
+SGD	P39013	END3	GO:0007121	bipolar cellular bud site selection	EH domain-containing protein involved in endocytosis	NCBITaxon:559292
+SGD	P17536	TPM1	GO:0030010	establishment of cell polarity	Major isoform of tropomyosin	NCBITaxon:559292
+SGD	P53226	BUD9	GO:0000282	cellular bud site selection	Protein involved in bud-site selection	NCBITaxon:559292
+SGD	P53238	PEF1	GO:0007120	axial cellular bud site selection	Penta-EF-hand protein	NCBITaxon:559292
+SGD	P53238	PEF1	GO:0007121	bipolar cellular bud site selection	Penta-EF-hand protein	NCBITaxon:559292
+SGD	Q06160	SPH1	GO:0007121	bipolar cellular bud site selection	Protein involved in shmoo formation and bipolar bud site selection	NCBITaxon:559292
+SGD	P32458	CDC11	GO:0030011	maintenance of cell polarity	Component of the septin ring that is required for cytokinesis	NCBITaxon:559292
+SGD	P40531	GVP36	GO:0030950	establishment or maintenance of actin cytoskeleton polarity	BAR domain protein that localizes to early and late Golgi vesicles	NCBITaxon:559292
+SGD	P39988	BUD16	GO:0000282	cellular bud site selection	Putative pyridoxal kinase	NCBITaxon:559292
+SGD	Q04629	SWF1	GO:0030010	establishment of cell polarity	Palmitoyltransferase that acts on transmembrane proteins	NCBITaxon:559292
+SGD	P51862	ROM2	GO:0030010	establishment of cell polarity	Guanine nucleotide exchange factor (GEF) for Rho1p and Rho2p	NCBITaxon:559292
+SGD	Q08760	RAX1	GO:0000282	cellular bud site selection	Protein involved in bud site selection during bipolar budding	NCBITaxon:559292
+SGD	P41698	BUD8	GO:0000282	cellular bud site selection	Protein involved in bud-site selection	NCBITaxon:559292
+SGD	P13856	RSR1	GO:0007121	bipolar cellular bud site selection	GTP-binding protein of the Ras superfamily	NCBITaxon:559292
+SGD	P13856	RSR1	GO:0000282	cellular bud site selection	GTP-binding protein of the Ras superfamily	NCBITaxon:559292
+SGD	P13856	RSR1	GO:0007120	axial cellular bud site selection	GTP-binding protein of the Ras superfamily	NCBITaxon:559292
+SGD	P13856	RSR1	GO:0007120	axial cellular bud site selection	GTP-binding protein of the Ras superfamily	NCBITaxon:559292
+SGD	P13856	RSR1	GO:0007121	bipolar cellular bud site selection	GTP-binding protein of the Ras superfamily	NCBITaxon:559292
+SGD	Q12114	CHS5	GO:0000282	cellular bud site selection	Component of the exomer complex	NCBITaxon:559292
+SGD	P41697	BUD6	GO:0030010	establishment of cell polarity	Actin- and formin-interacting protein	NCBITaxon:559292
+SGD	P41697	BUD6	GO:0007121	bipolar cellular bud site selection	Actin- and formin-interacting protein	NCBITaxon:559292
+SGD	P41697	BUD6	GO:0007121	bipolar cellular bud site selection	Actin- and formin-interacting protein	NCBITaxon:559292
+SGD	P32457	CDC3	GO:0030011	maintenance of cell polarity	Component of the septin ring that is required for cytokinesis	NCBITaxon:559292
+SGD	P25337	BUD31	GO:0000282	cellular bud site selection	Component of the SF3b subcomplex of the U2 snRNP	NCBITaxon:559292
+SGD	P25635	PWP2	GO:0030010	establishment of cell polarity	Conserved 90S pre-ribosomal component	NCBITaxon:559292
+SGD	P25627	BUD23	GO:0000282	cellular bud site selection	Methyltransferase that methylates residue G1575 of 18S rRNA	NCBITaxon:559292
+SGD	P25300	BUD5	GO:0007121	bipolar cellular bud site selection	GTP/GDP exchange factor for Rsr1p (Bud1p)	NCBITaxon:559292
+SGD	P25300	BUD5	GO:0007120	axial cellular bud site selection	GTP/GDP exchange factor for Rsr1p (Bud1p)	NCBITaxon:559292
+SGD	P38312	ERV15	GO:0007120	axial cellular bud site selection	Protein involved in export of proteins from the endoplasmic reticulum	NCBITaxon:559292
+SGD	P38696	ARP1	GO:0000132	establishment of mitotic spindle orientation	Actin-related protein of the dynactin complex	NCBITaxon:559292
+SGD	P46947	BUD13	GO:0000282	cellular bud site selection	Subunit of the RES complex	NCBITaxon:559292
+SGD	Q12465	RAX2	GO:0000282	cellular bud site selection	N-glycosylated protein	NCBITaxon:559292
+SGD	Q12465	RAX2	GO:0000282	cellular bud site selection	N-glycosylated protein	NCBITaxon:559292
+SGD	Q08004	BUD20	GO:0000282	cellular bud site selection	C2H2-type zinc finger protein required for ribosome assembly	NCBITaxon:559292
+SGD	P47008	SFH5	GO:2000114	regulation of establishment of cell polarity	Non-classical phosphatidylinositol transfer protein (PITP)	NCBITaxon:559292
+SGD	P53323	BUD32	GO:0000282	cellular bud site selection	Protein kinase	NCBITaxon:559292
+SGD	P17157	PHO85	GO:0032878	regulation of establishment or maintenance of cell polarity	Cyclin-dependent kinase	NCBITaxon:559292
+SGD	P41809	HKR1	GO:0000282	cellular bud site selection	Mucin family member that functions as an osmosensor in the HOG pathway	NCBITaxon:559292
+SGD	P37370	VRP1	GO:0007121	bipolar cellular bud site selection	Verprolin, proline-rich actin-associated protein	NCBITaxon:559292
+SGD	P19524	MYO2	GO:0000132	establishment of mitotic spindle orientation	Type V myosin motor involved in actin-based transport of cargos	NCBITaxon:559292
+SGD	P19524	MYO2	GO:0000132	establishment of mitotic spindle orientation	Type V myosin motor involved in actin-based transport of cargos	NCBITaxon:559292
+SGD	Q08754	BUD7	GO:0000282	cellular bud site selection	Member of the ChAPs family (Chs5p-Arf1p-binding proteins)	NCBITaxon:559292
+SGD	Q06648	GIC2	GO:0030010	establishment of cell polarity	Redundant rho-like GTPase Cdc42p effector	NCBITaxon:559292
+SGD	P40485	SLM1	GO:0030950	establishment or maintenance of actin cytoskeleton polarity	Phosphoinositide PI4,5P(2) binding protein, forms a complex with Slm2p	NCBITaxon:559292
+SGD	P19073	CDC42	GO:0030010	establishment of cell polarity	Small rho-like GTPase	NCBITaxon:559292
+SGD	Q01389	BCK1	GO:0030010	establishment of cell polarity	MAPKKK acting in the protein kinase C signaling pathway	NCBITaxon:559292
+SGD	P38823	DMA1	GO:0000132	establishment of mitotic spindle orientation	Ubiquitin-protein ligase (E3)	NCBITaxon:559292
+SGD	P38823	DMA1	GO:0000132	establishment of mitotic spindle orientation	Ubiquitin-protein ligase (E3)	NCBITaxon:559292
+SGD	P32468	CDC12	GO:0030011	maintenance of cell polarity	Component of the septin ring that is required for cytokinesis	NCBITaxon:559292
+SGD	P25342	CDC10	GO:0030011	maintenance of cell polarity	Component of the septin ring, required for cytokinesis	NCBITaxon:559292
+SGD	P38785	GIC1	GO:0030010	establishment of cell polarity	Protein involved in initiation of budding and cellular polarization	NCBITaxon:559292
+SGD	P25558	BUD3	GO:0007120	axial cellular bud site selection	Guanine nucleotide exchange factor (GEF) for Cdc42p	NCBITaxon:559292
+SGD	P47041	BIT61	GO:0030950	establishment or maintenance of actin cytoskeleton polarity	Subunit of TORC2 membrane-associated complex	NCBITaxon:559292
+SGD	P38755	OSH7	GO:0030011	maintenance of cell polarity	Oxysterol-binding protein	NCBITaxon:559292
+SGD	P38713	OSH3	GO:0030011	maintenance of cell polarity	Member of an oxysterol-binding protein family	NCBITaxon:559292
+SGD	Q12451	OSH2	GO:0030011	maintenance of cell polarity	Member of an oxysterol-binding protein family with seven members	NCBITaxon:559292
+SGD	P54867	SLG1	GO:0030010	establishment of cell polarity	Sensor-transducer of the stress-activated PKC1-MPK1 kinase pathway	NCBITaxon:559292
+SGD	P54867	SLG1	GO:0030010	establishment of cell polarity	Sensor-transducer of the stress-activated PKC1-MPK1 kinase pathway	NCBITaxon:559292
+SGD	P53173	ERV14	GO:0007120	axial cellular bud site selection	COPII-coated vesicle protein	NCBITaxon:559292
+SGD	P41318	LST8	GO:0030950	establishment or maintenance of actin cytoskeleton polarity	Protein required for the transport of Gap1p	NCBITaxon:559292
+SGD	P36224	JNM1	GO:0000132	establishment of mitotic spindle orientation	Component of the yeast dynactin complex	NCBITaxon:559292
+SGD	P33420	NIP100	GO:0000132	establishment of mitotic spindle orientation	Large subunit of the dynactin complex	NCBITaxon:559292
+SGD	P60010	ACT1	GO:0000132	establishment of mitotic spindle orientation	Actin	NCBITaxon:559292
+SGD	P60010	ACT1	GO:0030010	establishment of cell polarity	Actin	NCBITaxon:559292
+SGD	P39011	BEM4	GO:0030010	establishment of cell polarity	Protein involved in establishment of cell polarity and bud emergence	NCBITaxon:559292
+SGD	P35844	KES1	GO:0030011	maintenance of cell polarity	One of seven members of the yeast oxysterol binding protein family	NCBITaxon:559292
+SGD	P32873	BEM3	GO:0030010	establishment of cell polarity	Rho GTPase activating protein (RhoGAP)	NCBITaxon:559292
+SGD	Q08236	AVO1	GO:0030950	establishment or maintenance of actin cytoskeleton polarity	Component of a membrane-bound complex containing the Tor2p kinase	NCBITaxon:559292
+SGD	Q08236	AVO1	GO:0030950	establishment or maintenance of actin cytoskeleton polarity	Component of a membrane-bound complex containing the Tor2p kinase	NCBITaxon:559292
+SGD	Q08231	THP1	GO:0000282	cellular bud site selection	Nuclear pore-associated protein	NCBITaxon:559292
+SGD	P50111	ZDS1	GO:0030010	establishment of cell polarity	Protein with a role in regulating Swe1p-dependent polarized growth	NCBITaxon:559292
+SGD	P50111	ZDS1	GO:0030010	establishment of cell polarity	Protein with a role in regulating Swe1p-dependent polarized growth	NCBITaxon:559292
+SGD	Q07657	SHS1	GO:0061163	endoplasmic reticulum polarization	Component of the septin ring that is required for cytokinesis	NCBITaxon:559292
+SGD	Q01649	CIK1	GO:0000132	establishment of mitotic spindle orientation	Kinesin-associated protein	NCBITaxon:559292
+SGD	Q12477	PCL9	GO:0032878	regulation of establishment or maintenance of cell polarity	Cyclin	NCBITaxon:559292
+SGD	Q12477	PCL9	GO:0032878	regulation of establishment or maintenance of cell polarity	Cyclin	NCBITaxon:559292
+SGD	P36166	PXL1	GO:0030011	maintenance of cell polarity	Protein that localizes to sites of polarized growth	NCBITaxon:559292
+SGD	Q00246	RHO4	GO:0030011	maintenance of cell polarity	Non-essential small GTPase	NCBITaxon:559292
+SGD	P36022	DYN1	GO:0000132	establishment of mitotic spindle orientation	Cytoplasmic heavy chain dynein	NCBITaxon:559292
+SGD	P36022	DYN1	GO:0000132	establishment of mitotic spindle orientation	Cytoplasmic heavy chain dynein	NCBITaxon:559292
+SGD	Q02201	OSH6	GO:0030011	maintenance of cell polarity	Member of an oxysterol-binding protein family	NCBITaxon:559292
+SGD	Q03691	ROT1	GO:0030950	establishment or maintenance of actin cytoskeleton polarity	Molecular chaperone involved in protein folding in ER	NCBITaxon:559292
+SGD	P53727	BUD17	GO:0000282	cellular bud site selection	Putative pyridoxal kinase	NCBITaxon:559292
+SGD	P25693	PCL2	GO:0032878	regulation of establishment or maintenance of cell polarity	Cyclin, interacts with cyclin-dependent kinase Pho85p	NCBITaxon:559292
+SGD	P25693	PCL2	GO:0032878	regulation of establishment or maintenance of cell polarity	Cyclin, interacts with cyclin-dependent kinase Pho85p	NCBITaxon:559292
+SGD	P39523	EPO1	GO:0061163	endoplasmic reticulum polarization	Protein involved in septin-ER tethering	NCBITaxon:559292
+SGD	Q04439	MYO5	GO:0007121	bipolar cellular bud site selection	One of two type I myosin motors	NCBITaxon:559292
+SGD	P32600	TOR2	GO:0030950	establishment or maintenance of actin cytoskeleton polarity	PIK-related protein kinase and rapamycin target	NCBITaxon:559292
+SGD	P38163	SRO77	GO:0030010	establishment of cell polarity	Protein with roles in exocytosis and cation homeostasis	NCBITaxon:559292
+SGD	Q00245	RHO3	GO:0030950	establishment or maintenance of actin cytoskeleton polarity	Non-essential small GTPase of the Rho/Rac family of Ras-like proteins	NCBITaxon:559292
+SGD	Q00245	RHO3	GO:0030950	establishment or maintenance of actin cytoskeleton polarity	Non-essential small GTPase of the Rho/Rac family of Ras-like proteins	NCBITaxon:559292
+SGD	P47136	BUD4	GO:0007120	axial cellular bud site selection	Anillin-like protein involved in bud-site selection	NCBITaxon:559292
+SGD	P40851	AXL1	GO:0007120	axial cellular bud site selection	Haploid specific endoprotease of a-factor mating pheromone	NCBITaxon:559292
+SGD	P39946	PAC1	GO:0000132	establishment of mitotic spindle orientation	Involved in nuclear migration, part of the dynein/dynactin pathway	NCBITaxon:559292
+SGD	P35843	HES1	GO:0030011	maintenance of cell polarity	Protein implicated in the regulation of ergosterol biosynthesis	NCBITaxon:559292
+SGD	P21339	MSB1	GO:0030010	establishment of cell polarity	Protein of unknown function	NCBITaxon:559292
+SGD	P32334	MSB2	GO:0030010	establishment of cell polarity	Mucin family member involved in various signaling pathways	NCBITaxon:559292
+SGD	P32334	MSB2	GO:0030010	establishment of cell polarity	Mucin family member involved in various signaling pathways	NCBITaxon:559292
+SGD	P32521	PAN1	GO:0007120	axial cellular bud site selection	Part of actin cytoskeleton-regulatory complex Pan1p-Sla1p-End3p	NCBITaxon:559292
+SGD	P32521	PAN1	GO:0007121	bipolar cellular bud site selection	Part of actin cytoskeleton-regulatory complex Pan1p-Sla1p-End3p	NCBITaxon:559292
+SGD	Q12038	SRO7	GO:0030010	establishment of cell polarity	Effector of Rab GTPase Sec4p	NCBITaxon:559292
+SGD	Q99222	AFI1	GO:0000282	cellular bud site selection	Arf3p polarization-specific docking factor	NCBITaxon:559292
+SGD	P40994	ARF3	GO:0000282	cellular bud site selection	Glucose-repressible ADP-ribosylation factor	NCBITaxon:559292
+SGD	P18898	CDC43	GO:0030010	establishment of cell polarity	Beta subunit of geranylgeranyltransferase type I	NCBITaxon:559292
+SGD	P35845	SWH1	GO:0030011	maintenance of cell polarity	Protein similar to mammalian oxysterol-binding protein	NCBITaxon:559292
+SGD	Q12675	DNF2	GO:0007163	establishment or maintenance of cell polarity	Aminophospholipid translocase (flippase)	NCBITaxon:559292
+SGD	P11433	CDC24	GO:0000282	cellular bud site selection	Guanine nucleotide exchange factor (GEF) for Cdc42p	NCBITaxon:559292
+SGD	P43563	MOB2	GO:0007163	establishment or maintenance of cell polarity	Activator of Cbk1p kinase	NCBITaxon:559292
+PomBase	O74315	amo1	GO:0071963	establishment or maintenance of cell polarity regulating cell shape	nuclear rim protein Amo1	NCBITaxon:4896
+PomBase	O74315	amo1	GO:0030951	establishment or maintenance of microtubule cytoskeleton polarity	nuclear rim protein Amo1	NCBITaxon:4896
+PomBase	P50527	shk1	GO:0030950	establishment or maintenance of actin cytoskeleton polarity	PAK-related kinase Shk1	NCBITaxon:4896
+PomBase	P50527	shk1	GO:0061161	positive regulation of establishment of bipolar cell polarity regulating cell shape	PAK-related kinase Shk1	NCBITaxon:4896
+PomBase	P50527	shk1	GO:0061161	positive regulation of establishment of bipolar cell polarity regulating cell shape	PAK-related kinase Shk1	NCBITaxon:4896
+PomBase	P50527	shk1	GO:0061246	establishment or maintenance of bipolar cell polarity regulating cell shape	PAK-related kinase Shk1	NCBITaxon:4896
+PomBase	P40995	scd1	GO:2000769	regulation of establishment or maintenance of cell polarity regulating cell shape	RhoGEF Scd1	NCBITaxon:4896
+PomBase	O94532	for3	GO:0071963	establishment or maintenance of cell polarity regulating cell shape	formin For3	NCBITaxon:4896
+PomBase	Q01112	cdc42	GO:0030950	establishment or maintenance of actin cytoskeleton polarity	Rho family GTPase Cdc42	NCBITaxon:4896
+PomBase	Q01112	cdc42	GO:2000769	regulation of establishment or maintenance of cell polarity regulating cell shape	Rho family GTPase Cdc42	NCBITaxon:4896
+PomBase	Q01112	cdc42	GO:2000769	regulation of establishment or maintenance of cell polarity regulating cell shape	Rho family GTPase Cdc42	NCBITaxon:4896
+PomBase	P87061	tea1	GO:2000771	positive regulation of establishment or maintenance of cell polarity regulating cell shape	cell end marker Tea1	NCBITaxon:4896
+PomBase	P87061	tea1	GO:0071963	establishment or maintenance of cell polarity regulating cell shape	cell end marker Tea1	NCBITaxon:4896
+PomBase	O14239	rax2	GO:0061161	positive regulation of establishment of bipolar cell polarity regulating cell shape	cell polarity factor Rax2	NCBITaxon:4896
+PomBase	Q1MTQ1	tea2	GO:0071963	establishment or maintenance of cell polarity regulating cell shape	kinesin-like protein Tea2	NCBITaxon:4896
+PomBase	O75011	nak1	GO:0030950	establishment or maintenance of actin cytoskeleton polarity	PAK-related kinase Nak1	NCBITaxon:4896
+PomBase	O75011	nak1	GO:2000100	regulation of establishment or maintenance of bipolar cell polarity regulating cell shape	PAK-related kinase Nak1	NCBITaxon:4896
+PomBase	O75011	nak1	GO:0061246	establishment or maintenance of bipolar cell polarity regulating cell shape	PAK-related kinase Nak1	NCBITaxon:4896
+PomBase	O75011	nak1	GO:2000100	regulation of establishment or maintenance of bipolar cell polarity regulating cell shape	PAK-related kinase Nak1	NCBITaxon:4896
+PomBase	O94534	alp14	GO:0071963	establishment or maintenance of cell polarity regulating cell shape	TOG/XMAP14 family protein Alp14	NCBITaxon:4896
+PomBase	P04689	atb2	GO:0071963	establishment or maintenance of cell polarity regulating cell shape	tubulin alpha 2	NCBITaxon:4896
+PomBase	O59945	fim1	GO:0071963	establishment or maintenance of cell polarity regulating cell shape	fimbrin	NCBITaxon:4896
+PomBase	Q9Y7J4	arc3	GO:0071963	establishment or maintenance of cell polarity regulating cell shape	ARP2/3 actin-organizing complex subunit Arc21	NCBITaxon:4896
+PomBase	P78963	skb1	GO:2000100	regulation of establishment or maintenance of bipolar cell polarity regulating cell shape	type II protein arginine N-methyltransferase Skb1	NCBITaxon:4896
+PomBase	P78963	skb1	GO:0061246	establishment or maintenance of bipolar cell polarity regulating cell shape	type II protein arginine N-methyltransferase Skb1	NCBITaxon:4896
+PomBase	Q09697	rga8	GO:0030950	establishment or maintenance of actin cytoskeleton polarity	Rho-type GTPase activating protein Rga8	NCBITaxon:4896
+PomBase	O13735	bud6	GO:0071963	establishment or maintenance of cell polarity regulating cell shape	actin interacting protein 3 homolog Bud6	NCBITaxon:4896
+PomBase	P36614	ppe1	GO:0071963	establishment or maintenance of cell polarity regulating cell shape	serine/threonine protein phosphatase Ppe1	NCBITaxon:4896
+PomBase	O13601	rsp1	GO:0071963	establishment or maintenance of cell polarity regulating cell shape	random septum position protein Rsp1	NCBITaxon:4896
+PomBase	Q9Y705	alp4	GO:0071963	establishment or maintenance of cell polarity regulating cell shape	gamma tubulin complex Spc97/GCP2 subunit Alp4	NCBITaxon:4896
+PomBase	Q9Y7Z8	myo1	GO:0071963	establishment or maintenance of cell polarity regulating cell shape	myosin type I	NCBITaxon:4896
+PomBase	Q9P6L5	end4	GO:0030950	establishment or maintenance of actin cytoskeleton polarity	Huntingtin-interacting protein homolog	NCBITaxon:4896
+PomBase	P40996	scd2	GO:2000769	regulation of establishment or maintenance of cell polarity regulating cell shape	scaffold protein Scd2	NCBITaxon:4896
+PomBase	P40996	scd2	GO:2000769	regulation of establishment or maintenance of cell polarity regulating cell shape	scaffold protein Scd2	NCBITaxon:4896
+PomBase	O14248	tea3	GO:0061160	regulation of establishment of bipolar cell polarity regulating cell shape	cell end marker Tea3	NCBITaxon:4896
+PomBase	O74352	hob1	GO:0071963	establishment or maintenance of cell polarity regulating cell shape	BAR adaptor protein Hob1	NCBITaxon:4896
+PomBase	Q9P7Q8	pmo25	GO:2000100	regulation of establishment or maintenance of bipolar cell polarity regulating cell shape	mo25 family protein Pmo25	NCBITaxon:4896
+PomBase	Q9USU1	efc25	GO:0071963	establishment or maintenance of cell polarity regulating cell shape	Ras1 guanyl-nucleotide exchange factor Efc25	NCBITaxon:4896
+PomBase	Q9HDV6	mor2	GO:2000769	regulation of establishment or maintenance of cell polarity regulating cell shape	morphogenesis protein Mor2	NCBITaxon:4896
+PomBase	Q9HDV6	mor2	GO:2000100	regulation of establishment or maintenance of bipolar cell polarity regulating cell shape	morphogenesis protein Mor2	NCBITaxon:4896
+PomBase	P08647	ras1	GO:2000769	regulation of establishment or maintenance of cell polarity regulating cell shape	GTPase Ras1	NCBITaxon:4896
+PomBase	Q9URY2	alp7	GO:0071963	establishment or maintenance of cell polarity regulating cell shape	centrosomal transforming acidic coiled-coil (TACC) protein ortholog Alp7	NCBITaxon:4896
+PomBase	Q9URY2	alp7	GO:0000132	establishment of mitotic spindle orientation	centrosomal transforming acidic coiled-coil (TACC) protein ortholog Alp7	NCBITaxon:4896
+PomBase	Q9P377	bgs3	GO:2000100	regulation of establishment or maintenance of bipolar cell polarity regulating cell shape	1,3-beta-glucan synthase subunit Bgs3	NCBITaxon:4896
+PomBase	Q10408	sro7	GO:0030010	establishment of cell polarity	Lgl family protein Sro7 (predicted)	NCBITaxon:4896
+PomBase	Q9USQ2	alp6	GO:0071963	establishment or maintenance of cell polarity regulating cell shape	gamma tubulin complex Spc98/GCP3 subunit Alp6	NCBITaxon:4896
+PomBase	P36583	pck2	GO:2000769	regulation of establishment or maintenance of cell polarity regulating cell shape	protein kinase C (PKC)-like Pck2	NCBITaxon:4896
+PomBase	O94630	arp1	GO:0000132	establishment of mitotic spindle orientation	centractin family actin-like protein Arp1 (predicted)	NCBITaxon:4896
+PomBase	O60132	tea4	GO:0030950	establishment or maintenance of actin cytoskeleton polarity	tip elongation aberrant protein Tea4	NCBITaxon:4896
+PomBase	O60132	tea4	GO:0071963	establishment or maintenance of cell polarity regulating cell shape	tip elongation aberrant protein Tea4	NCBITaxon:4896
+PomBase	O60132	tea4	GO:0071963	establishment or maintenance of cell polarity regulating cell shape	tip elongation aberrant protein Tea4	NCBITaxon:4896
+PomBase	O60132	tea4	GO:2000784	positive regulation of establishment of cell polarity regulating cell shape	tip elongation aberrant protein Tea4	NCBITaxon:4896
+PomBase	O74558	mob2	GO:2000100	regulation of establishment or maintenance of bipolar cell polarity regulating cell shape	protein kinase activator Mob2	NCBITaxon:4896
+PomBase	Q09914	rho1	GO:0030950	establishment or maintenance of actin cytoskeleton polarity	Rho family GTPase Rho1	NCBITaxon:4896
+PomBase	Q09914	rho1	GO:2000769	regulation of establishment or maintenance of cell polarity regulating cell shape	Rho family GTPase Rho1	NCBITaxon:4896
+PomBase	O13928	rho3	GO:0071963	establishment or maintenance of cell polarity regulating cell shape	Rho family GTPase Rho3	NCBITaxon:4896
+PomBase	P40231	cka1	GO:0071963	establishment or maintenance of cell polarity regulating cell shape	serine/threonine protein kinase Cka1	NCBITaxon:4896
+PomBase	P40231	cka1	GO:0061246	establishment or maintenance of bipolar cell polarity regulating cell shape	serine/threonine protein kinase Cka1	NCBITaxon:4896
+PomBase	O36027	wsp1	GO:0071963	establishment or maintenance of cell polarity regulating cell shape	WASp homolog	NCBITaxon:4896
+PomBase	Q9P3A7	cdc48	GO:0061166	establishment of endoplasmic reticulum localization involved in endoplasmic reticulum polarization at cell division site	AAA family ATPase involved in ubiquitin-mediated protein degradation Cdc48	NCBITaxon:4896
+PomBase	Q9UR17	nrf1	GO:2000769	regulation of establishment or maintenance of cell polarity regulating cell shape	GTPase regulator Nrf1	NCBITaxon:4896
+PomBase	O74360	rga4	GO:2000784	positive regulation of establishment of cell polarity regulating cell shape	Rho-type GTPase activating protein Rga4	NCBITaxon:4896
+PomBase	Q10133	rho2	GO:0030950	establishment or maintenance of actin cytoskeleton polarity	Rho family GTPase Rho2	NCBITaxon:4896
+PomBase	Q10133	rho2	GO:0071963	establishment or maintenance of cell polarity regulating cell shape	Rho family GTPase Rho2	NCBITaxon:4896
+PomBase	Q09690	pom1	GO:2000769	regulation of establishment or maintenance of cell polarity regulating cell shape	DYRK family protein kinase Pom1	NCBITaxon:4896
+PomBase	O94674	O94674	GO:0030010	establishment of cell polarity	Arf3/6 docking factor (predicted)	NCBITaxon:4896
+PomBase	Q10197	alp1	GO:0071963	establishment or maintenance of cell polarity regulating cell shape	tubulin specific chaperone cofactor D, Alp1	NCBITaxon:4896
+PomBase	O94477	myo52	GO:0071963	establishment or maintenance of cell polarity regulating cell shape	myosin type V	NCBITaxon:4896
+PomBase	O94447	slm1	GO:0030950	establishment or maintenance of actin cytoskeleton polarity	cytoskeletal signaling protein Slm1 (predicted)	NCBITaxon:4896
+PomBase	P13681	dis2	GO:2000784	positive regulation of establishment of cell polarity regulating cell shape	serine/threonine protein phosphatase PP1 subfamily, Dis2	NCBITaxon:4896
+PomBase	O13953	alp13	GO:0071963	establishment or maintenance of cell polarity regulating cell shape	MRG family Clr6 histone deacetylase complex subunit Alp13	NCBITaxon:4896
+PomBase	Q9Y703	alp31	GO:0030951	establishment or maintenance of microtubule cytoskeleton polarity	tubulin specific chaperone cofactor A, Alp31	NCBITaxon:4896
+PomBase	Q9P7S8	Q9P7S8	GO:0030010	establishment of cell polarity	regulator of G-protein signaling (RGS) domain (predicted)	NCBITaxon:4896
+PomBase	O59740	mod5	GO:2000769	regulation of establishment or maintenance of cell polarity regulating cell shape	Tea1 anchoring protein Mod5	NCBITaxon:4896
+PomBase	Q9US03	klp2	GO:0030951	establishment or maintenance of microtubule cytoskeleton polarity	minus-end directed microtubule motor kinesin-14, Klp2	NCBITaxon:4896
+PomBase	P05219	nda3	GO:0071963	establishment or maintenance of cell polarity regulating cell shape	tubulin beta Nda3	NCBITaxon:4896
+PomBase	Q9UT08	paa1	GO:0030952	establishment or maintenance of cytoskeleton polarity	protein phosphatase regulatory subunit Paa1	NCBITaxon:4896
+PomBase	O42869	spa2	GO:0071963	establishment or maintenance of cell polarity regulating cell shape	cell polarity protein Spa2	NCBITaxon:4896
+PomBase	O42869	spa2	GO:0030010	establishment of cell polarity	cell polarity protein Spa2	NCBITaxon:4896
+PomBase	Q09898	sid2	GO:0061167	maintenance of endoplasmic reticulum location involved in endoplasmic reticulum polarization at cell division site	NDR kinase Sid2	NCBITaxon:4896
+PomBase	P10989	act1	GO:0071963	establishment or maintenance of cell polarity regulating cell shape	actin Act1	NCBITaxon:4896
+PomBase	P79065	tip1	GO:0071963	establishment or maintenance of cell polarity regulating cell shape	CLIP170 family protein Tip1	NCBITaxon:4896
+PomBase	P79065	tip1	GO:0030010	establishment of cell polarity	CLIP170 family protein Tip1	NCBITaxon:4896
+PomBase	Q9USP4	mug1	GO:0000132	establishment of mitotic spindle orientation	dynactin complex subunit, dynamitin (predicted)	NCBITaxon:4896
+PomBase	Q09763	gef1	GO:2000100	regulation of establishment or maintenance of bipolar cell polarity regulating cell shape	Cdc42 RhoGEF Gef1	NCBITaxon:4896
+PomBase	Q09763	gef1	GO:2000100	regulation of establishment or maintenance of bipolar cell polarity regulating cell shape	Cdc42 RhoGEF Gef1	NCBITaxon:4896
+PomBase	Q09763	gef1	GO:2000100	regulation of establishment or maintenance of bipolar cell polarity regulating cell shape	Cdc42 RhoGEF Gef1	NCBITaxon:4896
+PomBase	Q09763	gef1	GO:2000784	positive regulation of establishment of cell polarity regulating cell shape	Cdc42 RhoGEF Gef1	NCBITaxon:4896
+PomBase	P23880	sds21	GO:2000784	positive regulation of establishment of cell polarity regulating cell shape	serine/threonine protein phosphatase PP1 subfamily, Sds21	NCBITaxon:4896
+PomBase	P22987	kin1	GO:0030950	establishment or maintenance of actin cytoskeleton polarity	microtubule affinity-regulating kinase Kin1	NCBITaxon:4896
+PomBase	P22987	kin1	GO:0071963	establishment or maintenance of cell polarity regulating cell shape	microtubule affinity-regulating kinase Kin1	NCBITaxon:4896
+PomBase	P22987	kin1	GO:0071963	establishment or maintenance of cell polarity regulating cell shape	microtubule affinity-regulating kinase Kin1	NCBITaxon:4896
+PomBase	Q09822	cdc15	GO:0061166	establishment of endoplasmic reticulum localization involved in endoplasmic reticulum polarization at cell division site	extended Fer/CIP4 (EFC) domain protein Cdc15	NCBITaxon:4896
+PomBase	O94294	sog2	GO:0061161	positive regulation of establishment of bipolar cell polarity regulating cell shape	leucine-rich repeat protein Lrp1	NCBITaxon:4896
+PomBase	O13310	orb6	GO:2000100	regulation of establishment or maintenance of bipolar cell polarity regulating cell shape	serine/threonine protein kinase Orb6	NCBITaxon:4896
+PomBase	O13310	orb6	GO:2000100	regulation of establishment or maintenance of bipolar cell polarity regulating cell shape	serine/threonine protein kinase Orb6	NCBITaxon:4896
+PomBase	O13310	orb6	GO:2000100	regulation of establishment or maintenance of bipolar cell polarity regulating cell shape	serine/threonine protein kinase Orb6	NCBITaxon:4896
+PomBase	O13310	orb6	GO:0061246	establishment or maintenance of bipolar cell polarity regulating cell shape	serine/threonine protein kinase Orb6	NCBITaxon:4896
+PomBase	O13310	orb6	GO:0030950	establishment or maintenance of actin cytoskeleton polarity	serine/threonine protein kinase Orb6	NCBITaxon:4896
+PomBase	O13310	orb6	GO:2000100	regulation of establishment or maintenance of bipolar cell polarity regulating cell shape	serine/threonine protein kinase Orb6	NCBITaxon:4896
+PomBase	Q9US60	klp3	GO:0071963	establishment or maintenance of cell polarity regulating cell shape	kinesin-like protein Klp3	NCBITaxon:4896
+PomBase	Q10059	cdc12	GO:0061164	transitional endoplasmic reticulum polarization at cell division site	formin Cdc12	NCBITaxon:4896
+PomBase	Q10408	sro7	GO:0030010	establishment of cell polarity		NCBITaxon:4896
+PomBase	Q09743	ste20	GO:0030010	establishment of cell polarity		NCBITaxon:4896
+PomBase	Q09743	ste20	GO:0030950	establishment or maintenance of actin cytoskeleton polarity		NCBITaxon:4896

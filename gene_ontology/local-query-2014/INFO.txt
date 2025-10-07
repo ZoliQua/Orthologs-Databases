@@ -1,0 +1,35 @@
+
+NAME: GeneOntology Database
+TYPE: GeneOntology
+VERSION: different
+SOURCE: ftp://ftp.ebi.ac.uk/pub/databases/intact/current/psimitab
+UPDATED: 10/06/2014
+
+S.cerevisiae
+============
+filename: go_slim_mapping.tab
+source: http://downloads.yeastgenome.org/curation/literature/go_slim_mapping.tab
+
+S.pombe
+=======
+filename:gene_association.gz
+source: http://cvsweb.geneontology.org/cgi-bin/cvsweb.cgi/go/gene-associations/gene_association.pombase.gz?rev=HEAD
+
+A.thaliana
+==========
+filename: ATH_GO_GOSLIM.txt
+source: ftp://ftp.arabidopsis.org/home/tair/Ontologies/Gene_Ontology/ATH_GO_GOSLIM.txt
+
+H.sapiens
+=========
+filename: gene_association.goa_human.gz
+source: http://cvsweb.geneontology.org/cgi-bin/cvsweb.cgi/go/gene-associations/gene_association.goa_human.gz?rev=HEAD
+
+D.melanogaster
+==============
+filename: gene_association.goa_human.gz
+source: http://cvsweb.geneontology.org/cgi-bin/cvsweb.cgi/go/gene-associations/gene_association.fb.gz?rev=HEAD
+
+
+Script used the merged files.
+While the another source is from “biomart” mapping folder.
