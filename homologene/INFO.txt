@@ -1,0 +1,11 @@
+
+NAME: HOMOLOGENE
+TYPE: ORTHOLOGS
+VERSION: build 68
+SOURCE: ftp://ftp.ncbi.nih.gov/pub/HomoloGene/
+UPDATED: 16/02/2015
+
+UNIPROT MAPPING UPDATED on 16/02/2015
+
+DOWNLOADED: homologene.data then renamed to homologene.data.txt
+

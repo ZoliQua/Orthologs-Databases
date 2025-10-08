@@ -1,0 +1,11 @@
+MAPPING QUERY
+
+ENTREZ id to UNIPROT id with UniProt.org
+22,275 out of 22,469 identifiers mapped to 28,705 identifiers in the target data set
+ROWS: 29.083 rows
+
+
+2nd Round to DR & CE
+22303 out of 28472 Entrez Gene (GeneID) identifiers were successfully mapped to 26625 UniProtKB IDs.
+You mapped from Entrez Gene (GeneID) to UniProtKB.
+Click here to download the 6169 unmapped identifiers.
