@@ -1,0 +1,28 @@
+
+NAME: INPARANOID
+TYPE: ORTHOLOGS
+VERSION: version 8.0
+SOURCE: http://inparanoid.sbc.su.se/download/current/Orthologs/
+UPDATED: 11/06/2014
+
+11 FILES DOWNLOADED:
+
+all were .tgz files then I extracted them, and I renamed the “sqltable.” ones to *.txt files.
+
+AT-SC-SP-DM-HS all orthologs
+
+AT-DM	sqltable.A.thaliana-D.melanogaster.txt
+AT-HS	sqltable.A.thaliana-H.sapiens.txt
+AT-SC	sqltable.A.thaliana-S.cerevisiae.txt
+AT-SP	sqltable.A.thaliana-S.pombe.txt
+DM-HS	sqltable.D.melanogaster-H.sapiens.txt
+DM-SC	sqltable.D.melanogaster-S.cerevisiae.txt
+DM-SC	sqltable.D.melanogaster-S.pombe.txt
+HS-SC	sqltable.H.sapiens-S.cerevisiae.txt
+HS-SP	sqltable.H.sapiens-S.pombe.txt
+SC-SP	sqltable.S.cerevisiae-S.pombe.txt
+
+HS & NC orthologs
+
+HS-NC	sqltable.H.sapiens-N.crassa.txt
+
