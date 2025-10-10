@@ -1,0 +1,8 @@
+
+NAME: intAct DATABASE
+TYPE: INTERACTIONS
+VERSION: 27-07-2014
+SOURCE: ftp://ftp.ebi.ac.uk/pub/databases/intact/current/psimitab
+UPDATED: 11/08/2014
+
+DOWNLOADED: intact.zip >> EXTRACTED to intact.txt from current version.
