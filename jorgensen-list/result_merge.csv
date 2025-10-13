@@ -1,0 +1,489 @@
+YAL010C;P18409;E851223;MDM10;n/a;haploid-smaller;Known mitochondrial function;JORGENSEN
+YAL016W;P31383;E851217;TPD3;n/a;haploid-larger;Cell cycle (including DNA metabolism and microtubule dynamics);JORGENSEN
+YAL021C;P31384;E851212;CCR4;DAB hyper responsive;haploid-larger;RNA Pol II transcription complexes;JORGENSEN
+YAL035W;P39730;E851196;FUN12;n/a;haploid-larger;Translation and ribosome biogenesis;JORGENSEN
+YAL040C;P13365;E851191;CLN3;DAB intermed responsive;haploid-larger;Cell cycle (including DNA metabolism and microtubule dynamics);JORGENSEN
+YAL041W;P11433;E851190;CDC24;n/a;diploid-smaller;Other function;JORGENSEN
+YAL047C;P39723;E851250;SPC72;n/a;haploid-larger;Cell cycle (including DNA metabolism and microtubule dynamics);JORGENSEN
+YBL006C;P38210;E852277;n/a;DAB responsive;haploid-larger;0% 1N DNA content;JORGENSEN
+YBL024W;P38205;E852257;NCL1;DAB responsive;haploid-larger;Translation and ribosome biogenesis;JORGENSEN
+YBL039C;P28274;E852241;URA7;DAB responsive;haploid-larger;Vesicular trafficking (including ER, Vacoule and Golgi function);JORGENSEN
+YBL051C;P34217;E852229;n/a;n/a;haploid-larger;Unknown function;JORGENSEN
+YGL070C;P27999;E852810;RPB9;DAB responsive;haploid-larger;RNA Pol II transcription complexes;JORGENSEN
+YBL058W;P34223;E852222;SHP1;n/a;haploid-larger;Vesicular trafficking (including ER, Vacoule and Golgi function);JORGENSEN
+YBL072C;P0CX39;E852206,E856839;RPS8A;NAM Hyper responsive;haploid-smaller;Ribosomal subunits;JORGENSEN
+YBL087C;P0CX41;E852191,E856853;RPL17A;NAM unresponsive;haploid-smaller;Ribosomal subunits;JORGENSEN
+YBL093C;P25046;E852184;ROX3;n/a;haploid-larger;RNA Pol II transcription complexes;JORGENSEN
+YBL094C;P38173;NONE;n/a;DAB responsive;haploid-larger;Unknown function;JORGENSEN
+YBL099W;P07251;E852177;ATP1;NAM Intermed responsive;haploid-smaller;Known mitochondrial function;JORGENSEN
+YBL105C;P24583;E852169;PKC1;n/a;diploid-larger;Other function;JORGENSEN
+YBR022W;P38218;E852310;n/a;DAB responsive;haploid-larger;Vesicular trafficking (including ER, Vacoule and Golgi function);JORGENSEN
+YBR037C;P23833;E852325;SCO1;NAM Intermed responsive;haploid-smaller;Known mitochondrial function;JORGENSEN
+YBR078W;P38248;E852370;ECM33;n/a;haploid-larger;Vesicular trafficking (including ER, Vacoule and Golgi function);JORGENSEN
+YBR081C;P35177;E852373;SPT7;n/a;haploid-larger;RNA Pol II transcription complexes;JORGENSEN
+YBR084C;P0CX82,P0CX83;E852254,E852379;RPL19A;NAM unresponsive;haploid-smaller;Ribosomal subunits;JORGENSEN
+YBR085W;P18238;E852380;AAC3;DAB responsive;haploid-larger;0% 1N DNA content;JORGENSEN
+YBR091C;P32830;E852388;MRS5;n/a;diploid-smaller;Other function;JORGENSEN
+YBR093C;P00635;E852390;PHO5;NAM responsive;haploid-smaller;Other function;JORGENSEN
+YBR112C;P14922;E852410;CYC8;n/a;haploid-larger;Vesicular trafficking (including ER, Vacoule and Golgi function);JORGENSEN
+YBR122C;P36531;E852419;MRPL36;n/a;haploid-larger;Vesicular trafficking (including ER, Vacoule and Golgi function);JORGENSEN
+YBR126C;Q00764;E852423;TPS1;NAM Intermed responsive;haploid-smaller;Glucose signaling;JORGENSEN
+YBR132C;P38090;E852429;AGP2;NAM responsive;haploid-smaller;DNG Glicerol but MIT function;JORGENSEN
+YBR154C;P20434;E852451;RPB5;n/a;diploid-smaller;Other function;JORGENSEN
+YBR171W;P33754;E852469;SEC66;DAB hyper responsive;haploid-larger;Vesicular trafficking (including ER, Vacoule and Golgi function);JORGENSEN
+YBR179C;P38297;E852477;FZO1;NAM Hyper responsive;haploid-smaller;Known mitochondrial function;JORGENSEN
+YBR181C;P0CX38;E852479,E856015;RPS6B;NAM Intermed responsive;haploid-smaller;Ribosomal subunits;JORGENSEN
+YBR190W;P38303;NONE;YBR190W;n/a;diploid-smaller;Unknown function;JORGENSEN
+YBR196C;Q3E820,Q3E778;E1466447,E1466448;PGI1;n/a;diploid-larger;Glycolysis;JORGENSEN
+YBR200W;P29366;E852499;BEM1;DAB hyper responsive;haploid-larger;Actin cytoskeleton;JORGENSEN
+YBR202W;P38132;E852501;CDC47;n/a;diploid-larger;Other function;JORGENSEN
+YBR251W;P33759;E852553;MRPS5;NAM responsive;haploid-smaller;Known mitochondrial function;JORGENSEN
+YBR266C;P38343;NONE;n/a;NAM Intermed responsive;haploid-smaller;Unknown function;JORGENSEN
+YBR268W;P36532;E852571;MRPL37;NAM Hyper responsive;haploid-smaller;Known mitochondrial function;JORGENSEN
+YBR277C;P38350;NONE;n/a;n/a;haploid-larger;Unknown function;JORGENSEN
+YBR278W;P27344;E852580;DPB3;DAB responsive;haploid-larger;Cell cycle (including DNA metabolism and microtubule dynamics);JORGENSEN
+YBR279W;P38351;E852582;PAF1;n/a;haploid-larger;0% 1N DNA content;JORGENSEN
+YBR289W;P18480;E852592;SNF5;DAB hyper responsive;haploid-larger;RNA Pol II transcription complexes;JORGENSEN
+YCL005W;P25587;E850351;n/a;DAB responsive;haploid-larger;0% 1N DNA content;JORGENSEN
+YCL016C;P25559;E850344;DCC1;DAB responsive;haploid-larger;Cell cycle (including DNA metabolism and microtubule dynamics);JORGENSEN
+YCL058C;P25585;E850299;FYV5;n/a;haploid-smaller;Unknown function;JORGENSEN
+YCL060C;NONE ;NONE;MRC1;n/a;haploid-larger;Unknown function;JORGENSEN
+YCL061C;P25588;E850297;n/a;DAB hyper responsive;haploid-larger;Actin cytoskeleton;JORGENSEN
+YCR002C;P25342;E850358;CDC10;DAB unresponsive;haploid-larger;0% 1N DNA content;JORGENSEN
+YCR004C;P25349;E850360;YCP4;NAM responsive;haploid-smaller;DNG Glicerol but MIT function;JORGENSEN
+YCR009C;P25343;E850367;RVS161;DAB intermed responsive;haploid-larger;Actin cytoskeleton;JORGENSEN
+YCR020W;Q9URQ5;E850384;HTL1;DAB intermed responsive;haploid-larger;0% 1N DNA content;JORGENSEN
+YCR024C;P25345;E850388;PMP1;DAB responsive;haploid-larger;Vesicular trafficking (including ER, Vacoule and Golgi function);JORGENSEN
+YCR025C;P25352;NONE;n/a;DAB responsive;haploid-larger;Unknown function;JORGENSEN
+YCR026C;P25353;E850391;n/a;DAB unresponsive;haploid-larger;Unknown function;JORGENSEN
+YCR027C;P25378;E850392;RSG1;DAB responsive;haploid-larger;Vesicular trafficking (including ER, Vacoule and Golgi function);JORGENSEN
+YCR028C;P25621;E850394;RIM1;NAM responsive;haploid-smaller;Known mitochondrial function;JORGENSEN
+YCR035C;P25359;E850401;RRP43;n/a;diploid-larger;Ribosome biogenesis;JORGENSEN
+YCR045C;P25381;E850412;n/a;DAB responsive;haploid-larger;Unknown function;JORGENSEN
+YCR050C;P25630;E850417;n/a;DAB responsive;haploid-larger;Unknown function;JORGENSEN
+YCR052W;P25632;E850419;RSC6;n/a;diploid-larger;RNA Pol II transcription;JORGENSEN
+YCR061W;P25639;E850425;n/a;NAM responsive;haploid-larger;Unknown function;JORGENSEN
+YCR062W;P25639;E850425;n/a;n/a;haploid-smaller;Unknown function;JORGENSEN
+YCR063W;P25337;E850427;BUD31;DAB unresponsive;haploid-larger;Unknown function;JORGENSEN
+YCR065W;P25364;E850429;HCM1;DAB responsive;haploid-larger;Vesicular trafficking (including ER, Vacoule and Golgi function);JORGENSEN
+YCR087C;P37263;E850449;n/a;DAB responsive;haploid-larger;Unknown function;JORGENSEN
+YCR087W;P25652;NONE;n/a;DAB intermed responsive;haploid-larger;Unknown function;JORGENSEN
+YCR094W;P25656;E850456;CDC50;DAB responsive;haploid-larger;Cell cycle (including DNA metabolism and microtubule dynamics);JORGENSEN
+YDL007W;P40327;E851557;RPT2;n/a;diploid-larger;26S proteasome subunits;JORGENSEN
+YDL014W;P15646;E851548;NOP1;n/a;diploid-smaller;Ribosome biogenesis;JORGENSEN
+YDL021W;Q12008;E851541;GPM2;DAB responsive;haploid-larger;0% 1N DNA content;JORGENSEN
+YDL032W;Q12281;NONE;n/a;n/a;haploid-larger;Unknown function;JORGENSEN
+YDL049C;P50112;E851511;KNH1;NAM responsive;haploid-smaller;DNG Glicerol but MIT function;JORGENSEN
+YDL057W;Q07379;E851502;n/a;NAM responsive;haploid-smaller;DNG Glicerol but MIT function;JORGENSEN
+YDL061C;P41058;E851498;RPS29B;NAM unresponsive;haploid-smaller;Ribosomal subunits;JORGENSEN
+YDL062W;Q07410;NONE;n/a;NAM Intermed responsive;haploid-smaller;DNG Glicerol but MIT function;JORGENSEN
+YDL063C;Q07395;E851497;n/a;NAM Intermed responsive;haploid-smaller;DNG Glicerol but MIT function;JORGENSEN
+YDL074C;Q07457;E851485;BRE1;DAB responsive;haploid-larger;Cell cycle (including DNA metabolism and microtubule dynamics);JORGENSEN
+YDL075W;P0C2H8;E851484;RPL31A;NAM unresponsive;haploid-smaller;Ribosomal subunits;JORGENSEN
+YDL082W;Q12690;E851477;RPL13A;NAM unresponsive;haploid-smaller;Ribosomal subunits;JORGENSEN
+YDL083C;P0CX51,P0CX52;E851476,E855174;RPS16B;NAM responsive;haploid-smaller;Ribosomal subunits;JORGENSEN
+YDL135C;Q12434;E851420;RDI1;n/a;haploid-smaller;DNG Glicerol but MIT function;JORGENSEN
+YDL136W;P0CX85;E851336,E851419;RPL35B;NAM unresponsive;haploid-smaller;Ribosomal subunits;JORGENSEN
+YDR027C;Q12071;E851591;LUV1;NAM responsive;haploid-smaller;Other function;JORGENSEN
+YDR060W;Q12176;E851632;MAK21;n/a;diploid-smaller;Ribosome biogenesis;JORGENSEN
+YDR064W;P05756;E851636;RPS13;n/a;diploid-smaller;Ribosomal subunits;JORGENSEN
+YDR065W;Q12167;E851637;n/a;NAM responsive;haploid-smaller;DNG Glicerol but MIT function;JORGENSEN
+YDR075W;P32345;E851647;PPH3;DAB responsive;haploid-larger;Vesicular trafficking (including ER, Vacoule and Golgi function);JORGENSEN
+YDR081C;P32896;E851654;PDC2;n/a;diploid-larger;Glycolysis;JORGENSEN
+YDR083W;P38961;E851656;RRP8;NAM Intermed responsive;haploid-smaller;Ribosome biogenesis;JORGENSEN
+YDR101C;Q03862;E851678;n/a;NAM Intermed responsive;haploid-smaller;Unknown function;JORGENSEN
+YDR115W;Q04598;E851692;n/a;NAM responsive;haploid-smaller;Ribosomal subunits;JORGENSEN
+YDR138W;P17629;E851716;HPR1;n/a;haploid-larger;0% 1N DNA content;JORGENSEN
+YDR140W;Q03920;E851718;FYV9;NAM Intermed responsive;haploid-smaller;Unknown function;JORGENSEN
+YDR156W;P50106;E851734;RPA14;NAM Intermed responsive;haploid-smaller;Ribosome biogenesis;JORGENSEN
+YDR159W;P46674;E851737;SAC3;DAB intermed responsive;haploid-larger;Actin cytoskeleton;JORGENSEN
+YDR195W;P42073;E851776;REF2;DAB unresponsive;haploid-larger;Vesicular trafficking (including ER, Vacoule and Golgi function);JORGENSEN
+YDR226W;P07170;E851812;ADK1;n/a;haploid-larger;Vesicular trafficking (including ER, Vacoule and Golgi function);JORGENSEN
+YDR245W;P50108;E851832;MNN10;DAB unresponsive;haploid-larger;Vesicular trafficking (including ER, Vacoule and Golgi function);JORGENSEN
+YDR264C;P39010;E851857;AKR1;DAB responsive;haploid-larger;Vesicular trafficking (including ER, Vacoule and Golgi function);JORGENSEN
+YDR300C;P32264;E851894;PRO1;DAB intermed responsive;haploid-larger;0% 1N DNA content;JORGENSEN
+YDR337W;P21771;E851937;MRPS28;NAM Hyper responsive;haploid-smaller;Known mitochondrial function;JORGENSEN
+YDR347W;P10662;E851948;MRP1;NAM responsive;haploid-smaller;Known mitochondrial function;JORGENSEN
+YDR359C;Q06337;E851962;VID21;DAB responsive;haploid-larger;Unknown function;JORGENSEN
+YDR364C;P40968;E851968;CDC40;n/a;haploid-larger;Cell cycle (including DNA metabolism and microtubule dynamics);JORGENSEN
+YDR377W;Q06405;E851983;ATP17;NAM responsive;haploid-smaller;Known mitochondrial function;JORGENSEN
+YDR378C;Q06406;E851984;LSM6;n/a;haploid-larger;Vesicular trafficking (including ER, Vacoule and Golgi function);JORGENSEN
+YDR382W;P02400;E851990;RPP2B;NAM unresponsive;haploid-smaller;Ribosomal subunits;JORGENSEN
+YDR404C;P34087;E852013;RPB7;n/a;diploid-larger;RNA Pol II transcription;JORGENSEN
+YDR405W;P32387;E852014;MRP20;NAM Hyper responsive;haploid-smaller;Known mitochondrial function;JORGENSEN
+YDR417C;P87267;NONE;n/a;NAM Intermed responsive;haploid-smaller;Unknown function;JORGENSEN
+YDR433W;P87269;NONE;KRE22;n/a;haploid-larger;Unknown function;JORGENSEN
+YDR450W;P0CX55;E852061,E854982;RPS18A;NAM Intermed responsive;haploid-smaller;Ribosomal subunits;JORGENSEN
+YDR470C;Q03327;E852081;n/a;NAM Intermed responsive;haploid-smaller;DNG Glicerol but MIT function;JORGENSEN
+YDR500C;P51402;E852111;RPL37B;NAM unresponsive;haploid-smaller;Ribosomal subunits;JORGENSEN
+YDR518W;P32474;E852130;EUG1;NAM responsive;haploid-smaller;DNG Glicerol but MIT function;JORGENSEN
+YDR526C;P87274;NONE;YDR526C;n/a;diploid-larger;Unknown function;JORGENSEN
+YDR531W;Q04430;E852144;YDR531W;n/a;diploid-smaller;Unknown function;JORGENSEN
+YDR532C;Q04431;E852145;KRE28;DAB responsive;haploid-larger;Unknown function;JORGENSEN
+YEL036C;P32629;E856675;ANP1;DAB unresponsive;haploid-larger;Vesicular trafficking (including ER, Vacoule and Golgi function);JORGENSEN
+YEL044W;P32617;E856667;n/a;DAB unresponsive;haploid-larger;0% 1N DNA content;JORGENSEN
+YEL050C;P32611;E856660;RML2;NAM responsive;haploid-smaller;Ribosomal subunits;JORGENSEN
+YEL054C;P0CX53;E852026,E856656;RPL15B;n/a;haploid-smaller;Ribosomal subunits;JORGENSEN
+YEL061C;P27895;E856648;CIN8;DAB hyper responsive;haploid-larger;Cell cycle (including DNA metabolism and microtubule dynamics);JORGENSEN
+YER014C;P85052;E856735;n/a;n/a;haploid-smaller;Unknown function;JORGENSEN
+YER020W;P10823;E856741;GPA2;NAM Intermed responsive;haploid-smaller;Glucose signaling;JORGENSEN
+YER037W;P40025;E856759;PHM8;DAB hyper responsive;haploid-larger;Vesicular trafficking (including ER, Vacoule and Golgi function);JORGENSEN
+YER068W;P34909;E856799;MOT2;DAB responsive;haploid-larger;RNA Pol II transcription complexes;JORGENSEN
+YER070W;P21524;E856801;RNR1;n/a;haploid-larger;Cell cycle (including DNA metabolism and microtubule dynamics);JORGENSEN
+YER087W;P39965;E856820;n/a;NAM responsive;haploid-smaller;Translation;JORGENSEN
+YER103W;P22202;E856840;SSA4;NAM Intermed responsive;haploid-smaller;DNG Glicerol but MIT function;JORGENSEN
+YER111C;P25302;E856847;SWI4;DAB unresponsive;haploid-larger;Cell cycle (including DNA metabolism and microtubule dynamics);JORGENSEN
+YER116C;P40072;E856852;SLX8;DAB hyper responsive;haploid-larger;Unknown function;JORGENSEN
+YER122C;P38682;E856859;GLO3;NAM responsive;haploid-smaller;DNG Glicerol but MIT function;JORGENSEN
+YER125W;P39940;E856862;RSP5;n/a;diploid-larger;Other function;JORGENSEN
+YER151C;Q01477;E856895;UBP3;DAB hyper responsive;haploid-larger;Vesicular trafficking (including ER, Vacoule and Golgi function);JORGENSEN
+YER154W;P39952;E856898;OXA1;NAM responsive;haploid-smaller;Known mitochondrial function;JORGENSEN
+YER155C;P39960;E856899;BEM2;DAB unresponsive;haploid-larger;Actin cytoskeleton;JORGENSEN
+YER167W;P33306;E856914;BCK2;DAB responsive;haploid-larger;Cell cycle (including DNA metabolism and microtubule dynamics);JORGENSEN
+YFL001W;P31115;E850550;DEG1;DAB responsive;haploid-larger;Vesicular trafficking (including ER, Vacoule and Golgi function);JORGENSEN
+YFL039C;P60010;E850504;ACT1;n/a;diploid-larger;Other function;JORGENSEN
+YFR001W;P43586;E850551;LOC1;n/a;haploid-smaller;Ribosome biogenesis;JORGENSEN
+YFR004W;P43588;E850554;RPN11;n/a;diploid-larger;26S proteasome subunits;JORGENSEN
+YFR019W;P34756;E850574;FAB1;DAB intermed responsive;haploid-larger;Vesicular trafficking (including ER, Vacoule and Golgi function);JORGENSEN
+YFR036W;P14724;E850597;CDC26;DAB responsive;haploid-larger;Cell cycle (including DNA metabolism and microtubule dynamics);JORGENSEN
+YFR052W;P32496;E850613;RPN12;n/a;diploid-larger;26S proteasome subunits;JORGENSEN
+YGL003C;P53197;E852881;CDH1;NAM Hyper responsive;haploid-smaller;Known cell cycle regulators;JORGENSEN
+YGL016W;P32767;E852868;PDR6;NAM Hyper responsive;haploid-smaller;Unknown function;JORGENSEN
+YGL030W;P14120;E852853;RPL30;n/a;diploid-smaller;Ribosomal subunits;JORGENSEN
+YGL033W;P53187;E852850;HOP2;DAB hyper responsive;haploid-larger;0% 1N DNA content;JORGENSEN
+YGL047W;P53178;E852835;YGL047W;n/a;diploid-smaller;Unknown function;JORGENSEN
+YGL071W;P22149;E852809;RCS1;NAM responsive;haploid-smaller;Known cell cycle regulators;JORGENSEN
+YGL076C;P05737;E852804;RPL17A;NAM Intermed responsive;haploid-smaller;Ribosomal subunits;JORGENSEN
+YGL078C;P20447;E852802;DBP3;NAM Intermed responsive;haploid-smaller;Ribosomal subunits;JORGENSEN
+YGL097W;P21827;E852782;SRM1;n/a;diploid-larger;Other function;JORGENSEN
+YGL107C;P53140;E852771;n/a;NAM responsive;haploid-smaller;DNG Glicerol but MIT function;JORGENSEN
+YGL129C;Q01163;E852748;n/a;NAM Intermed responsive;haploid-smaller;DNG Glicerol but MIT function;JORGENSEN
+YGL135W;P0CX44;E852742,E855881;RPL1B;NAM responsive;haploid-smaller;Ribosomal subunits;JORGENSEN
+YGL143C;P30775;E852734;MRF1;NAM responsive;haploid-smaller;Known mitochondrial function;JORGENSEN
+YGL173C;P22147;E852702;KEM1;DAB unresponsive;haploid-larger;Vesicular trafficking (including ER, Vacoule and Golgi function);JORGENSEN
+YGL214W;P53087;NONE;n/a;n/a;haploid-larger;Unknown function;JORGENSEN
+YGL218W;P53084;NONE;n/a;n/a;haploid-smaller;DNG Glicerol but MIT function;JORGENSEN
+YGL220W;P53082;E852652;n/a;NAM Hyper responsive;haploid-smaller;DNG Glicerol but MIT function;JORGENSEN
+YGL246C;P53063;E852646;n/a;n/a;haploid-smaller;DNG Glicerol but MIT function;JORGENSEN
+YGL253W;P04807;E852639;HXK2;NAM Intermed responsive;haploid-smaller;Glucose signaling;JORGENSEN
+YGR006W;P33411;E852889;PRP18;n/a;haploid-larger;Vesicular trafficking (including ER, Vacoule and Golgi function);JORGENSEN
+YGR036C;P53223;E852924;CWH8;DAB hyper responsive;haploid-larger;Vesicular trafficking (including ER, Vacoule and Golgi function);JORGENSEN
+YGR056W;P53236;E852947;RSC1;DAB unresponsive;haploid-larger;RNA Pol II transcription complexes;JORGENSEN
+YGR063C;P32914;E852955;SPT4;DAB responsive;haploid-larger;RNA Pol II transcription complexes;JORGENSEN
+YGR064W;P53240;NONE;n/a;NAM responsive;haploid-smaller;Unknown function;JORGENSEN
+YGR078C;P48363;E852969;PAC10;DAB responsive;haploid-larger;Cell cycle (including DNA metabolism and microtubule dynamics);JORGENSEN
+YGR092W;P22204;E852984;DBF2;n/a;haploid-larger;Cell cycle (including DNA metabolism and microtubule dynamics);JORGENSEN
+YGR102C;P53260;E852994;n/a;NAM responsive;haploid-smaller;DNG Glicerol but MIT function;JORGENSEN
+YGR104C;P32585;E852996;SRB5;n/a;haploid-larger;RNA Pol II transcription complexes;JORGENSEN
+YGR111W;P53265;E853008;n/a;NAM responsive;haploid-smaller;Unknown function;JORGENSEN
+YGR115C;P53269;NONE;YGR115C;n/a;diploid-larger;Unknown function;JORGENSEN
+YGR150C;P48237;E853053;n/a;NAM Hyper responsive;haploid-smaller;DNG Glicerol but MIT function;JORGENSEN
+YGR160W;P53288;NONE;FYV13;NAM unresponsive;haploid-smaller;Unknown function;JORGENSEN
+YGR165W;P53292;E853075;n/a;NAM Hyper responsive;haploid-smaller;DNG Glicerol but MIT function;JORGENSEN
+YGR167W;P17891;E853077;CLC1;DAB responsive;haploid-larger;0% 1N DNA content;JORGENSEN
+YGR171C;P22438;E853081;MSM1;NAM responsive;haploid-smaller;Translation;JORGENSEN
+YGR180C;P49723;E853091;RNR4;n/a;haploid-larger;Cell cycle (including DNA metabolism and microtubule dynamics);JORGENSEN
+YGR214W;P32905;E853128;RPS0A;NAM Intermed responsive;haploid-smaller;Ribosomal subunits;JORGENSEN
+YGR219W;P53307;NONE;n/a;NAM responsive;haploid-smaller;DNG Glicerol but MIT function;JORGENSEN
+YGR220C;P31334;E853135;MRPL9;NAM responsive;haploid-smaller;Known mitochondrial function;JORGENSEN
+YGR262C;P53323;E853178;BUD32;n/a;haploid-larger;Unknown function;JORGENSEN
+YGR265W;P53325;NONE;YGR265W;n/a;diploid-larger;Unknown function;JORGENSEN
+YGR285C;P32527;E853202;ZUO1;NAM unresponsive;haploid-smaller;Translation;JORGENSEN
+YHL011C;P38689;E856375;PRS3;n/a;haploid-smaller;Other function;JORGENSEN
+YHR001W;P38755;E856389;QCR10;NAM Hyper responsive;haploid-smaller;Known mitochondrial function;JORGENSEN
+YHR009C;P38758;E856400;n/a;DAB responsive;haploid-larger;Unknown function;JORGENSEN
+YHR011W;P38705;E856402;DIA4;NAM responsive;haploid-smaller;Translation;JORGENSEN
+YHR021C;P38711;E856415;RPS27B;n/a;haploid-larger;Translation and ribosome biogenesis;JORGENSEN
+YHR034C;P38768;E856429;n/a;NAM unresponsive;haploid-smaller;Unknown function;JORGENSEN
+YHR064C;P38788;E856461;SSZ1;NAM Intermed responsive;haploid-smaller;Translation;JORGENSEN
+YHR066W;P38789;E856463;SSF1;NAM Intermed responsive;haploid-smaller;Ribosome biogenesis;JORGENSEN
+YHR091C;P38714;E856491;MSR1;NAM Hyper responsive;haploid-smaller;Known mitochondrial function;JORGENSEN
+YHR143W;P38844;E856546;RPC10;n/a;diploid-larger;Ribosome biogenesis;JORGENSEN
+YHR147C;P32904;E856552;MRPL6;NAM Hyper responsive;haploid-smaller;Known mitochondrial function;JORGENSEN
+YHR158C;P38853;E856563;KEL1;NAM unresponsive;haploid-smaller;Other function;JORGENSEN
+YHR205W;P11792;E856612;SCH9;NAM responsive;haploid-smaller;Other function;JORGENSEN
+YIL004C;P22804;E854813;BET1;n/a;diploid-larger;Other function;JORGENSEN
+YIL009W;P39002;E854808;FAA3;DAB intermed responsive;haploid-larger;Vesicular trafficking (including ER, Vacoule and Golgi function);JORGENSEN
+YIL011W;P40552;E854804;n/a;DAB responsive;haploid-larger;Unknown function;JORGENSEN
+YIL018W;P0CX46;E850590,E854794;RPL2B;NAM Hyper responsive;haploid-smaller;Ribosomal subunits;JORGENSEN
+YIL034C;P13517;E854777;CAP2;DAB responsive;haploid-larger;Actin cytoskeleton;JORGENSEN
+YIL040W;P40532;E854771;n/a;DAB hyper responsive;haploid-larger;Unknown function;JORGENSEN
+YIL047C;P40528;E854764;SYG1;DAB responsive;haploid-larger;Vesicular trafficking (including ER, Vacoule and Golgi function);JORGENSEN
+YIL054W;P40524;E854757;n/a;DAB responsive;haploid-larger;Unknown function;JORGENSEN
+YIL110W;P40481;E854696;n/a;NAM Intermed responsive;haploid-smaller;Unknown function;JORGENSEN
+YIL121W;P40474;E854685;n/a;DAB responsive;haploid-larger;Unknown function;JORGENSEN
+YIL125W;P20967;E854681;KGD1;DAB responsive;haploid-larger;0% 1N DNA content;JORGENSEN
+YIL133C;P26784;E854673;RPL16A;NAM Intermed responsive;haploid-smaller;Ribosomal subunits;JORGENSEN
+YIL154C;P32351;E854652;IMP2';n/a;haploid-larger;Vesicular trafficking (including ER, Vacoule and Golgi function);JORGENSEN
+YIR026C;Q02256;E854844;YVH1;NAM unresponsive;haploid-smaller;Other function;JORGENSEN
+YJL006C;P46962;E853450;CTK2;DAB responsive;haploid-larger;0% 1N DNA content;JORGENSEN
+YJL029C;P47061;E853423;VPS53;DAB responsive;haploid-larger;0% 1N DNA content;JORGENSEN
+YJL046W;P47051;E853401;n/a;NAM responsive;haploid-smaller;DNG Glicerol but MIT function;JORGENSEN
+YJL063C;P22353;E853382;MRPL8;NAM Hyper responsive;haploid-smaller;Known mitochondrial function;JORGENSEN
+YJL080C;P06105;E853365;SCP160;DAB unresponsive;haploid-larger;0% 1N DNA content;JORGENSEN
+YJL086C;P47028;NONE;YJL086C;n/a;diploid-larger;Unknown function;JORGENSEN
+YJL091C;P47026;E853354;YJL091C;n/a;diploid-larger;Unknown function;JORGENSEN
+YJL127C;P35208;E853315;SPT10;n/a;haploid-larger;RNA Pol II transcription complexes;JORGENSEN
+YJL136C;Q3E754;E853305;RPS21B;DAB unresponsive;haploid-larger;Translation and ribosome biogenesis;JORGENSEN
+YJL140W;P20433;E853301;RPB4;n/a;haploid-larger;RNA Pol II transcription complexes;JORGENSEN
+YJL180C;P22135;E853259;ATP12;NAM unresponsive;haploid-smaller;Known mitochondrial function;JORGENSEN
+YJL187C;P32944;E853252;SWE1;NAM Hyper responsive;haploid-smaller;Known cell cycle regulators;JORGENSEN
+YJL188C;O94143;NONE;n/a;NAM unresponsive;haploid-smaller;Unknown function;JORGENSEN
+YJL204C;P39531;E853226;RCY1;DAB unresponsive;haploid-larger;Vesicular trafficking (including ER, Vacoule and Golgi function);JORGENSEN
+YJL209W;P07252;E853221;CBP1;NAM Hyper responsive;haploid-smaller;Known mitochondrial function;JORGENSEN
+YJR018W;P47091;NONE;n/a;DAB unresponsive;haploid-larger;0% 1N DNA content;JORGENSEN
+YJR054W;P47114;E853514;n/a;DAB responsive;haploid-larger;Unknown function;JORGENSEN
+YJR055W;P46973;E853516;HIT1;DAB intermed responsive;haploid-larger;Unknown function;JORGENSEN
+YJR059W;P47116;E853522;PTK2;NAM Intermed responsive;haploid-smaller;Unknown function;JORGENSEN
+YJR074W;P47123;E853537;MOG1;DAB hyper responsive;haploid-larger;Vesicular trafficking (including ER, Vacoule and Golgi function);JORGENSEN
+YJR075W;P47124;E853538;HOC1;DAB unresponsive;haploid-larger;Vesicular trafficking (including ER, Vacoule and Golgi function);JORGENSEN
+YJR113C;P47150;E853578;n/a;NAM responsive;haploid-smaller;DNG Glicerol but MIT function;JORGENSEN
+YJR144W;P32787;E853609;MGM101;NAM responsive;haploid-smaller;Known mitochondrial function;JORGENSEN
+YJR145C;P0CX35;E853610,E856610;RPS4A;n/a;haploid-larger;Translation and ribosome biogenesis;JORGENSEN
+YKL009W;P33201;E853860;MRT4;NAM Intermed responsive;haploid-smaller;Other function;JORGENSEN
+YKL023W;P36103;E853845;n/a;DAB hyper responsive;haploid-larger;Unknown function;JORGENSEN
+YKL053W;P35733;NONE;n/a;DAB responsive;haploid-larger;Unknown function;JORGENSEN
+YKL054C;P35732;E853811;VID31;DAB unresponsive;haploid-larger;Vesicular trafficking (including ER, Vacoule and Golgi function);JORGENSEN
+YKL101W;P34244;E853760;HSL1;DAB intermed responsive;haploid-larger;Cell cycle (including DNA metabolism and microtubule dynamics);JORGENSEN
+YKL109W;P14064;E853751;HAP4;NAM Intermed responsive;haploid-smaller;DNG Glicerol but MIT function;JORGENSEN
+YKL138C;P14063;E853720;MRPL31;NAM responsive;haploid-smaller;Known mitochondrial function;JORGENSEN
+YKL143W;P34078;E853714;LTV1;NAM Hyper responsive;haploid-smaller;Unknown function;JORGENSEN
+YKL165C;P36051;E853690;MCD4;n/a;diploid-larger;Other function;JORGENSEN
+YKL169C;P36050;NONE;n/a;NAM Hyper responsive;haploid-smaller;DNG Glicerol but MIT function;JORGENSEN
+YKL170W;P35996;E853684;MRPL38;NAM responsive;haploid-smaller;Known mitochondrial function;JORGENSEN
+YKL180W;P05740;E853674;RPL17A;n/a;diploid-smaller;Ribosomal subunits;JORGENSEN
+YKL204W;P36041;E853631;EAP1;DAB hyper responsive;haploid-larger;Translation and ribosome biogenesis;JORGENSEN
+YKR006C;Q02204;E853875;MRPL13;NAM responsive;haploid-smaller;Known mitochondrial function;JORGENSEN
+YKR020W;P36116;E853890;n/a;n/a;haploid-smaller;Unknown function;JORGENSEN
+YKR024C;P36120;E853894;DBP7;n/a;haploid-larger;Translation and ribosome biogenesis;JORGENSEN
+YKR055W;Q00246;E853929;RHO4;DAB responsive;haploid-larger;Actin cytoskeleton;JORGENSEN
+YKR057W;P0C0V8;E853931;RPS21A;NAM Intermed responsive;haploid-smaller;Ribosomal subunits;JORGENSEN
+YLL002W;Q07794;E850658;KIM2;DAB intermed responsive;haploid-larger;Unknown function;JORGENSEN
+YLL006W;P41800;E850654;MMM1;NAM responsive;haploid-smaller;Known mitochondrial function;JORGENSEN
+YLL044W;Q07880;NONE;n/a;NAM responsive;haploid-smaller;Unknown function;JORGENSEN
+YLL045C;P29453;E850682;RPL4B;NAM Intermed responsive;haploid-smaller;Ribosomal subunits;JORGENSEN
+YLR009W;Q07915;E850695;RLP24;n/a;diploid-smaller;Ribosome biogenesis;JORGENSEN
+YLR029C;P05748;E850716;RPL15A;n/a;diploid-smaller;Ribosomal subunits;JORGENSEN
+YLR032W;P32849;E850719;RAD5;DAB responsive;haploid-larger;Cell cycle (including DNA metabolism and microtubule dynamics);JORGENSEN
+YLR048W;P46654;E850737;RPS0B;NAM Intermed responsive;haploid-smaller;Ribosomal subunits;JORGENSEN
+YLR068W;Q12247;E850757;FYV7;NAM Intermed responsive;haploid-smaller;Unknown function;JORGENSEN
+YLR069C;P25039;E850758;MEF1;NAM Hyper responsive;haploid-smaller;Known mitochondrial function;JORGENSEN
+YLR074C;Q08004;E850763;n/a;NAM Intermed responsive;haploid-smaller;Unknown function;JORGENSEN
+YLR114C;Q12500;E850805;n/a;NAM Hyper responsive;haploid-smaller;DNG Glicerol but MIT function;JORGENSEN
+YLR131C;P21192;E850822;ACE2;DAB unresponsive;haploid-larger;Cell cycle (including DNA metabolism and microtubule dynamics);JORGENSEN
+YLR148W;P27801;E850840;PEP3;NAM responsive;haploid-smaller;DNG Glicerol but MIT function;JORGENSEN
+YLR181C;Q06263;E850878;n/a;DAB responsive;haploid-larger;Cell cycle (including DNA metabolism and microtubule dynamics);JORGENSEN
+YLR182W;P09959;E850879;SWI6;DAB unresponsive;haploid-larger;Cell cycle (including DNA metabolism and microtubule dynamics);JORGENSEN
+YLR184W;Q06267;NONE;n/a;NAM Intermed responsive;haploid-smaller;Unknown function;JORGENSEN
+YLR185W;P49166;E850882;RPL37A;NAM unresponsive;haploid-smaller;Ribosomal subunits;JORGENSEN
+YDL191W;P0CX84;E851336,E851419;RPL35A;NAM unresponsive;haploid-smaller;Ribosomal subunits;JORGENSEN
+YLR200W;P52553;E850897;YKE2;DAB intermed responsive;haploid-larger;0% 1N DNA content;JORGENSEN
+YLR204W;P32344;E850901;QRI5;NAM Intermed responsive;haploid-smaller;DNG Glicerol but MIT function;JORGENSEN
+YLR212C;P53378;E850909;TUB4;n/a;diploid-larger;gamma tubulin;JORGENSEN
+YLR226W;Q05949;E850923;BUR2;DAB unresponsive;haploid-larger;Vesicular trafficking (including ER, Vacoule and Golgi function);JORGENSEN
+YLR233C;P17214;E850934;EST1;DAB responsive;haploid-larger;Cell cycle (including DNA metabolism and microtubule dynamics);JORGENSEN
+YLR240W;P22543;E850941;VPS34;DAB unresponsive;haploid-larger;Vesicular trafficking (including ER, Vacoule and Golgi function);JORGENSEN
+YLR244C;Q01662;E850945;MAP1;NAM Intermed responsive;haploid-smaller;Translation;JORGENSEN
+YLR260W;Q06147;E850964;n/a;NAM Hyper responsive;haploid-smaller;DNG Glicerol but MIT function;JORGENSEN
+YLR264W;P0C0X0;E850969;RPS33B;NAM responsive;haploid-smaller;Ribosomal subunits;JORGENSEN
+YLR268W;P22214;E850973;SEC22;DAB responsive;haploid-larger;Vesicular trafficking (including ER, Vacoule and Golgi function);JORGENSEN
+YLR288C;Q02574;E850995;MEC3;NAM responsive;haploid-smaller;DNG Glicerol but MIT function;JORGENSEN
+YLR293C;P32835;E851000;GSP1;n/a;diploid-larger;Other function;JORGENSEN
+YLR295C;Q12349;E851002;ATP14;NAM Intermed responsive;haploid-smaller;Known mitochondrial function;JORGENSEN
+YLR312W;P36523;E851022;MRPL15;NAM Hyper responsive;haploid-smaller;Known mitochondrial function;JORGENSEN
+YLR318W;Q06163;E851028;EST2;DAB unresponsive;haploid-larger;Cell cycle (including DNA metabolism and microtubule dynamics);JORGENSEN
+YLR320W;Q06164;E851030;n/a;DAB responsive;haploid-larger;Unknown function;JORGENSEN
+YLR322W;O13554;NONE;n/a;n/a;haploid-larger;0% 1N DNA content;JORGENSEN
+YLR337C;P37370;E851051;VRP1;DAB unresponsive;haploid-larger;Actin cytoskeleton;JORGENSEN
+YLR338W;O94084;NONE;KRE21;DAB unresponsive;haploid-larger;Unknown function;JORGENSEN
+YLR357W;Q06488;E851071;RSC2;DAB unresponsive;haploid-larger;RNA Pol II transcription complexes;JORGENSEN
+YLR358C;O13565;E851072;n/a;n/a;haploid-larger;RNA Pol II transcription complexes;JORGENSEN
+YLR382C;P11325;E851098;NAM2;NAM Hyper responsive;haploid-smaller;Known mitochondrial function;JORGENSEN
+YLR386W;Q06708;E851102;n/a;DAB unresponsive;haploid-larger;Unknown function;JORGENSEN
+YLR399C;P35817;E851115;BDF1;DAB unresponsive;haploid-larger;0% 1N DNA content;JORGENSEN
+YLR402W;Q06057;NONE;n/a;NAM Intermed responsive;haploid-smaller;Unknown function;JORGENSEN
+YLR403W;P32432;E851119;SFP1;NAM responsive;haploid-smaller;Unknown function;JORGENSEN
+YLR418C;Q06697;E851136;CDC73;DAB unresponsive;haploid-larger;RNA Pol II transcription complexes;JORGENSEN
+YLR422W;Q06409;E851141;n/a;DAB hyper responsive;haploid-larger;Unknown function;JORGENSEN
+YLR423C;Q06410;E851142;APG17;DAB unresponsive;haploid-larger;Vesicular trafficking (including ER, Vacoule and Golgi function);JORGENSEN
+YLR452C;P11972;E851173;SST2;DAB responsive;haploid-larger;Vesicular trafficking (including ER, Vacoule and Golgi function);JORGENSEN
+YML014W;P49957;E854994;n/a;DAB responsive;haploid-larger;Unknown function;JORGENSEN
+YML061C;P07271;E854941;PIF1;NAM Hyper responsive;haploid-smaller;Known mitochondrial function;JORGENSEN
+YML063W;P23248;E854939;RPS1B;NAM unresponsive;haploid-smaller;Ribosomal subunits;JORGENSEN
+YML088W;Q04511;E854886;n/a;NAM Intermed responsive;haploid-smaller;DNG Glicerol but MIT function;JORGENSEN
+YML094W;Q04493;E854879;GIM5;DAB responsive;haploid-larger;Cell cycle (including DNA metabolism and microtubule dynamics);JORGENSEN
+YML112W;P46963;E854928;CTK3;n/a;haploid-larger;RNA Pol II transcription complexes;JORGENSEN
+YML122C;Q03207;NONE;n/a;NAM responsive;haploid-smaller;Unknown function;JORGENSEN
+YMR014W;Q04347;E855028;n/a;DAB intermed responsive;haploid-larger;0% 1N DNA content;JORGENSEN
+YMR021C;P35192;E855035;MAC1;NAM responsive;haploid-smaller;DNG Glicerol but MIT function;JORGENSEN
+YMR024W;P36516;E855039;MRPL3;n/a;haploid-smaller;Known mitochondrial function;JORGENSEN
+YMR032W;Q05080;E855048;HOF1;DAB unresponsive;haploid-larger;Cell cycle (including DNA metabolism and microtubule dynamics);JORGENSEN
+YMR060C;P50110;E855082;TOM37;NAM Intermed responsive;haploid-smaller;Known mitochondrial function;JORGENSEN
+YMR091C;P32832;E855116;NPL6;DAB unresponsive;haploid-larger;0% 1N DNA content;JORGENSEN
+YMR097C;Q03151;E855122;n/a;NAM responsive;haploid-smaller;DNG Glicerol but MIT function;JORGENSEN
+YMR116C;P38011;E855143;ASC1;n/a;haploid-larger;Translation and ribosome biogenesis;JORGENSEN
+YMR121C;P54780;E855150;RPL15B;NAM responsive;haploid-larger;Translation and ribosome biogenesis;JORGENSEN
+YMR158W;Q03799;E855190;n/a;NAM Hyper responsive;haploid-smaller;DNG Glicerol but MIT function;JORGENSEN
+YMR198W;Q01649;E855238;CIK1;DAB intermed responsive;haploid-larger;Cell cycle (including DNA metabolism and microtubule dynamics);JORGENSEN
+YMR216C;Q03656;E855256;SKY1;NAM Intermed responsive;haploid-smaller;Other function;JORGENSEN
+YMR242C;P0CX23;E854489,E855283;RPL18A;NAM Hyper responsive;haploid-smaller;Ribosomal subunits;JORGENSEN
+YMR256C;P10174;E855298;COX7;NAM responsive;haploid-smaller;Known mitochondrial function;JORGENSEN
+YMR257C;P08468;E855299;PET111;NAM responsive;haploid-smaller;Known mitochondrial function;JORGENSEN
+YMR269W;Q03525;E855311;n/a;NAM Intermed responsive;haploid-smaller;Unknown function;JORGENSEN
+YMR275C;P48524;E855318;BUL1;DAB intermed responsive;haploid-larger;Vesicular trafficking (including ER, Vacoule and Golgi function);JORGENSEN
+YMR282C;P22136;E855325;ATP13;NAM Hyper responsive;haploid-smaller;Known mitochondrial function;JORGENSEN
+YMR284W;P32807;E855328;HDF1;DAB responsive;haploid-larger;Cell cycle (including DNA metabolism and microtubule dynamics);JORGENSEN
+YNL005C;P12687;E855727;MRP7;NAM responsive;haploid-smaller;Known mitochondrial function;JORGENSEN
+YNL055C;P04840;E855669;POR1;NAM responsive;haploid-smaller;Known mitochondrial function;JORGENSEN
+YNL059C;P53946;E855665;ARP5;DAB intermed responsive;haploid-larger;Actin cytoskeleton;JORGENSEN
+YNL061W;P40991;E855664;NOP2;n/a;diploid-smaller;Ribosome biogenesis;JORGENSEN
+YNL064C;P25491;E855661;YDJ1;n/a;haploid-larger;Vesicular trafficking (including ER, Vacoule and Golgi function);JORGENSEN
+YNL073W;P32048;E855651;MSK1;NAM responsive;haploid-smaller;Known mitochondrial function;JORGENSEN
+YNL126W;P53540;E855597;SPC98;n/a;diploid-larger;gamma tubulin;JORGENSEN
+YNL138W;P17555;E855584;SRV2;n/a;haploid-larger;0% 1N DNA content;JORGENSEN
+YNL139C;P53552;E855583;RLR1;n/a;haploid-larger;0% 1N DNA content;JORGENSEN
+YNL148C;P53904;E855574;ALF1;DAB responsive;haploid-larger;Cell cycle (including DNA metabolism and microtubule dynamics);JORGENSEN
+YNL171C;P53887;NONE;n/a;n/a;haploid-larger;0% 1N DNA content;JORGENSEN
+YNL197C;P34761;E855524;WHI3;NAM Hyper responsive;haploid-smaller;Known cell cycle regulators;JORGENSEN
+YNL213C;P40156;E855508;n/a;NAM Intermed responsive;haploid-smaller;DNG Glicerol but MIT function;JORGENSEN
+YNL226W;P53864;NONE;n/a;NAM responsive;haploid-smaller;Unknown function;JORGENSEN
+YNL227C;P53863;E855495;n/a;NAM unresponsive;haploid-smaller;Unknown function;JORGENSEN
+YNL228W;P53862;NONE;DBP3;NAM Intermed responsive;haploid-smaller;Ribosome biogenesis;JORGENSEN
+YNL229C;P23202;E855492;URE2;n/a;haploid-larger;Vesicular trafficking (including ER, Vacoule and Golgi function);JORGENSEN
+YNL238W;P13134;E855483;KEX2;n/a;haploid-larger;Vesicular trafficking (including ER, Vacoule and Golgi function);JORGENSEN
+YNL243W;P33338;E855478;SLA2;n/a;haploid-larger;0% 1N DNA content;JORGENSEN
+YNL248C;Q01080;E855473;RPA49;NAM unresponsive;haploid-smaller;Ribosome biogenesis;JORGENSEN
+YNL250W;P12753;E855471;RAD50;DAB intermed responsive;haploid-larger;Cell cycle (including DNA metabolism and microtubule dynamics);JORGENSEN
+YNL252C;P36528;E855469;MRPL17;NAM responsive;haploid-smaller;DNG Glicerol but MIT function;JORGENSEN
+YNL255C;P53849;E855466;GIS2;DAB hyper responsive;haploid-larger;Unknown function;JORGENSEN
+YNL284C;P36520;E855436;MRPL10;NAM responsive;haploid-smaller;Known mitochondrial function;JORGENSEN
+YNL298W;P48562;E855418;CLA4;DAB intermed responsive;haploid-larger;Actin cytoskeleton;JORGENSEN
+YNL302C;P07281;E855414;RPS19B;NAM unresponsive;haploid-smaller;Ribosomal subunits;JORGENSEN
+YNL315C;P32453;E855401;ATP11;NAM Intermed responsive;haploid-smaller;Known mitochondrial function;JORGENSEN
+YNL324W;P53825;NONE;n/a;DAB unresponsive;haploid-larger;Unknown function;JORGENSEN
+YNL325C;P42837;E855392;FIG4;DAB intermed responsive;haploid-larger;Actin cytoskeleton;JORGENSEN
+YNR023W;P53628;E855757;SNF12;NAM responsive;haploid-smaller;Other function;JORGENSEN
+YNR052C;P39008;E855788;POP2;n/a;haploid-larger;RNA Pol II transcription complexes;JORGENSEN
+YOL004W;P22579;E854158;SIN3;DAB unresponsive;haploid-larger;RNA Pol II transcription complexes;JORGENSEN
+YOL009C;Q92328;E854153;MDM12;NAM responsive;haploid-smaller;Known mitochondrial function;JORGENSEN
+YOL023W;P25038;E854135;IFM1;NAM Intermed responsive;haploid-smaller;Known mitochondrial function;JORGENSEN
+YOL033W;P48525;E854124;MSE1;NAM responsive;haploid-smaller;Known mitochondrial function;JORGENSEN
+YOL040C;Q01855;E854117;RPS15;n/a;diploid-smaller;Ribosomal subunits;JORGENSEN
+YOL051W;P19659;E854106;GAL11;DAB unresponsive;haploid-larger;RNA Pol II transcription complexes;JORGENSEN
+YOL076W;Q12387;E854079;n/a;DAB responsive;haploid-larger;Actin cytoskeleton;JORGENSEN
+YOL081W;P19158;E854073;IRA2;DAB hyper responsive;haploid-larger;Vesicular trafficking (including ER, Vacoule and Golgi function);JORGENSEN
+YOL086C;P00330;E854068;ADH1;DAB unresponsive;haploid-larger;0% 1N DNA content;JORGENSEN
+YOL115W;P53632;E854034;TRF4;DAB responsive;haploid-larger;Cell cycle (including DNA metabolism and microtubule dynamics);JORGENSEN
+YOL120C;P0CX49;E854029,E855415;RPL18A;n/a;diploid-smaller;Ribosomal subunits;JORGENSEN
+YOL144W;Q08287;E854021;NOP8;n/a;diploid-larger;Ribosome biogenesis;JORGENSEN
+YOR014W;P38903;E854179;RTS1;DAB unresponsive;haploid-larger;Cell cycle (including DNA metabolism and microtubule dynamics);JORGENSEN
+YOR026W;P26449;E854191;BUB3;n/a;haploid-larger;Cell cycle (including DNA metabolism and microtubule dynamics);JORGENSEN
+YOR033C;P39875;E854198;DHS1;NAM Hyper responsive;haploid-smaller;DNG Glicerol but MIT function;JORGENSEN
+YOR035C;P51534;E854200;SHE4;DAB unresponsive;haploid-larger;Vesicular trafficking (including ER, Vacoule and Golgi function);JORGENSEN
+YOR065W;P07143;E854231;CYT1;NAM Intermed responsive;haploid-smaller;Known mitochondrial function;JORGENSEN
+YOR073W;Q08490;E854240;n/a;DAB intermed responsive;haploid-larger;Unknown function;JORGENSEN
+YOR078W;Q08492;E854245;n/a;NAM responsive;haploid-smaller;Unknown function;JORGENSEN
+YOR080W;Q08496;E854247;FCL1;n/a;haploid-larger;Cell cycle (including DNA metabolism and microtubule dynamics);JORGENSEN
+YOR083W;Q12416;E854249;n/a;NAM responsive;haploid-smaller;Unknown function;JORGENSEN
+YOR117W;P33297;E854284;RPT5;n/a;diploid-larger;26S proteasome subunits;JORGENSEN
+YOR141C;Q12386;E854309;ARP8;DAB unresponsive;haploid-larger;0% 1N DNA content;JORGENSEN
+YOR150W;Q12487;E854321;MRPL23;NAM responsive;haploid-smaller;Known mitochondrial function;JORGENSEN
+YOR187W;P02992;E854359;TUF1;NAM responsive;haploid-smaller;Known mitochondrial function;JORGENSEN
+YOR198C;P38934;E854373;BFR1;DAB hyper responsive;haploid-larger;0% 1N DNA content;JORGENSEN
+YOR200W;Q08620;NONE;n/a;NAM responsive;haploid-smaller;DNG Glicerol but MIT function;JORGENSEN
+YOR206W;P39744;E854381;NOC2;n/a;diploid-smaller;Ribosome biogenesis;JORGENSEN
+YOR241W;Q08645;E854415;MET7;DAB responsive;haploid-larger;Vesicular trafficking (including ER, Vacoule and Golgi function);JORGENSEN
+YOR258W;Q08702;E854432;HNT3;DAB responsive;haploid-larger;0% 1N DNA content;JORGENSEN
+YOR259C;P53549;E854433;RPT4;n/a;diploid-larger;26S proteasome subunits;JORGENSEN
+YOR293W;Q08745;E854468;RPS10A;NAM responsive;haploid-smaller;Ribosomal subunits;JORGENSEN
+YOR295W;Q08747;E854470;UAF30;NAM unresponsive;haploid-smaller;Unknown function;JORGENSEN
+YOR309C;Q12444;NONE;n/a;NAM Intermed responsive;haploid-smaller;Unknown function;JORGENSEN
+YOR310C;Q12499;E854487;NOP5;n/a;diploid-smaller;Ribosome biogenesis;JORGENSEN
+YOR330C;P15801;E854508;MIP1;NAM responsive;haploid-smaller;Known mitochondrial function;JORGENSEN
+YOR341W;P10964;E854519;RPA190;n/a;diploid-smaller;Ribosome biogenesis;JORGENSEN
+YOR360C;P06776;E854542;PDE2;n/a;haploid-larger;Vesicular trafficking (including ER, Vacoule and Golgi function);JORGENSEN
+YOR369C;P48589;E854551;RS12;n/a;haploid-larger;Translation and ribosome biogenesis;JORGENSEN
+YPL005W;Q12089;E856102;n/a;NAM Hyper responsive;haploid-smaller;DNG Glicerol but MIT function;JORGENSEN
+YPL029W;P32580;E856078;SUV3;NAM Hyper responsive;haploid-smaller;Known mitochondrial function;JORGENSEN
+YPL031C;P17157;E856076;PHO85;NAM Hyper responsive;haploid-smaller;DNG Glicerol but MIT function;JORGENSEN
+YPL040C;P48526;E856067;ISM1;NAM responsive;haploid-smaller;Known mitochondrial function;JORGENSEN
+YPL042C;P39073;E856065;SSN3;DAB hyper responsive;haploid-larger;RNA Pol II transcription complexes;JORGENSEN
+YPL050C;P39107;E856057;MNN9;NAM responsive;haploid-smaller;DNG Glicerol but MIT function;JORGENSEN
+YPL055C;Q02796;E856052;n/a;n/a;haploid-larger;Unknown function;JORGENSEN
+YPL078C;P05626;E856027;ATP4;NAM responsive;haploid-smaller;Known mitochondrial function;JORGENSEN
+YPL079W;Q12672;E856026;RPL21B;NAM Intermed responsive;haploid-smaller;Ribosomal subunits;JORGENSEN
+YPL080C;Q02826;NONE;n/a;NAM responsive;haploid-smaller;Unknown function;JORGENSEN
+YPL093W;Q02892;E856012;NOG1;n/a;diploid-smaller;Ribosome biogenesis;JORGENSEN
+YPL104W;P15179;E856000;MSD1;NAM responsive;haploid-smaller;Known mitochondrial function;JORGENSEN
+YPL129W;P35189;E855974;ANC1;n/a;haploid-larger;RNA Pol II transcription complexes;JORGENSEN
+YPL131W;P26321;E855972;RPL5;n/a;diploid-smaller;Ribosomal subunits;JORGENSEN
+YPL142C;Q08916;NONE;YPL142C;n/a;diploid-smaller;Unknown function;JORGENSEN
+YPL148C;Q12036;E855955;PPT2;NAM responsive;haploid-smaller;Known mitochondrial function;JORGENSEN
+YPL161C;P39011;E855942;BEM4;DAB hyper responsive;haploid-larger;Actin cytoskeleton;JORGENSEN
+YPL169C;Q99257;E855934;MEX67;n/a;diploid-smaller;Other function;JORGENSEN
+YPL172C;P21592;E855931;COX10;NAM Hyper responsive;haploid-smaller;Known mitochondrial function;JORGENSEN
+YPL180W;Q08921;E855922;SHD7;DAB responsive;haploid-larger;Unknown function;JORGENSEN
+YPL193W;Q08932;E855908;RSA1;NAM Intermed responsive;haploid-smaller;Ribosome biogenesis;JORGENSEN
+YPL235W;Q12464;E855841;RVB2;n/a;diploid-smaller;Ribosome biogenesis;JORGENSEN
+YPL254W;Q12060;E855821;HFI1;n/a;haploid-larger;RNA Pol II transcription complexes;JORGENSEN
+YPL268W;P32383;E855860;PLC1;n/a;haploid-larger;Vesicular trafficking (including ER, Vacoule and Golgi function);JORGENSEN
+YPR016C;Q12522;E856126;TIF6;n/a;diploid-smaller;Ribosome biogenesis;JORGENSEN
+YPR043W;P0CX25;E853557,E856156;RPL43A;DAB unresponsive;haploid-larger;Translation and ribosome biogenesis;JORGENSEN
+YPR044C;C8ZJ69;NONE;n/a;DAB intermed responsive;haploid-larger;Unknown function;JORGENSEN
+YPR045C;Q12049;E856158;n/a;DAB responsive;haploid-larger;Unknown function;JORGENSEN
+YPR047W;P08425;E856160;MSF1;NAM Hyper responsive;haploid-smaller;Known mitochondrial function;JORGENSEN
+YPR067W;Q12425;E856180;ISA2;NAM responsive;haploid-smaller;DNG Glicerol but MIT function;JORGENSEN
+YPR087W;O13584;NONE;n/a;DAB hyper responsive;haploid-larger;0% 1N DNA content;JORGENSEN
+YPR099C;O13548;NONE;n/a;NAM Hyper responsive;haploid-smaller;DNG Glicerol but MIT function;JORGENSEN
+YPR100W;Q06090;E856214;n/a;NAM Hyper responsive;haploid-smaller;DNG Glicerol but MIT function;JORGENSEN
+YPR108W;Q3E7B3;E1466522;RPN7;n/a;diploid-larger;26S proteasome subunits;JORGENSEN
+YPR119W;P24869;E856236;CLB2;DAB responsive;haploid-larger;Cell cycle (including DNA metabolism and microtubule dynamics);JORGENSEN
+YPR135W;Q01454;E856254;POB1;DAB unresponsive;haploid-larger;Cell cycle (including DNA metabolism and microtubule dynamics);JORGENSEN
+YPR139C;Q06508;E856261;n/a;n/a;haploid-larger;0% 1N DNA content;JORGENSEN
+YPR141C;P17119;E856263;KAR3;n/a;haploid-larger;Cell cycle (including DNA metabolism and microtubule dynamics);JORGENSEN
+YPR159W;P32486;E856287;KRE6;n/a;haploid-larger;0% 1N DNA content;JORGENSEN
+YPR163C;P34167;E856292;TIF3;n/a;haploid-larger;0% 1N DNA content;JORGENSEN
+YIL119C;P23250;E854687;RPI1;NAM responsive;n/a;n/a;MORETTO
+YLR120C;P32329;E850811;YPS51;NAM responsive;n/a;n/a;MORETTO
+YDR110W;O13329;E851688;FOB1;NAM Intermed responsive;n/a;n/a;MORETTO
+YDR457W;Q03280;E852068;TOM1;NAM Intermed responsive;n/a;n/a;MORETTO
+YPR164W;Q06211;E856293;SLM6;NAM Hyper responsive;n/a;n/a;MORETTO
+YOR209C;P39683;E854384;NPT1;DAB responsive;n/a;n/a;MORETTO
+YJR094W;P0CX26;E853557,E856156;RPL43B;DAB responsive and SMALL rib.;n/a;n/a;MORETTO
+YOL068C;P53685;E854086;HST1;DAB responsive;n/a;n/a;MORETTO
+YPR111W;P32328;E856227;DBF20;DAB responsive;n/a;n/a;MORETTO
+YGR260W;P53322;E853175;TNA1;DAB responsive;n/a;n/a;MORETTO
+YOR025W;P53687;E854190;HST3;DAB responsive;n/a;n/a;MORETTO
+YDL042C;P06700;E851520;SIR2;DAB responsive;n/a;n/a;MORETTO
+YMR035W;P46972;E855051;IMP2;DAB intermed responsive;n/a;n/a;MORETTO
+YGL163C;P32863;E852713;RAD54;DAB intermed responsive;n/a;n/a;MORETTO
+YDL056W;P39678;E851503;MBP1;DAB hyper responsive;n/a;n/a;MORETTO
+YIL052C;P40525;E854759;rpl34b;SMALL ribosomal mutant;n/a;n/a;MORETTO
+YJL189W;P04650;E853250;rpl39;SMALL ribosomal mutant;n/a;n/a;MORETTO
+YDL184C;P0CX86;E851344,E851422;rpl41a;SMALL ribosomal mutant;n/a;n/a;MORETTO
+YBR191W;Q02753;E852489;rpl21a;SMALL ribosomal mutant;n/a;n/a;MORETTO
+YLR325C;P49167;E851035;rpl38;SMALL ribosomal mutant;n/a;n/a;MORETTO
+YOR312C;P0CX24;E854489,E855283;rpl20b;SMALL ribosomal mutant;n/a;n/a;MORETTO
+YGR148C;P24000;E853051;rpl24b;SMALL ribosomal mutant;n/a;n/a;MORETTO
+YKR094C;P0CH09;E853969,E854658;rpl40b;SMALL ribosomal mutant;n/a;n/a;MORETTO
+YDL133C;P0CX87;E851344,E851422;rpl41b;SMALL ribosomal mutant;n/a;n/a;MORETTO
+YJL191W;P39516;E853248;rps14b;SMALL ribosomal mutant;n/a;n/a;MORETTO
+YGL031C;P04449;E852852;rpl24a;SMALL ribosomal mutant;n/a;n/a;MORETTO
+YPL090C;P0CX37;E852479,E856015;rps6a;BIG ribosomal mutant;n/a;n/a;MORETTO
+YFL034C;P56628;E850509;rpl22b;BIG ribosomal mutant;n/a;n/a;MORETTO
+YNL067W;P51401;E855658;rpl9b;BIG ribosomal mutant;n/a;n/a;MORETTO
+YJL190C;P0C0W1;E853249;rps22a;BIG ribosomal mutant;n/a;n/a;MORETTO
+YDR447C;P14127;E852058;rps17b;BIG ribosomal mutant;n/a;n/a;MORETTO
+YNL096C;P48164;E855628;rps7b;BIG ribosomal mutant;n/a;n/a;MORETTO
+YLR287C;Q05881;E850993;rps30a;BIG ribosomal mutant;n/a;n/a;MORETTO
+YOR182C;P0CX34;E850994,E854354;rps30b;BIG ribosomal mutant;n/a;n/a;MORETTO
+YLR441C;P33442;E851162;rps1a;BIG ribosomal mutant;n/a;n/a;MORETTO
+YBR189W;P05755;E852487;rps9b;BIG ribosomal mutant;n/a;n/a;MORETTO
+YOR096W;P26786;E854263;rps7a;BIG ribosomal mutant;n/a;n/a;MORETTO
+YML024W;P02407;E854984;rps17a;BIG ribosomal mutant;n/a;n/a;MORETTO
+YDR025W;P0CX47;E851589,E852337;rps11a;BIG ribosomal mutant;n/a;n/a;MORETTO
+YKL006W;P36105;E853864;rpl14a;BIG ribosomal mutant;n/a;n/a;MORETTO
+YOL121C;P07280;E854028;rps19a;BIG ribosomal mutant;n/a;n/a;MORETTO
+YGR027C;Q3E792;E852911;rps25a;BIG ribosomal mutant;n/a;n/a;MORETTO
+YMR142C;P40212;E855173;rpl13b;BIG ribosomal mutant;n/a;n/a;MORETTO
+YIL069C;P0CX32;E854741,E856805;rps24b;BIG ribosomal mutant;n/a;n/a;MORETTO
