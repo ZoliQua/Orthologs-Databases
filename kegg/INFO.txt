@@ -1,0 +1,20 @@
+
+NAME: KEGG PATHWAYS
+TYPE: PATHWAYS
+VERSION: 10062014
+SOURCE: http://www.kegg.jp/kegg/rest/keggapi.html
+UPDATED: 10/06/2014
+
+DOWNLOADED: intact.txt
+
+KEGG Pathways list
+http://rest.kegg.jp/list/pathway/hsa    (sce,ath,dme,spo)
+
+A KEGG protein name >> KEGG pathways mapping
+http://rest.kegg.jp/link/pathway/ath   (sce,hsa,dme,spo)
+
+UniProtKB >> KEGG protein name
+http://rest.kegg.jp/conv/ath/uniprot   (sce,hsa,dme,spo)
+
+
+mindegyik fájlnál cseréltem a 3 betűs rövidítéseket és a ‘path:’ kifejezést. E helyett kaptak 1-1 új oszlopot a faj közepes nevével (H.sapiens)
