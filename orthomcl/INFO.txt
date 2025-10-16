@@ -1,0 +1,25 @@
+
+NAME: OrthoMCL Database
+TYPE: ORTHOLOGS
+VERSION: release 5
+SOURCE: http://orthomcl.org/common/downloads/release-5/
+UPDATED: 11/08/2014
+
+==========
+DOWNLOADED
+==========
+
+FROM
+http://orthomcl.org/common/downloads/release-5/
+
+groups_OrthoMCL-5.txt.gz 
+
+====
+
+FROM
+http://orthomcl.org/common/downloads/release-5/pairs/
+
+coorthologs.txt.gz   
+inparalogs.txt.gz
+orthologs.txt.gz
+
