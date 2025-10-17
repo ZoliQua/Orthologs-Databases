@@ -1,0 +1,914 @@
+S.pombe;Q9US51;SPAC1002.08c;skittle
+S.pombe;Q9US49;SPAC1002.10c;long high penetrance
+S.pombe;Q9UR09;SPAC1002.13c;rounded
+S.pombe;Q9US45;SPAC1002.15c;stubby
+S.pombe;Q9UTR9;SPAC1006.02;small
+S.pombe;Q9UTR6;SPAC1006.05c;rounded
+S.pombe;Q9UTR4;SPAC1006.08;long high penetrance
+S.pombe;Q9URX4;SPAC1039.11c;stubby
+S.pombe;Q9UTQ9;SPAC1071.04c;stubby
+S.pombe;O42648;SPAC10F6.08c;curved
+S.pombe;O42649;SPAC10F6.09c;long low penetrance
+S.pombe;O59838;SPAC110.04c;rounded
+S.pombe;Q9P7F7;SPAC1142.07c;rounded
+S.pombe;O13682;SPAC11E3.01c;curved
+S.pombe;O13688;SPAC11E3.08c;long high penetrance
+S.pombe;Q92462;SPAC11G7.02;Hannah list
+S.pombe;P0CH06;SPAC11G7.04;Hannah list
+S.pombe;Q9UTN6;SPAC1250.01;long high penetrance
+S.pombe;Q10441;SPAC12B10.08c;skittle
+S.pombe;Q10445;SPAC12B10.12c;long high penetrance
+S.pombe;Q09864;SPAC12G12.04;rounded
+S.pombe;Q09870;SPAC12G12.06c;long high penetrance
+S.pombe;Q09865;SPAC12G12.08;skittle
+S.pombe;Q9UTN3;SPAC12G12.13c;long high penetrance
+S.pombe;Q09697;SPAC13A11.01c;stubby
+S.pombe;Q09682;SPAC13C5.01c;rounded
+S.pombe;Q09685;SPAC13C5.02;long high penetrance
+S.pombe;Q09683;SPAC13C5.07;Hannah list
+S.pombe;Q10235;SPAC13D6.05;curved
+S.pombe;O13921;SPAC13F5.01c;long high penetrance
+S.pombe;Q09784;SPAC13G6.05c;long high penetrance
+S.pombe;Q09788;SPAC13G6.10c;stubby
+S.pombe;Q10274;SPAC13G7.10;long low penetrance
+S.pombe;Q9UTM0;SPAC144.02;curved
+S.pombe;Q9UTL6;SPAC144.08;skittle
+S.pombe;P79013;SPAC144.11;long high penetrance
+S.pombe;Q9UTK8;SPAC144.18;rounded
+S.pombe;Q9UTK6;SPAC1486.03c;long high penetrance
+S.pombe;Q9UTK5;SPAC1486.04c;curved
+S.pombe;Q9UTK2;SPAC1486.07c;skittle
+S.pombe;Q9UTK0;SPAC1486.09;long high penetrance
+S.pombe;O13710;SPAC14C4.02c;long low penetrance
+S.pombe;Q9P6K1;SPAC1527.02;stubby
+S.pombe;Q9UTJ8;SPAC1556.01c;Hannah list
+S.pombe;Q9UTJ4;SPAC1556.05c;curved
+S.pombe;P87027;SPAC1565.06c;long high penetrance
+S.pombe;Q9P3A8;SPAC1565.07c;long low penetrance
+S.pombe;O14286;SPAC15A10.01;rounded
+S.pombe;P41410;SPAC15A10.03c;long high penetrance
+S.pombe;O13732;SPAC15A10.12c;long high penetrance
+S.pombe;Q9UTI6;SPAC15E1.05c;long low penetrance
+S.pombe;Q10100;SPAC15F9.03c;long high penetrance
+S.pombe;P78814;SPAC16.02c;long high penetrance
+S.pombe;O13777;SPAC1610.01;long high penetrance
+S.pombe;Q9P6M9;SPAC1610.02c;skittle
+S.pombe;Q09177;SPAC1687.01;long high penetrance
+S.pombe;O94450;SPAC1687.04;long high penetrance
+S.pombe;O94459;SPAC1687.18c;long low penetrance
+S.pombe;P87227;SPAC1687.20c;long low penetrance
+S.pombe;Q4PIR3;SPAC16A10.06c;long low penetrance
+S.pombe;Q09819;SPAC16C9.05;Hannah list
+S.pombe;Q09820;SPAC16C9.06c;Hannah list
+S.pombe;P40995;SPAC16E8.09;stubby
+S.pombe;O13744;SPAC16E8.10c;skittle
+S.pombe;O13745;SPAC16E8.11c;long branched
+S.pombe;Q9US30;SPAC1751.02c;skittle
+S.pombe;Q09722;SPAC1751.03;long high penetrance
+S.pombe;Q9P7H4;SPAC1782.05;Hannah list
+S.pombe;Q9P7H1;SPAC1782.09c;small
+S.pombe;Q9P7G9;SPAC1782.11;Hannah list
+S.pombe;Q9US26;SPAC1783.03;stubby
+S.pombe;Q9UR39;SPAC1783.04c;long high penetrance
+S.pombe;O13754;SPAC17A2.04c;curved
+S.pombe;O13758;SPAC17A2.08c;long low penetrance
+S.pombe;O13759;SPAC17A2.09c;Hannah list
+S.pombe;O13765;SPAC17A5.02c;long high penetrance
+S.pombe;O13770;SPAC17A5.08;stubby
+S.pombe;O13773;SPAC17A5.12;rounded
+S.pombe;O13774;SPAC17A5.13;rounded
+S.pombe;P40383;SPAC17A5.14;long high penetrance
+S.pombe;P10505;SPAC17C9.01c;long high penetrance
+S.pombe;Q10478;SPAC17C9.06;skittle
+S.pombe;P38937;SPAC17C9.13c;long high penetrance
+S.pombe;O74113;SPAC17D4.02;long high penetrance
+S.pombe;O13782;SPAC17G6.04c;rounded
+S.pombe;O13789;SPAC17G6.11c;rounded
+S.pombe;O13790;SPAC17G6.12;long high penetrance
+S.pombe;O13792;SPAC17G6.14c;long low penetrance
+S.pombe;Q10314;SPAC17G8.02;rounded
+S.pombe;Q10315;SPAC17G8.03c;long high penetrance
+S.pombe;Q10317;SPAC17G8.05;Hannah list
+S.pombe;Q10319;SPAC17G8.07;curved
+S.pombe;Q10321;SPAC17G8.09;long high penetrance
+S.pombe;P08647;SPAC17H9.09c;stubby
+S.pombe;O13807;SPAC17H9.10c;long high penetrance
+S.pombe;O13813;SPAC17H9.16;skittle
+S.pombe;O13814;SPAC17H9.17c;rounded
+S.pombe;Q10990;SPAC17H9.19c;Hannah list
+S.pombe;O13816;SPAC17H9.20;long low penetrance
+S.pombe;P14068;SPAC1805.17;long high penetrance
+S.pombe;Q9P7Q8;SPAC1834.06c;rounded
+S.pombe;P40232;SPAC1851.03;rounded
+S.pombe;Q09712;SPAC18B11.05;rounded
+S.pombe;Q09713;SPAC18B11.06;long low penetrance
+S.pombe;P23566;SPAC18B11.07c;long high penetrance
+S.pombe;Q10107;SPAC18G6.07c;long high penetrance
+S.pombe;Q10108;SPAC18G6.09c;long high penetrance
+S.pombe;Q10113;SPAC18G6.15;curved
+S.pombe;Q9UUJ6;SPAC1952.13;long high penetrance
+S.pombe;Q9UUJ5;SPAC1952.14c;skittle
+S.pombe;O13823;SPAC19A8.07c;long low penetrance
+S.pombe;O13828;SPAC19A8.12;long high penetrance
+S.pombe;O13829;SPAC19A8.13;long low penetrance
+S.pombe;Q9P377;SPAC19B12.03;rounded
+S.pombe;O13834;SPAC19D5.04;long high penetrance
+S.pombe;O42839;SPAC19G12.01c;long low penetrance
+S.pombe;O13845;SPAC19G12.07c;long high penetrance
+S.pombe;Q9UTF8;SPAC1B2.02c;skittle
+S.pombe;P41389;SPAC1B2.05;long high penetrance
+S.pombe;O13877;SPAC1B3.12c;long high penetrance
+S.pombe;O13878;SPAC1B3.13;long low penetrance
+S.pombe;O13880;SPAC1B3.16c;long low penetrance
+S.pombe;O13882;SPAC1B3.18c;skittle
+S.pombe;P26659;SPAC1D4.12;long high penetrance
+S.pombe;Q09779;SPAC1D4.14;long high penetrance
+S.pombe;Q10350;SPAC1F12.08;small
+S.pombe;Q10415;SPAC1F3.10c;skittle
+S.pombe;Q10057;SPAC1F5.02;rounded
+S.pombe;Q10059;SPAC1F5.04c;long high penetrance
+S.pombe;Q10060;SPAC1F5.05c;stubby
+S.pombe;Q10055;SPAC1F5.10;long high penetrance
+S.pombe;Q10064;SPAC1F5.11c;long branched
+S.pombe;Q09915;SPAC1F7.01c;curved
+S.pombe;P36602;SPAC1F7.05;long high penetrance
+S.pombe;Q92345;SPAC1F8.07c;long high penetrance
+S.pombe;P78929;SPAC20G4.06c;long high penetrance
+S.pombe;P12000;SPAC20G8.01;long high penetrance
+S.pombe;Q09822;SPAC20G8.05c;long high penetrance
+S.pombe;P87112;SPAC20G8.06;rounded
+S.pombe;Q9HE11;SPAC20H4.01;long high penetrance
+S.pombe;Q9UUL2;SPAC20H4.07;Hannah list
+S.pombe;Q09925;SPAC21E11.08;long low penetrance
+S.pombe;Q9UTE9;SPAC222.03c;skittle
+S.pombe;Q10951;SPAC222.10c;long branched
+S.pombe;Q9UTD8;SPAC227.01c;Hannah list
+S.pombe;Q12702;SPAC227.07c;rounded
+S.pombe;Q9UTD0;SPAC227.09;skittle
+S.pombe;Q9UTC7;SPAC227.12;long high penetrance
+S.pombe;Q9UTC3;SPAC227.16c;long low penetrance
+S.pombe;Q9UTC2;SPAC227.17c;Hannah list
+S.pombe;Q10264;SPAC22A12.01c;long low penetrance
+S.pombe;O13899;SPAC22A12.08c;skittle
+S.pombe;Q10355;SPAC22E12.02;long high penetrance
+S.pombe;Q10360;SPAC22E12.08;long high penetrance
+S.pombe;Q09175;SPAC22E12.09c;rounded
+S.pombe;Q09772;SPAC22F3.03c;long low penetrance
+S.pombe;Q9UUI2;SPAC22F8.12c;long high penetrance
+S.pombe;Q09793;SPAC22G7.09c;long high penetrance
+S.pombe;P40996;SPAC22H10.07;rounded
+S.pombe;Q10304;SPAC22H10.11c;curved
+S.pombe;O42853;SPAC23A1.16c;Hannah list
+S.pombe;O42855;SPAC23A1.18c;skittle
+S.pombe;O13911;SPAC23C11.04c;long high penetrance
+S.pombe;O13915;SPAC23C11.10;long high penetrance
+S.pombe;P40231;SPAC23C11.11;rounded
+S.pombe;O13917;SPAC23C11.13c;long high penetrance
+S.pombe;P50528;SPAC23C11.16;long high penetrance
+S.pombe;Q09847;SPAC23D3.06c;long high penetrance
+S.pombe;Q09848;SPAC23D3.08;long high penetrance
+S.pombe;Q09849;SPAC23D3.09;Hannah list
+S.pombe;Q10135;SPAC23E2.02;curved
+S.pombe;Q9P7S2;SPAC23G3.11;long low penetrance
+S.pombe;Q9UTB8;SPAC23H3.02c;long high penetrance
+S.pombe;O42857;SPAC23H3.03c;long high penetrance
+S.pombe;O42858;SPAC23H3.05c;Hannah list
+S.pombe;O42859;SPAC23H3.07c;skittle
+S.pombe;O14470;SPAC23H3.10;long high penetrance
+S.pombe;Q04665;SPAC23H3.13c;Hannah list
+S.pombe;P78890;SPAC23H3.15c;curved
+S.pombe;O13947;SPAC23H4.04;skittle
+S.pombe;O13952;SPAC23H4.11c;long low penetrance
+S.pombe;O13953;SPAC23H4.12;long high penetrance
+S.pombe;O13956;SPAC23H4.15;long low penetrance
+S.pombe;O13959;SPAC23H4.18c;long high penetrance
+S.pombe;Q09892;SPAC24B11.06c;long high penetrance
+S.pombe;Q09898;SPAC24B11.11c;long high penetrance
+S.pombe;O13964;SPAC24C9.04;long branched
+S.pombe;O13966;SPAC24C9.06c;long high penetrance
+S.pombe;O13969;SPAC24C9.09;skittle
+S.pombe;O13970;SPAC24C9.10c;skittle
+S.pombe;O13971;SPAC24C9.11;long high penetrance
+S.pombe;O13973;SPAC24C9.13c;skittle
+S.pombe;Q09760;SPAC24H6.03;long low penetrance
+S.pombe;P06652;SPAC24H6.05;long high penetrance
+S.pombe;Q09765;SPAC24H6.12c;long high penetrance
+S.pombe;Q9UTB6;SPAC25B8.02;long high penetrance
+S.pombe;Q9UTB2;SPAC25B8.06c;skittle
+S.pombe;Q10290;SPAC25B8.14;long low penetrance
+S.pombe;Q9UTA4;SPAC25B8.16;long high penetrance
+S.pombe;Q9UTA1;SPAC25B8.19c;Hannah list
+S.pombe;P24339;SPAC25G10.07c;long high penetrance
+S.pombe;O13980;SPAC25H1.05;rounded
+S.pombe;Q10160;SPAC26A3.03c;long high penetrance
+S.pombe;Q10164;SPAC26A3.09c;long high penetrance
+S.pombe;P27574;SPAC26F1.10c;small
+S.pombe;O13988;SPAC26H5.06;long high penetrance
+S.pombe;O13993;SPAC26H5.12;skittle
+S.pombe;P78790;SPAC27D7.06;Hannah list
+S.pombe;O42668;SPAC27D7.14c;long high penetrance
+S.pombe;P87324;SPAC27E2.05;long high penetrance
+S.pombe;O14000;SPAC27E2.06c;skittle
+S.pombe;Q10173;SPAC27F1.04c;long low penetrance
+S.pombe;O14006;SPAC29A4.03c;skittle
+S.pombe;O14007;SPAC29A4.04c;long high penetrance
+S.pombe;O14009;SPAC29A4.06c;long low penetrance
+S.pombe;O14010;SPAC29A4.07;long branched
+S.pombe;O14011;SPAC29A4.08c;long high penetrance
+S.pombe;O14013;SPAC29A4.10;long branched
+S.pombe;O14021;SPAC29A4.18;long high penetrance
+S.pombe;O14023;SPAC29A4.20;Hannah list
+S.pombe;O14148;SPAC29B12.01;long low penetrance
+S.pombe;Q09856;SPAC29E6.02;long high penetrance
+S.pombe;P32434;SPAC2E1P5.04c;rounded
+S.pombe;O14086;SPAC2F3.03c;long low penetrance
+S.pombe;O14087;SPAC2F3.04c;skittle
+S.pombe;O14095;SPAC2F3.12c;curved
+S.pombe;O14096;SPAC2F3.13c;curved
+S.pombe;O14097;SPAC2F3.14c;long low penetrance
+S.pombe;Q9UUI1;SPAC2F3.17c;long high penetrance
+S.pombe;Q09690;SPAC2F7.03c;Hannah list
+S.pombe;Q09698;SPAC2F7.07c;Hannah list
+S.pombe;Q09704;SPAC2F7.14c;long high penetrance
+S.pombe;Q09705;SPAC2F7.15;skittle
+S.pombe;Q09805;SPAC2G11.03c;stubby
+S.pombe;Q09803;SPAC2G11.06;rounded
+S.pombe;Q09808;SPAC2G11.08c;curved
+S.pombe;Q09810;SPAC2G11.10c;long low penetrance
+S.pombe;Q03319;SPAC2G11.11c;long high penetrance
+S.pombe;Q09811;SPAC2G11.12;long low penetrance
+S.pombe;Q9P7V4;SPAC30.02c;Hannah list
+S.pombe;Q9P6K8;SPAC30C2.03;skittle
+S.pombe;Q9P6K5;SPAC30C2.06c;small
+S.pombe;Q09903;SPAC30D11.03;long high penetrance
+S.pombe;Q09907;SPAC30D11.07;long low penetrance
+S.pombe;P36592;SPAC30D11.10;long high penetrance
+S.pombe;P40984;SPAC30D11.13;long high penetrance
+S.pombe;Q09723;SPAC31A2.02;rounded
+S.pombe;Q09724;SPAC31A2.03;skittle
+S.pombe;Q09725;SPAC31A2.05c;long low penetrance
+S.pombe;Q09727;SPAC31A2.08;skittle
+S.pombe;Q09728;SPAC31A2.11c;Hannah list
+S.pombe;Q09730;SPAC31A2.13c;Hannah list
+S.pombe;O14102;SPAC31G5.01;long high penetrance
+S.pombe;O14103;SPAC31G5.02;rounded
+S.pombe;O14105;SPAC31G5.05c;rounded
+S.pombe;O14106;SPAC31G5.06;skittle
+S.pombe;P41878;SPAC31G5.13;long low penetrance
+S.pombe;O14114;SPAC31G5.19;Hannah list
+S.pombe;Q9UT98;SPAC323.01c;skittle
+S.pombe;Q9UT94;SPAC323.05c;rounded
+S.pombe;Q9UT93;SPAC323.06c;long high penetrance
+S.pombe;Q9UT91;SPAC323.08;long high penetrance
+S.pombe;Q9P3U2;SPAC328.04;Hannah list
+S.pombe;Q9P3T8;SPAC328.08c;long branched
+S.pombe;Q9UT87;SPAC343.02;skittle
+S.pombe;Q9UT86;SPAC343.03;long high penetrance
+S.pombe;Q9UT82;SPAC343.08c;skittle
+S.pombe;Q9UT81;SPAC343.09;long high penetrance
+S.pombe;Q9UT77;SPAC343.13;skittle
+S.pombe;O14122;SPAC3A11.08;long high penetrance
+S.pombe;P87118;SPAC3A12.02;skittle
+S.pombe;P87123;SPAC3A12.07;long high penetrance
+S.pombe;P87126;SPAC3A12.11c;long high penetrance
+S.pombe;Q5WRL1;SPAC3A12.19;skittle
+S.pombe;O14129;SPAC3C7.03c;Hannah list
+S.pombe;O14132;SPAC3C7.06c;Hannah list
+S.pombe;O14134;SPAC3C7.08c;long high penetrance
+S.pombe;P36581;SPAC3C7.11c;stubby
+S.pombe;P79065;SPAC3C7.12;curved
+S.pombe;O14140;SPAC3G6.02;long high penetrance
+S.pombe;O14144;SPAC3G6.08;skittle
+S.pombe;O42868;SPAC3G9.04;long low penetrance
+S.pombe;O42871;SPAC3G9.08;Hannah list
+S.pombe;O42875;SPAC3G9.13c;skittle
+S.pombe;P48383;SPAC3G9.14;long high penetrance
+S.pombe;Q10067;SPAC3H1.01c;long low penetrance
+S.pombe;Q10076;SPAC3H1.11;stubby
+S.pombe;Q6LA56;SPAC3H5.11;long high penetrance
+S.pombe;Q10141;SPAC3H8.05c;Hannah list
+S.pombe;Q10143;SPAC3H8.07c;curved
+S.pombe;Q10145;SPAC3H8.09c;Hannah list
+S.pombe;Q10137;SPAC3H8.10;stubby
+S.pombe;O14160;SPAC4A8.08c;skittle
+S.pombe;Q10289;SPAC4A8.11c;long high penetrance
+S.pombe;P22194;SPAC4A8.12c;long low penetrance
+S.pombe;P79064;SPAC4C5.04;long high penetrance
+S.pombe;O14174;SPAC4D7.10c;long branched
+S.pombe;O14176;SPAC4D7.13;long low penetrance
+S.pombe;O36015;SPAC4F10.03c;small
+S.pombe;O36016;SPAC4F10.04;Hannah list
+S.pombe;O36022;SPAC4F10.10c;rounded
+S.pombe;O36023;SPAC4F10.11;long high penetrance
+S.pombe;O36024;SPAC4F10.12;long low penetrance
+S.pombe;O36027;SPAC4F10.15c;stubby
+S.pombe;O14177;SPAC4F8.01;Hannah list
+S.pombe;O14178;SPAC4F8.02c;skittle
+S.pombe;O14179;SPAC4F8.03;stubby
+S.pombe;O14181;SPAC4F8.05c;skittle
+S.pombe;O14182;SPAC4F8.06;skittle
+S.pombe;O14188;SPAC4F8.13c;long high penetrance
+S.pombe;Q09828;SPAC4G8.09;skittle
+S.pombe;Q09835;SPAC4G8.10;long high penetrance
+S.pombe;P33075;SPAC4G9.03;long high penetrance
+S.pombe;Q10234;SPAC4G9.17c;skittle
+S.pombe;Q10213;SPAC4H3.05;long low penetrance
+S.pombe;Q10217;SPAC4H3.09;rounded
+S.pombe;Q10218;SPAC4H3.11c;long high penetrance
+S.pombe;Q10220;SPAC4H3.13;long high penetrance
+S.pombe;Q9P7B2;SPAC521.05;long high penetrance
+S.pombe;O14193;SPAC56E4.05;curved
+S.pombe;Q10251;SPAC56F8.03;long high penetrance
+S.pombe;P87050;SPAC57A10.02;long high penetrance
+S.pombe;P87059;SPAC57A10.11c;skittle
+S.pombe;Q9HE00;SPAC589.04;skittle
+S.pombe;Q9HDZ2;SPAC589.12;rounded
+S.pombe;O14198;SPAC5D6.05;Hannah list
+S.pombe;Q9US14;SPAC607.04;rounded
+S.pombe;Q9US13;SPAC607.05;rounded
+S.pombe;Q9UUH2;SPAC630.10;Hannah list
+S.pombe;Q9UUG8;SPAC630.14c;Hannah list
+S.pombe;P78817;SPAC637.06;stubby
+S.pombe;O94236;SPAC637.07;curved
+S.pombe;O94443;SPAC637.09;long low penetrance
+S.pombe;O94444;SPAC637.10c;Hannah list
+S.pombe;Q9P6Q5;SPAC644.05c;long high penetrance
+S.pombe;P07334;SPAC644.06c;long high penetrance
+S.pombe;P39964;SPAC644.12;long high penetrance
+S.pombe;P36601;SPAC644.14c;long high penetrance
+S.pombe;Q9P6P6;SPAC644.17c;skittle
+S.pombe;Q9US06;SPAC664.03;Hannah list
+S.pombe;Q9US05;SPAC664.08c;long low penetrance
+S.pombe;Q9US04;SPAC664.09;rounded
+S.pombe;Q9P6M3;SPAC688.02c;long low penetrance
+S.pombe;Q9P6L9;SPAC688.07c;curved
+S.pombe;Q9P6L7;SPAC688.09;skittle
+S.pombe;Q9P6L5;SPAC688.11;stubby
+S.pombe;O14207;SPAC6B12.02c;long high penetrance
+S.pombe;O14214;SPAC6B12.09;long high penetrance
+S.pombe;O14215;SPAC6B12.10c;long high penetrance
+S.pombe;Q10281;SPAC6B12.15;long high penetrance
+S.pombe;P41888;SPAC6F12.05c;rounded
+S.pombe;O14224;SPAC6F12.06;stubby
+S.pombe;O14225;SPAC6F12.07;skittle
+S.pombe;O14227;SPAC6F12.09;rounded
+S.pombe;O94556;SPAC6F12.14;long low penetrance
+S.pombe;P41889;SPAC6F12.15c;long low penetrance
+S.pombe;P36586;SPAC6F6.15;rounded
+S.pombe;O14246;SPAC6F6.16c;long high penetrance
+S.pombe;O14253;SPAC6G10.07;long high penetrance
+S.pombe;O14258;SPAC6G10.12c;long branched
+S.pombe;Q92347;SPAC6G9.02c;long high penetrance
+S.pombe;Q9Y7I4;SPAC7D4.06c;stubby
+S.pombe;Q96VG2;SPAC7D4.15c;rounded
+S.pombe;Q9UT54;SPAC806.05;skittle
+S.pombe;Q9UT53;SPAC806.06c;rounded
+S.pombe;Q9UT48;SPAC821.05;stubby
+S.pombe;O13310;SPAC821.12;rounded
+S.pombe;Q9P6N5;SPAC823.11;long high penetrance
+S.pombe;Q9UT38;SPAC824.05;Hannah list
+S.pombe;Q9UT37;SPAC824.06;skittle
+S.pombe;P36600;SPAC8C9.03;Hannah list
+S.pombe;P42656;SPAC8E11.02c;stubby
+S.pombe;Q9Y703;SPAC8E11.07c;curved
+S.pombe;Q9UT33;SPAC8F11.02c;Hannah list
+S.pombe;Q9UT30;SPAC8F11.06;long high penetrance
+S.pombe;O75004;SPAC8F11.07c;long high penetrance
+S.pombe;Q9P4X2;SPAC959.04c;stubby
+S.pombe;Q9P4W7;SPAC959.09c;long low penetrance
+S.pombe;O14293;SPAC9E9.09c;rounded
+S.pombe;Q11118;SPAC9E9.13;long high penetrance
+S.pombe;O14305;SPAC9G1.09;long high penetrance
+S.pombe;P48009;SPAC9G1.11c;long high penetrance
+S.pombe;O14308;SPAC9G1.13c;long low penetrance
+S.pombe;Q9HDV5;SPAP19A11.05c;skittle
+S.pombe;Q9P7N4;SPAP27G11.04c;small
+S.pombe;Q9P7N3;SPAP27G11.05c;rounded
+S.pombe;Q9P7N1;SPAP27G11.07c;long low penetrance
+S.pombe;Q9P7M8;SPAP27G11.10c;long low penetrance
+S.pombe;Q9P7M5;SPAP27G11.13c;long low penetrance
+S.pombe;Q09176;SPAP8A3.06;long low penetrance
+S.pombe;Q9UT07;SPAP8A3.10;skittle
+S.pombe;Q9UT06;SPAP8A3.11c;skittle
+S.pombe;Q9HFR0;SPAPB17E12.04c;Hannah list
+S.pombe;Q8TFH7;SPAPB17E12.07c;rounded
+S.pombe;Q8TFH5;SPAPB17E12.09;skittle
+S.pombe;Q8TFH4;SPAPB17E12.10c;skittle
+S.pombe;Q9HDX9;SPAPB1A10.11c;skittle
+S.pombe;Q9HDX8;SPAPB1A10.12c;stubby
+S.pombe;Q9HDX1;SPAPB1A11.04c;long high penetrance
+S.pombe;Q9C108;SPAPB1E7.01c;long high penetrance
+S.pombe;Q9C107;SPAPB1E7.02c;Hannah list
+S.pombe;Q9C105;SPAPB1E7.04c;stubby
+S.pombe;Q9C103;SPAPB1E7.06c;long high penetrance
+S.pombe;Q9C0Y8;SPAPB24D3.06c;skittle
+S.pombe;Q9P7Y9;SPAPYUG7.02c;Hannah list
+S.pombe;Q9P7Y8;SPAPYUG7.03c;long high penetrance
+S.pombe;Q9P7Y7;SPAPYUG7.05;long high penetrance
+S.pombe;Q9URV4;SPBC106.07c;long high penetrance
+S.pombe;Q9URV2;SPBC106.09;long low penetrance
+S.pombe;P40376;SPBC106.10;small
+S.pombe;Q10330;SPBC106.18;rounded
+S.pombe;Q10339;SPBC106.20;long high penetrance
+S.pombe;Q9Y822;SPBC1105.03c;skittle
+S.pombe;P49777;SPBC1105.04c;long low penetrance
+S.pombe;Q9Y821;SPBC1105.06;curved
+S.pombe;Q9Y813;SPBC1105.16c;small
+S.pombe;Q9Y812;SPBC1105.17;long low penetrance
+S.pombe;O42894;SPBC115.01c;long low penetrance
+S.pombe;P46595;SPBC119.02;long low penetrance
+S.pombe;P22192;SPBC119.11c;long high penetrance
+S.pombe;O42904;SPBC119.13c;long high penetrance
+S.pombe;O42908;SPBC119.17;skittle
+S.pombe;Q96VG1;SPBC119.18;skittle
+S.pombe;Q9P6I7;SPBC1198.02;long low penetrance
+S.pombe;Q9P6I5;SPBC1198.05;rounded
+S.pombe;Q9P6I0;SPBC1198.10c;skittle
+S.pombe;O13602;SPBC11B10.04c;skittle
+S.pombe;O13601;SPBC11B10.05c;curved
+S.pombe;P04551;SPBC11B10.09;long high penetrance
+S.pombe;P48003;SPBC11B10.10c;curved
+S.pombe;Q10196;SPBC11C11.05;rounded
+S.pombe;Q9USZ2;SPBC11G11.07;long high penetrance
+S.pombe;Q9Y809;SPBC1215.02c;long branched
+S.pombe;O94337;SPBC1271.04c;rounded
+S.pombe;O94345;SPBC1271.13;skittle
+S.pombe;O59683;SPBC1271.15c;skittle
+S.pombe;O43120;SPBC1289.02c;long high penetrance
+S.pombe;O74653;SPBC1289.04c;rounded
+S.pombe;O94619;SPBC1289.10c;rounded
+S.pombe;O94621;SPBC1289.12;long low penetrance
+S.pombe;Q7LKY2;SPBC1289.14;long low penetrance
+S.pombe;Q09743;SPBC12C2.02c;long high penetrance
+S.pombe;Q09750;SPBC12C2.10c;long high penetrance
+S.pombe;Q09825;SPBC12D12.01;long high penetrance
+S.pombe;P36583;SPBC12D12.04c;rounded
+S.pombe;O14399;SPBC12D12.08c;long high penetrance
+S.pombe;Q9USZ1;SPBC1306.01c;skittle
+S.pombe;Q9USZ0;SPBC1306.02;long high penetrance
+S.pombe;O94624;SPBC1347.04;skittle
+S.pombe;Q9P383;SPBC13A2.01c;long high penetrance
+S.pombe;Q9P6R0;SPBC13E7.10c;long high penetrance
+S.pombe;O60063;SPBC13G1.01c;skittle
+S.pombe;O60068;SPBC13G1.06c;skittle
+S.pombe;P41004;SPBC146.03c;long low penetrance
+S.pombe;Q9Y7Z8;SPBC146.13c;stubby
+S.pombe;O60091;SPBC14C8.10;skittle
+S.pombe;Q92399;SPBC14C8.12;long low penetrance
+S.pombe;O60097;SPBC14C8.17c;long branched
+S.pombe;O60101;SPBC14F5.04c;long high penetrance
+S.pombe;O60104;SPBC14F5.08;long branched
+S.pombe;Q9Y7Z7;SPBC1539.01c;skittle
+S.pombe;Q9Y7Z2;SPBC1539.08;Hannah list
+S.pombe;O74308;SPBC15D4.02;long branched
+S.pombe;O74309;SPBC15D4.03;long high penetrance
+S.pombe;O74316;SPBC15D4.11c;skittle
+S.pombe;O94376;SPBC1604.10;long branched
+S.pombe;O94379;SPBC1604.13c;skittle
+S.pombe;P50527;SPBC1604.14c;rounded
+S.pombe;O94729;SPBC1604.17c;rounded
+S.pombe;Q1MTQ1;SPBC1604.20c;Hannah list
+S.pombe;O94634;SPBC1677.03c;skittle
+S.pombe;O13453;SPBC1685.01;stubby
+S.pombe;O42911;SPBC16A3.04;skittle
+S.pombe;O42913;SPBC16A3.07c;long high penetrance
+S.pombe;O42917;SPBC16A3.11;long low penetrance
+S.pombe;O42933;SPBC16C6.09;rounded
+S.pombe;O42936;SPBC16C6.12c;long low penetrance
+S.pombe;Q9URU2;SPBC16D10.04c;long high penetrance
+S.pombe;Q03392;SPBC16D10.09;long high penetrance
+S.pombe;O94642;SPBC16D10.10;small
+S.pombe;O60118;SPBC16G5.04;skittle
+S.pombe;O60121;SPBC16G5.07c;Hannah list
+S.pombe;O60126;SPBC16G5.12c;long low penetrance
+S.pombe;O60129;SPBC16G5.15c;long low penetrance
+S.pombe;O42939;SPBC16H5.03c;long low penetrance
+S.pombe;P23636;SPBC16H5.07c;small
+S.pombe;O42945;SPBC16H5.10c;long high penetrance
+S.pombe;Q9USY8;SPBC16H5.15;long high penetrance
+S.pombe;Q9P7W9;SPBC1703.01c;small
+S.pombe;Q9P7W8;SPBC1703.02;long low penetrance
+S.pombe;O60132;SPBC1706.01;curved
+S.pombe;O74742;SPBC1709.17;rounded
+S.pombe;Q7Z996;SPBC1709.20;rounded
+S.pombe;Q9P780;SPBC1711.10c;long high penetrance
+S.pombe;Q9P774;SPBC1711.17;long high penetrance
+S.pombe;P87060;SPBC1718.01;long low penetrance
+S.pombe;Q9P7P1;SPBC1718.03;long high penetrance
+S.pombe;Q9P7N9;SPBC1718.05;long low penetrance
+S.pombe;P47979;SPBC1718.07c;Hannah list
+S.pombe;P30261;SPBC1734.02c;long high penetrance
+S.pombe;Q4LB35;SPBC1734.03;rounded
+S.pombe;O74747;SPBC1734.06;long low penetrance
+S.pombe;O74752;SPBC1734.11;curved
+S.pombe;Q09948;SPBC1734.15;Hannah list
+S.pombe;O74755;SPBC1734.16c;long high penetrance
+S.pombe;O59945;SPBC1778.06c;stubby
+S.pombe;O13636;SPBC17A3.01c;skittle
+S.pombe;O13633;SPBC17A3.05c;Hannah list
+S.pombe;P78965;SPBC17A3.07;skittle
+S.pombe;Q10204;SPBC17D1.04;long branched
+S.pombe;O74761;SPBC17D11.06;long high penetrance
+S.pombe;O74335;SPBC17F3.01c;long high penetrance
+S.pombe;O75011;SPBC17F3.02;rounded
+S.pombe;Q9UUE7;SPBC17G9.02c;long high penetrance
+S.pombe;Q9UUE5;SPBC17G9.04c;long low penetrance
+S.pombe;Q9UUE1;SPBC17G9.11c;skittle
+S.pombe;Q9USY2;SPBC1861.04c;long high penetrance
+S.pombe;Q9USY1;SPBC1861.05;skittle
+S.pombe;O94494;SPBC18E5.03c;long low penetrance
+S.pombe;P05764;SPBC18E5.06;long high penetrance
+S.pombe;O14369;SPBC18H10.04c;Hannah list
+S.pombe;O60138;SPBC18H10.07;Hannah list
+S.pombe;O60144;SPBC18H10.14;long high penetrance
+S.pombe;O60147;SPBC18H10.17c;skittle
+S.pombe;Q9USX3;SPBC1921.02;long low penetrance
+S.pombe;Q9USW9;SPBC1921.07c;Hannah list
+S.pombe;Q10752;SPBC19C2.01;long high penetrance
+S.pombe;P40999;SPBC19C2.02;Hannah list
+S.pombe;Q9UUD2;SPBC19C2.08;long high penetrance
+S.pombe;Q9UUD0;SPBC19C2.10;Hannah list
+S.pombe;Q9UUC9;SPBC19C2.11c;rounded
+S.pombe;Q9UUC7;SPBC19C2.13c;Hannah list
+S.pombe;O60152;SPBC19C7.02;rounded
+S.pombe;O60156;SPBC19C7.07c;small
+S.pombe;O60169;SPBC19F8.05;skittle
+S.pombe;Q10287;SPBC19G7.05c;long branched
+S.pombe;O42954;SPBC19G7.06;stubby
+S.pombe;O42957;SPBC19G7.09;long high penetrance
+S.pombe;Q6E434;SPBC19G7.13;long low penetrance
+S.pombe;O42963;SPBC19G7.15;long high penetrance
+S.pombe;O42971;SPBC1A4.01;long low penetrance
+S.pombe;O74339;SPBC1A4.06c;skittle
+S.pombe;O74340;SPBC1A4.07c;long low penetrance
+S.pombe;Q09330;SPBC1D7.04;curved
+S.pombe;Q06975;SPBC20F10.01;long high penetrance
+S.pombe;Q6BDR8;SPBC20F10.04c;long high penetrance
+S.pombe;O42977;SPBC20F10.08c;curved
+S.pombe;O42978;SPBC20F10.09;long low penetrance
+S.pombe;O94643;SPBC21.01;long low penetrance
+S.pombe;O94646;SPBC21.04;curved
+S.pombe;P15258;SPBC21.05c;rounded
+S.pombe;P41892;SPBC21.06c;long high penetrance
+S.pombe;O60186;SPBC211.01;skittle
+S.pombe;Q9P7R9;SPBC211.02c;long high penetrance
+S.pombe;P49731;SPBC211.04c;long high penetrance
+S.pombe;O94308;SPBC215.03c;Hannah list
+S.pombe;P21696;SPBC215.05;long high penetrance
+S.pombe;O94316;SPBC215.12;long high penetrance
+S.pombe;O74184;SPBC21B10.05c;Hannah list
+S.pombe;P40923;SPBC21B10.13c;long high penetrance
+S.pombe;Q9P7M1;SPBC21C3.02c;Hannah list
+S.pombe;Q9P7L9;SPBC21C3.04c;skittle
+S.pombe;Q9P7L8;SPBC21C3.05;long high penetrance
+S.pombe;Q9P7L6;SPBC21C3.07c;curved
+S.pombe;P58234;SPBC21C3.13;long high penetrance
+S.pombe;O60179;SPBC23E6.04c;long low penetrance
+S.pombe;O60182;SPBC23E6.07c;long high penetrance
+S.pombe;O94464;SPBC23G7.06c;Hannah list
+S.pombe;O60187;SPBC244.01c;long high penetrance
+S.pombe;O74764;SPBC24C6.02;long high penetrance
+S.pombe;O74765;SPBC24C6.03;skittle
+S.pombe;P36589;SPBC24C6.07;long high penetrance
+S.pombe;O74772;SPBC24C6.11;long high penetrance
+S.pombe;O74777;SPBC25B2.05;long low penetrance
+S.pombe;O74779;SPBC25B2.07c;long high penetrance
+S.pombe;O75001;SPBC25D12.03c;long high penetrance
+S.pombe;P36603;SPBC25D12.04;long high penetrance
+S.pombe;P87146;SPBC25H2.04c;skittle
+S.pombe;P87152;SPBC25H2.11c;long branched
+S.pombe;P87154;SPBC25H2.13c;long high penetrance
+S.pombe;P87156;SPBC25H2.15;Hannah list
+S.pombe;O74790;SPBC26H8.06;skittle
+S.pombe;P37202;SPBC26H8.10;long high penetrance
+S.pombe;O74368;SPBC27B12.01c;stubby
+S.pombe;O74358;SPBC28E12.01c;long low penetrance
+S.pombe;Q9USV3;SPBC28F2.04c;long high penetrance
+S.pombe;P36587;SPBC29A10.01;Hannah list
+S.pombe;O94383;SPBC29A10.04;long high penetrance
+S.pombe;P54789;SPBC29A10.15;long low penetrance
+S.pombe;O13672;SPBC29A3.04;long low penetrance
+S.pombe;O59669;SPBC29A3.05;curved
+S.pombe;O13339;SPBC29A3.14c;long high penetrance
+S.pombe;O59677;SPBC29A3.15c;skittle
+S.pombe;O74796;SPBC2A9.12;long low penetrance
+S.pombe;O74801;SPBC2D10.08c;skittle
+S.pombe;O14337;SPBC2F12.02c;skittle
+S.pombe;O14338;SPBC2F12.03c;long high penetrance
+S.pombe;P40997;SPBC2F12.08c;stubby
+S.pombe;O14341;SPBC2F12.10;skittle
+S.pombe;Q09824;SPBC2F12.11c;Hannah list
+S.pombe;O14342;SPBC2F12.12c;long high penetrance
+S.pombe;O43002;SPBC2G2.03c;Hannah list
+S.pombe;O43003;SPBC2G2.04c;rounded
+S.pombe;O43012;SPBC2G2.13c;long high penetrance
+S.pombe;O74365;SPBC30B4.04c;small
+S.pombe;O74366;SPBC30B4.07c;long branched
+S.pombe;O14348;SPBC30D10.02;long high penetrance
+S.pombe;O14352;SPBC30D10.06;long high penetrance
+S.pombe;O14354;SPBC30D10.08;skittle
+S.pombe;O14358;SPBC30D10.12c;skittle
+S.pombe;O14360;SPBC30D10.15;long low penetrance
+S.pombe;O14362;SPBC30D10.17c;rounded
+S.pombe;P53694;SPBC31A8.01c;long low penetrance
+S.pombe;O94650;SPBC31E1.03;long low penetrance
+S.pombe;P87311;SPBC31F10.10c;rounded
+S.pombe;P87312;SPBC31F10.11c;long high penetrance
+S.pombe;P87315;SPBC31F10.14c;long high penetrance
+S.pombe;O74370;SPBC32F12.05c;Hannah list
+S.pombe;O74627;SPBC32F12.06;curved
+S.pombe;P78958;SPBC32F12.11;long high penetrance
+S.pombe;Q9USU3;SPBC336.01;long high penetrance
+S.pombe;Q9USU1;SPBC336.03;Hannah list
+S.pombe;P30316;SPBC336.04;long high penetrance
+S.pombe;Q9UST6;SPBC336.08;long low penetrance
+S.pombe;Q9UST5;SPBC336.09c;long low penetrance
+S.pombe;P01129;SPBC336.12c;long high penetrance
+S.pombe;Q1MTN3;SPBC336.15;long high penetrance
+S.pombe;P78794;SPBC337.06c;long high penetrance
+S.pombe;O43053;SPBC342.01c;stubby
+S.pombe;O43017;SPBC354.03;long high penetrance
+S.pombe;O43020;SPBC354.06;skittle
+S.pombe;O43027;SPBC354.13;stubby
+S.pombe;O59701;SPBC36.04;Hannah list
+S.pombe;O59702;SPBC36.05c;long high penetrance
+S.pombe;O59704;SPBC36.07;long high penetrance
+S.pombe;O59706;SPBC36.09;long high penetrance
+S.pombe;O59709;SPBC36.12c;long high penetrance
+S.pombe;Q9UUC1;SPBC365.03c;long high penetrance
+S.pombe;O13351;SPBC365.06;long high penetrance
+S.pombe;Q9Y7X5;SPBC365.14c;stubby
+S.pombe;Q9Y705;SPBC365.15;curved
+S.pombe;O59710;SPBC3B8.01c;small
+S.pombe;P79007;SPBC3B8.02;long high penetrance
+S.pombe;O59718;SPBC3B8.10c;long low penetrance
+S.pombe;O59719;SPBC3B8.11;long high penetrance
+S.pombe;O43036;SPBC3B9.07c;long high penetrance
+S.pombe;O43038;SPBC3B9.09;Hannah list
+S.pombe;O43042;SPBC3B9.14c;skittle
+S.pombe;Q9P805;SPBC3B9.21;long high penetrance
+S.pombe;P87168;SPBC3D6.03c;skittle
+S.pombe;P87169;SPBC3D6.04c;long low penetrance
+S.pombe;P87173;SPBC3D6.08c;long high penetrance
+S.pombe;P87176;SPBC3D6.11c;long high penetrance
+S.pombe;P87177;SPBC3D6.12;long high penetrance
+S.pombe;O59735;SPBC3E7.15c;stubby
+S.pombe;O43051;SPBC3F6.04c;long high penetrance
+S.pombe;O74379;SPBC3H7.04;skittle
+S.pombe;O74385;SPBC3H7.10;Hannah list
+S.pombe;P40235;SPBC3H7.15;long high penetrance
+S.pombe;P40377;SPBC4.04c;long high penetrance
+S.pombe;Q9Y738;SPBC409.04c;long low penetrance
+S.pombe;P33886;SPBC409.07c;Hannah list
+S.pombe;Q0E7J7;SPBC409.12c;long high penetrance
+S.pombe;Q9UUB0;SPBC409.14c;skittle
+S.pombe;Q9UUA5;SPBC409.19c;rounded
+S.pombe;Q9UUA4;SPBC409.21;stubby
+S.pombe;Q10331;SPBC428.01c;long low penetrance
+S.pombe;Q01682;SPBC428.03c;long high penetrance
+S.pombe;O94355;SPBC428.06c;Hannah list
+S.pombe;O94360;SPBC428.13c;long high penetrance
+S.pombe;O94365;SPBC428.19c;long low penetrance
+S.pombe;Q9USQ2;SPBC428.20c;long high penetrance
+S.pombe;O74964;SPBC4B4.03;long high penetrance
+S.pombe;O74966;SPBC4B4.05;long low penetrance
+S.pombe;O74968;SPBC4B4.07c;long high penetrance
+S.pombe;O43060;SPBC4C3.07;long high penetrance
+S.pombe;O43058;SPBC4C3.12;long branched
+S.pombe;Q06182;SPBC4F6.15c;long high penetrance
+S.pombe;O74402;SPBC4F6.17c;skittle
+S.pombe;Q9Y884;SPBC543.07;stubby
+S.pombe;Q9USS1;SPBC557.05;curved
+S.pombe;O60061;SPBC56F2.10c;stubby
+S.pombe;Q9USR2;SPBC577.07;long high penetrance
+S.pombe;Q9USQ9;SPBC577.10;long high penetrance
+S.pombe;Q9USQ4;SPBC577.15c;long low penetrance
+S.pombe;P10815;SPBC582.03;long high penetrance
+S.pombe;Q10337;SPBC582.05c;long low penetrance
+S.pombe;O94525;SPBC609.01;skittle
+S.pombe;O94508;SPBC646.02;long low penetrance
+S.pombe;O94509;SPBC646.03;skittle
+S.pombe;Q10295;SPBC646.04;rounded
+S.pombe;O43114;SPBC646.14c;long low penetrance
+S.pombe;O94667;SPBC651.09c;long high penetrance
+S.pombe;O94668;SPBC651.10;long high penetrance
+S.pombe;O94432;SPBC660.15;long low penetrance
+S.pombe;Q09142;SPBC685.09;long high penetrance
+S.pombe;O13622;SPBC691.04;skittle
+S.pombe;Q12381;SPBC6B1.07;long high penetrance
+S.pombe;Q9C1W7;SPBC713.08;skittle
+S.pombe;O94321;SPBC725.02;stubby
+S.pombe;O94326;SPBC725.08;long high penetrance
+S.pombe;Q9UUM7;SPBC725.09c;long high penetrance
+S.pombe;O94329;SPBC725.13c;long low penetrance
+S.pombe;P33520;SPBC725.16;long high penetrance
+S.pombe;O94332;SPBC725.17c;long low penetrance
+S.pombe;O94672;SPBC776.04;Hannah list
+S.pombe;O94675;SPBC776.07;skittle
+S.pombe;P50582;SPBC776.12c;long high penetrance
+S.pombe;O94679;SPBC776.13;long low penetrance
+S.pombe;O94684;SPBC776.18c;long branched
+S.pombe;P04689;SPBC800.05c;curved
+S.pombe;O94690;SPBC83.06c;skittle
+S.pombe;O94691;SPBC83.07;long branched
+S.pombe;O94698;SPBC83.15;long high penetrance
+S.pombe;Q8WZK2;SPBC839.08c;rounded
+S.pombe;Q8WZK1;SPBC839.09c;skittle
+S.pombe;O94290;SPBC887.05c;long high penetrance
+S.pombe;O94292;SPBC887.07;skittle
+S.pombe;O94294;SPBC887.09c;rounded
+S.pombe;P87323;SPBC887.10;long high penetrance
+S.pombe;O94296;SPBC887.12;long high penetrance
+S.pombe;Q9UUA2;SPBC887.14c;long high penetrance
+S.pombe;O94301;SPBC887.18c;long branched
+S.pombe;O13652;SPBC8D2.05c;long low penetrance
+S.pombe;O13650;SPBC8D2.07c;long high penetrance
+S.pombe;Q7LL14;SPBC8D2.09c;long high penetrance
+S.pombe;O43076;SPBC8D2.13;long high penetrance
+S.pombe;Q9USP7;SPBC902.06;curved
+S.pombe;O43083;SPBC947.08c;long high penetrance
+S.pombe;O43087;SPBC947.12;long high penetrance
+S.pombe;O43090;SPBC947.15c;skittle
+S.pombe;Q9Y700;SPBC9B6.04c;skittle
+S.pombe;Q9Y7M4;SPBC9B6.05c;long high penetrance
+S.pombe;Q9Y7M5;SPBC9B6.06;skittle
+S.pombe;Q9Y7M6;SPBC9B6.07;curved
+S.pombe;P36613;SPBP16F5.02;long branched
+S.pombe;Q9HDW1;SPBP18G5.02;skittle
+S.pombe;Q9HDV6;SPBP19A11.04c;rounded
+S.pombe;Q9HDV4;SPBP19A11.06;long low penetrance
+S.pombe;O13620;SPBP22H7.02c;long low penetrance
+S.pombe;O13619;SPBP22H7.03;long branched
+S.pombe;O13615;SPBP22H7.07;long high penetrance
+S.pombe;O13614;SPBP22H7.08;Hannah list
+S.pombe;Q874R3;SPBP23A10.04;long low penetrance
+S.pombe;Q9P7X9;SPBP23A10.06;rounded
+S.pombe;Q9P7X6;SPBP23A10.09;long low penetrance
+S.pombe;Q9Y794;SPBP23A10.13;long low penetrance
+S.pombe;Q9P794;SPBP35G2.09;long high penetrance
+S.pombe;Q9P790;SPBP35G2.13c;curved
+S.pombe;O43092;SPBP4H10.03;skittle
+S.pombe;Q9P7D7;SPBP4H10.11c;stubby
+S.pombe;Q9P7D4;SPBP4H10.15;skittle
+S.pombe;Q9P7C8;SPBP4H10.21c;long low penetrance
+S.pombe;O94251;SPBP8B7.01c;small
+S.pombe;O94261;SPBP8B7.12c;long low penetrance
+S.pombe;O94263;SPBP8B7.14c;long high penetrance
+S.pombe;P24782;SPBP8B7.16c;long high penetrance
+S.pombe;O94265;SPBP8B7.17c;long high penetrance
+S.pombe;Q9P3E8;SPBPB2B2.16c;long low penetrance
+S.pombe;O59757;SPCC1020.02;long low penetrance
+S.pombe;Q9P7C7;SPCC10H11.01;long high penetrance
+S.pombe;Q9P7C6;SPCC10H11.02;long high penetrance
+S.pombe;Q9USP1;SPCC11E10.06c;Hannah list
+S.pombe;P87061;SPCC1223.06;curved
+S.pombe;P36591;SPCC1223.08c;long low penetrance
+S.pombe;O74412;SPCC1223.13;Hannah list
+S.pombe;O74844;SPCC1235.07;long low penetrance
+S.pombe;O94707;SPCC1259.07;long high penetrance
+S.pombe;O94397;SPCC126.04c;small
+S.pombe;O94398;SPCC126.05c;skittle
+S.pombe;O94406;SPCC126.14;long high penetrance
+S.pombe;O94519;SPCC1281.02c;long high penetrance
+S.pombe;O94522;SPCC1281.05;long high penetrance
+S.pombe;P78811;SPCC1322.04;long high penetrance
+S.pombe;O42867;SPCC1322.11;long high penetrance
+S.pombe;O94716;SPCC1393.04;long low penetrance
+S.pombe;O94717;SPCC1393.05;curved
+S.pombe;O94723;SPCC1393.11;skittle
+S.pombe;P37382;SPCC1442.10c;long high penetrance
+S.pombe;Q9Y7N1;SPCC1450.03;Hannah list
+S.pombe;Q9Y7P1;SPCC1450.14c;rounded
+S.pombe;O74416;SPCC14G10.03c;rounded
+S.pombe;O74424;SPCC162.08c;long low penetrance
+S.pombe;O94408;SPCC1620.01c;long high penetrance
+S.pombe;O94416;SPCC1620.09c;long high penetrance
+S.pombe;O94417;SPCC1620.10;long high penetrance
+S.pombe;P30666;SPCC1682.02c;long high penetrance
+S.pombe;O74434;SPCC1682.03c;long high penetrance
+S.pombe;O74435;SPCC1682.04;long low penetrance
+S.pombe;O74995;SPCC1682.07;long branched
+S.pombe;O74439;SPCC1682.09c;skittle
+S.pombe;P87215;SPCC16A11.05c;long high penetrance
+S.pombe;Q9USM9;SPCC16A11.07;skittle
+S.pombe;Q9UR27;SPCC16A11.11;skittle
+S.pombe;Q9USM4;SPCC16A11.13;long high penetrance
+S.pombe;Q9USM3;SPCC16A11.14;long high penetrance
+S.pombe;P29458;SPCC16A11.17;long high penetrance
+S.pombe;O74447;SPCC16C4.02c;long high penetrance
+S.pombe;O74450;SPCC16C4.05;small
+S.pombe;O74453;SPCC16C4.08c;long branched
+S.pombe;Q9Y7P4;SPCC16C4.15;skittle
+S.pombe;O94306;SPCC16C4.19;long high penetrance
+S.pombe;Q9P7Z9;SPCC16C4.20c;long high penetrance
+S.pombe;O74464;SPCC1739.02c;skittle
+S.pombe;O74473;SPCC1739.11c;long high penetrance
+S.pombe;P36614;SPCC1739.12;rounded
+S.pombe;O14310;SPCC1739.14;long high penetrance
+S.pombe;Q92373;SPCC1753.01c;long high penetrance
+S.pombe;P36625;SPCC1753.03c;long low penetrance
+S.pombe;O59772;SPCC1795.07;skittle
+S.pombe;O59773;SPCC1795.08c;stubby
+S.pombe;O74858;SPCC18.08;skittle
+S.pombe;O74862;SPCC18.12c;long high penetrance
+S.pombe;O74867;SPCC18.17c;small
+S.pombe;O74974;SPCC1827.01c;long high penetrance
+S.pombe;O75002;SPCC1840.01c;long high penetrance
+S.pombe;O74476;SPCC1840.03;Hannah list
+S.pombe;Q10428;SPCC188.02;curved
+S.pombe;Q10429;SPCC188.03;long low penetrance
+S.pombe;Q10430;SPCC188.04c;long low penetrance
+S.pombe;Q10432;SPCC188.07;Hannah list
+S.pombe;Q09884;SPCC188.13c;curved
+S.pombe;P07527;SPCC18B5.03;small
+S.pombe;Q9USL7;SPCC18B5.04;skittle
+S.pombe;Q9USL3;SPCC18B5.08c;skittle
+S.pombe;O59856;SPCC1919.08c;skittle
+S.pombe;O94477;SPCC1919.10c;rounded
+S.pombe;Q1MTQ0;SPCC1919.15;long high penetrance
+S.pombe;Q9UUA1;SPCC23B6.01c;rounded
+S.pombe;Q9P7K1;SPCC24B10.04;skittle
+S.pombe;Q9P7K0;SPCC24B10.05;skittle
+S.pombe;Q9P7J8;SPCC24B10.07;long high penetrance
+S.pombe;Q9P7J4;SPCC24B10.11c;long high penetrance
+S.pombe;P36599;SPCC285.09c;long high penetrance
+S.pombe;O74499;SPCC285.12;long high penetrance
+S.pombe;P78847;SPCC290.03c;long low penetrance
+S.pombe;P50526;SPCC297.03;long high penetrance
+S.pombe;Q9Y7R1;SPCC2H8.04;skittle
+S.pombe;Q9UUN5;SPCC306.02c;curved
+S.pombe;Q9Y7R3;SPCC306.03c;long low penetrance
+S.pombe;Q9Y7R4;SPCC306.04c;Hannah list
+S.pombe;P36621;SPCC306.09c;rounded
+S.pombe;O59781;SPCC320.04c;long low penetrance
+S.pombe;O59790;SPCC320.13c;long low penetrance
+S.pombe;O74876;SPCC330.04c;long high penetrance
+S.pombe;O74880;SPCC330.10;long high penetrance
+S.pombe;O74986;SPCC338.08;Hannah list
+S.pombe;O74991;SPCC338.16;Hannah list
+S.pombe;O94488;SPCC417.07c;curved
+S.pombe;Q9USJ8;SPCC4B3.08;long high penetrance
+S.pombe;Q9USJ9;SPCC4B3.09c;skittle
+S.pombe;Q9USK0;SPCC4B3.10c;stubby
+S.pombe;Q9USK4;SPCC4B3.14;long high penetrance
+S.pombe;Q9UT67;SPCC4F11.04c;rounded
+S.pombe;P87231;SPCC4G3.05c;long high penetrance
+S.pombe;P87232;SPCC4G3.06c;skittle
+S.pombe;P87239;SPCC4G3.14;skittle
+S.pombe;O59800;SPCC550.02c;long high penetrance
+S.pombe;Q53EK2;SPCC550.05;long low penetrance
+S.pombe;O59804;SPCC550.06c;rounded
+S.pombe;O94241;SPCC550.12;curved
+S.pombe;O59836;SPCC550.13;long high penetrance
+S.pombe;O74940;SPCC553.02;stubby
+S.pombe;O74945;SPCC553.08c;Hannah list
+S.pombe;O74946;SPCC553.09c;long high penetrance
+S.pombe;O74889;SPCC576.05;long low penetrance
+S.pombe;O74890;SPCC576.06c;skittle
+S.pombe;O74896;SPCC576.12c;long high penetrance
+S.pombe;Q09885;SPCC584.11c;Hannah list
+S.pombe;O74508;SPCC594.05c;Hannah list
+S.pombe;P18296;SPCC5E4.04;long high penetrance
+S.pombe;P53692;SPCC5E4.06;long low penetrance
+S.pombe;O74994;SPCC613.04c;long high penetrance
+S.pombe;O74908;SPCC613.09;small
+S.pombe;P78804;SPCC622.12c;long high penetrance
+S.pombe;O94600;SPCC622.13c;small
+S.pombe;Q9Y7S9;SPCC63.02c;stubby
+S.pombe;Q9Y7T6;SPCC63.10c;rounded
+S.pombe;Q9Y7T7;SPCC63.11;long high penetrance
+S.pombe;P78859;SPCC645.03c;skittle
+S.pombe;Q9Y7U4;SPCC645.04;long low penetrance
+S.pombe;Q9USI6;SPCC645.05c;long branched
+S.pombe;Q9Y7U8;SPCC645.09;skittle
+S.pombe;Q9USI5;SPCC645.14c;stubby
+S.pombe;O74511;SPCC663.01c;rounded
+S.pombe;O74517;SPCC663.11;long high penetrance
+S.pombe;O74526;SPCC70.05c;long low penetrance
+S.pombe;P36590;SPCC70.07c;long high penetrance
+S.pombe;O74952;SPCC736.03c;skittle
+S.pombe;O94242;SPCC736.06;skittle
+S.pombe;O74953;SPCC736.07c;long high penetrance
+S.pombe;O74956;SPCC736.10c;skittle
+S.pombe;O74918;SPCC757.08;long high penetrance
+S.pombe;O74920;SPCC757.10;long low penetrance
+S.pombe;O74549;SPCC777.10c;long high penetrance
+S.pombe;O74550;SPCC777.11;skittle
+S.pombe;Q07538;SPCC777.14;long high penetrance
+S.pombe;O74925;SPCC790.02;Hannah list
+S.pombe;O59816;SPCC794.07;long high penetrance
+S.pombe;O59817;SPCC794.08;stubby
+S.pombe;P40375;SPCC794.12c;rounded
+S.pombe;Q9UU90;SPCC830.09c;small
+S.pombe;Q9UU88;SPCC830.11c;long low penetrance
+S.pombe;O94530;SPCC895.03c;curved
+S.pombe;O94533;SPCC895.06;long high penetrance
+S.pombe;O94534;SPCC895.07;curved
+S.pombe;O59826;SPCC965.06;Hannah list
+S.pombe;O74558;SPCC970.04c;rounded
+S.pombe;O74561;SPCC970.08;rounded
+S.pombe;O74563;SPCC970.10c;Hannah list
+S.pombe;Q9UU81;SPCP1E11.06;Hannah list
+S.pombe;Q9URT2;SPCP25A2.03;long high penetrance
+S.pombe;Q9USH1;SPCP31B10.03c;long high penetrance
+S.pombe;Q96WV1;SPCPB16A4.04c;stubby

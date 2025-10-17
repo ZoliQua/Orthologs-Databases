@@ -1,0 +1,10 @@
+MAPPING INFO
+
+Hannah list
+90 out of 90 identifiers mapped to 90 identifiers in the target data set
+
+Hayles list
+871 out of 871 identifiers mapped to 871 identifiers in the target data set
+
+Merged list
+47 duplicate rows!

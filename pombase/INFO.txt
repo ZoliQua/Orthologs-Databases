@@ -1,0 +1,14 @@
+
+NAME: PomBase Database
+TYPE: GENERAL
+VERSION: 11-08-2014
+SOURCE: ftp://ftp.ebi.ac.uk/pub/databases/pombase/pombe/
+UPDATED: 04/11/2015
+
+2 FILES DOWNLOADED:
+
+allNames.tsv - GP names
+PomBase2UniProt.tsv - GP 2 uniprot
+
+ORTHOLOG
+FILES were updated on 04/11/2015cerevisiae-orthologs.txthuman-orthologs.txt
