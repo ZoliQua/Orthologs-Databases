@@ -1,0 +1,27 @@
+
+NAME: REACTOME PATHWAYS
+TYPE: PATHWAYS
+VERSION: 11062014
+SOURCE: http://www.reactome.org/download/index.html
+UPDATED: 11/06/2014
+
+2 FILE downloaded:
+
+curated_and_inferred_uniprot_2_pathways.txt
+All organism with information
+MODIFIED:
+========
+hosszú nevek -> közepes (Homo sapiens -> H.sapiens)
+“UniProt:” delete (mezo2-ben)
+“[“ csere -> “[REACTOME:”
+
+uniprot_2_pathways.stid.txt
+all curated + IDs
+
+NotInFirst list & Skipped
+=====
+P07589	Bos taurus (Bovine)P98133	Bos taurus (Bovine)Q28083	Bos taurus (Bovine)Q32S24	Bos taurus (Bovine)P97260	Cricetulus griseus (Chinese hamster) (Cricetulus barabensis griseus)Q9QVY3	Cricetulus griseus (Chinese hamster) (Cricetulus barabensis griseus)P08125	Gallus gallus (Chicken)P12105	Gallus gallus (Chicken)Q3UP24	Mus musculus (Mouse)Q3UX10	Mus musculus (Mouse)Q9JJZ2	Mus musculus (Mouse)P19941	Oryctolagus cuniculus (Rabbit)P02466	Rattus norvegicus (Rat)P63259	Rattus norvegicus (Rat)Q6AY56	Rattus norvegicus (Rat)Q6P9T8	Rattus norvegicus (Rat)Q6P9V9	Rattus norvegicus (Rat)Q9PRI8	Xenopus laevis (African clawed frog)
+
+NotInFirst list & merged
+=====
+O14958	Homo sapiens (Human)P02533	Homo sapiens (Human)P13647	Homo sapiens (Human)P31415	Homo sapiens (Human)P34059	Homo sapiens (Human)P35247	Homo sapiens (Human)P68032	Homo sapiens (Human)P68133	Homo sapiens (Human)Q68CP4	Homo sapiens (Human)Q8IWL1	Homo sapiens (Human)Q8IWL2	Homo sapiens (Human)Q9BXX0	Homo sapiens (Human)Q9BZR6	Homo sapiens (Human)Q9NP85	Homo sapiens (Human)Q9NT22	Homo sapiens (Human)Q9Y6C2	Homo sapiens (Human)
