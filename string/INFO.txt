@@ -1,0 +1,8 @@
+
+NAME: STRING DATABASE
+TYPE: INTERACTIONS
+VERSION: 9.1
+SOURCE: http://string-db.org/newstring_cgi/show_download_page.pl
+UPDATED: 28/05/2014
+
+DOWNLOADED: protein.links.detailed.v9.1.txt.gz versions
